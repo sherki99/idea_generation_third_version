@@ -1,0 +1,87 @@
+{
+  "domain": "software_development",
+  "country": "Morocco",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Collaboration Tools for Remote Teams",
+      "market_size_estimate": 56000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "Slack",
+          "Trello",
+          "Asana"
+        ],
+        "indirect_competitors": [
+          "Email, Google Docs"
+        ],
+        "pricing_ranges": [
+          "$5-15/user/month"
+        ],
+        "feature_gaps": [
+          "Limited integration with local tools, lack of support for Arabic"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Discussions on high costs of existing tools vs. features provided"
+        ],
+        "estimated_price_range": "$10-20/user/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "Local tech meetups, LinkedIn groups, online forums"
+        ],
+        "content_opportunities": [
+          "SEO around remote work, productivity articles, Arabic content creation"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    },
+    {
+      "pain_id": 2,
+      "problem_title": "Project Management Solutions for Freelancers",
+      "market_size_estimate": 32000,
+      "market_size_score": 8,
+      "competition_analysis": {
+        "direct_competitors": [
+          "ClickUp",
+          "Notion"
+        ],
+        "indirect_competitors": [
+          "Spreadsheets, physical planners"
+        ],
+        "pricing_ranges": [
+          "$6-12/user/month"
+        ],
+        "feature_gaps": [
+          "Not tailored for specific freelancer needs, inadequate budget tracking"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Forum discussions about project management struggles and existing tool limitations"
+        ],
+        "estimated_price_range": "$7-15/user/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "Freelancer forums, social media advertising"
+        ],
+        "content_opportunities": [
+          "How-to guides, SEO on freelancing projects"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.2,
+      "recommendation": "High Potential"
+    }
+  ],
+  "high_potential_count": 2,
+  "total_validated": 2
+}

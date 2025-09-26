@@ -1,0 +1,1242 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'retail professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'retail professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"retail professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--3bc11cd0-fd47-40e2-ac89-87c5f0ad9b18')]
+Observation: {
+  "query": "retail professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "15 Common Retail Job Titles & Positions For Your Store (2025)",
+      "snippet": "The retail sector has many different types of roles, from sales associate jobs to retail managers and supply chain coordinators. There is no one ...",
+      "url": "https://www.shopify.com/retail/retail-jobs-common-positions",
+      "date": "Dec 12, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Retail Work: The Definitive Guide | Indeed.com",
+      "snippet": "Retail job titles \u00b7 1. Cashier \u00b7 2. Sales associate \u00b7 3. Inventory associate \u00b7 4. Customer service representative \u00b7 5. Warehouse clerk \u00b7 6. Department ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/retail-work",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Retail Sales Workers : Occupational Outlook Handbook",
+      "snippet": "Duties. Retail sales workers typically do the following: Greet customers and offer them assistance; Recommend products based on customers' wants and needs ...",
+      "url": "https://www.bls.gov/ooh/sales/retail-sales-workers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "7 Sales Titles and Their Job Descriptions | Indeed.com",
+      "snippet": "In this article, we will describe the different sales positions and titles and review their average salary and primary duties.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/sales-titles-and-their-job-descriptions",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Retail Manager Job Titles in 2025 - Teal",
+      "snippet": "Retail Manager Job Title Hierarchy: Assistant Store Manager, Store Manager, Senior Store Manager, District Manager, Director of Retail Operations.",
+      "url": "https://www.tealhq.com/job-titles/retail-manager",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "41-2031.00 - Retail Salespersons - O*NET",
+      "snippet": "Open and close cash registers, performing tasks such as counting money, separating charge slips, coupons, and vouchers, balancing cash drawers, ...",
+      "url": "https://www.onetonline.org/link/summary/41-2031.00",
+      "date": "Aug 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Retail and Consumer Products Job Descriptions - Comeet",
+      "snippet": "Stock Associate \u00b7 Retail Buyer \u00b7 Stocker \u00b7 Product Manager \u00b7 Product Manager \u00b7 Courtesy Clerk \u00b7 Store Associate \u00b7 Warehouse Worker ...",
+      "url": "https://www.comeet.com/resources/job-descriptions/retail-and-consumer-products-job-descriptions",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Retail Careers: Options, Job Titles, and Descriptions - LiveAbout",
+      "snippet": "Overview of the retail industry, and a list of retail-related job titles, including associate, sales, management, buying, merchandise, ...",
+      "url": "https://www.liveabout.com/retail-job-titles-2061544",
+      "date": "Jul 27, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Restaurant Industry Job Descriptions",
+      "snippet": "Listed below are robust descriptions of positions, job responsibilities and basic qualifications typically listed by employers for positions.",
+      "url": "https://restaurant.org/education-and-resources/learning-center/workforce-engagement/restaurant-industry-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='content_extraction' tool_input={'urls': ['https://www.shopify.com/retail/retail-jobs-common-positions', 'https://www.indeed.com/career-advice/finding-a-job/retail-work', 'https://www.bls.gov/ooh/sales/retail-sales-workers.htm', 'https://www.tealhq.com/job-titles/retail-manager', 'https://www.onetonline.org/link/summary/41-2031.00']} log="\nInvoking: `content_extraction` with `{'urls': ['https://www.shopify.com/retail/retail-jobs-common-positions', 'https://www.indeed.com/career-advice/finding-a-job/retail-work', 'https://www.bls.gov/ooh/sales/retail-sales-workers.htm', 'https://www.tealhq.com/job-titles/retail-manager', 'https://www.onetonline.org/link/summary/41-2031.00']}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"urls":["https://www.shopify.com/retail/retail-jobs-common-positions","https://www.indeed.com/career-advice/finding-a-job/retail-work","https://www.bls.gov/ooh/sales/retail-sales-workers.htm","https://www.tealhq.com/job-titles/retail-manager","https://www.onetonline.org/link/summary/41-2031.00"]}', 'name': 'content_extraction'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--d0dd8792-4853-4177-9b5b-680b5a2be826')]
+Observation: {
+  "extracted_content": {
+    "https://www.shopify.com/retail/retail-jobs-common-positions": {
+      "title": "15 Common Retail Job Titles & Positions For Your Store (2025) - Shopify",
+      "description": "Are you a retail business owner who\u2019s decided to hire your first employee? Learn the top retail job titles to hire for in this guide.",
+      "content": "Unify online and in-person sales todayExplore the Point of Sale system with everything you need to sell in person, backed by everything you need to sell online.Start free trialTalk to salesblog|Store Management15 Common Retail Job Titles & Positions For Your Store (2025)Are you a retail business owner who\u2019s decided to hire your first employee? Learn the top retail job titles to hire for in this guide. by Alexandra SheehanPublished on Dec 12, 2024Are you a retail business owner who\u2019s decided it\u2019s time to hire your first employee? If so, you\u2019ve made it over the first hurdle. Next up? Knowing what position to fill. Consider what retail jobs would generate revenue for your business and your business\u2019s specific needs. For example, if you\u2019re consistently facing long lines at the register, consider hiring a cashier first. If you have too many customers to help by yourself, you likely require a sales associate on the floor. Understanding your business needs while considering revenue-generating roles will help you make the right decision. But before diving into creating your job listing, you\u2019ll want a solid understanding of what to hire for and when. In this guide, learn about the most common jobs in retail, their job descriptions, required retail skills, and when to add that position to your team. Manage growing retail teams with Shopify POS Shopify POS has built-in tools to support your retail team\u2019s growth. Add unlimited staff accounts, and set roles and permissions to manage the features your staff can use and the information they can view in just a few clicks. Discover Shopify POS 15 retail job titles and positions There\u2019s not a one-size-fits-all job hierarchy for every retail business. However, following this general order will help you hire the right employees as you scale. Retail sales associates Cashiers Customer service representatives Visual merchandisers Buyers Inventory control specialists Marketing and advertising specialist Team leaders Store managers Assistant store managers Human resources manager Loss prevention or security guard Retail operations manager Customer experience manager Logistics and supply chain coordinator 1. Retail sales associates Retail sales associate pay range: $10\u2013$22/hour, or $33,000\u2013$66,000/year (Indeed) A retail sales associate ensures customers know someone\u2019s available to help if they need anything, from answering product questions to showing them a product that meets their needs\u2014thus helping increase your sales. If your retail business offers perks like appointment shopping or local pickup, a sales associate can also help manage those experiences. Sales associates are also responsible for maintaining your store\u2019s clean and organized appearance, setting up product displays, restocking items, and checking out customers (if you don\u2019t also have a cashier). They are also there to help you hit sales targets month over month. Retail sales associate skills Clear and effective communication with customers Collaboration with other associates and team members Quick and effective problem-solving and conflict-resolution skills Ability to adapt and learn quickly Organization and attention to detail Experience with POS systems Basic mathematics and financial knowledge When to hire a retail sales associate If you notice customers in your store seeking help that isn\u2019t readily available, and you\u2019re stretched too thin to fill the role yourself, you\u2019re likely ready to hire a sales associate. 2. Cashiers Cashier pay range: $10-$20 per hour, or $25,000\u2013$46,000 per year (Indeed) A cashier might seem like a simple job title, but the position can provide great value to your retail business if you\u2019re experiencing an influx of customers each day. A well-trained cashier helps expedite the purchasing process, making it as quick and seamless as possible for your customers. Cashiers are responsible for processing purchases and transactions, welcoming customers once they walk in the door, assisting with returns and exchanges, answering the phone, and promoting any add-ons (like point-of-purchase displays or rewards programs) right before the customer checks out. Cashier skills Excellent customer service Experience with point-of-sale systems and cash handling Organizational and attention to detail Quick and effective problem-solving and conflict-resolution Basic mathematics and financial knowledge When to hire a cashier Naturally, you want to avoid making it difficult for customers to purchase products they desire\u2014and for you to make money\u2014so hiring a cashier can help improve your customer experience and revenue. 3. Customer service representatives Customer service representative pay range: $10\u2013$34 per hour, or $36,000\u2013$51,000 per year (Indeed and Glassdoor) The job of a customer service representative (CSR) might sound similar to that of a sales associate, but each job has distinct duties. A sales associate tends to work on the floor, while a CSR works over the phone or email. A CSR is responsible for answering all customer inquiries, such as purchase concerns, product questions, or even negative reviews. According to your retail company policies, CSRs work to resolve customers\u2019 complaints and build customer loyalty. Customer service representative skills Excellent people and communication skills Quick and effective problem-solving Great energy and infective enthusiasm Organizational skills and attention to detail Ability to work as a team player and independently Basic computer skills and familiarity with POS systems and customer service technology When to hire a customer service representative Some retail stores may never need a customer service representative, but if you\u2019re seeing an influx of emails and calls, especially if you sell products both online and offline, it\u2019s worthwhile to look into hiring a CSR. 4. Visual merchandisers Visual merchandiser pay range: $44,000\u2013$86,000 per year (Indeed) If you\u2019ve ever envied an eye-catching product or window display, a visual merchandiser was likely responsible. Their job is to highlight and display your products in strategic ways to elevate sales and customer experience. They know where products belong and why, along with how to leverage elements of design and buyer psychology to prompt sales across your entire store. A great visual merchandiser can also help with new product launches, promotions, and other marketing campaigns when it comes to staging product photos and encouraging user-generated content via content creation studios. Lastly, they can also help build relationships with your suppliers (if you don\u2019t have a buyer). There are also different types of visual merchandisers for different needs, such as events or retail. Visual merchandiser skills Previous experience with visual merchandising Experience developing floor display strategies and planograms Possesses the ability to think creatively and strategically Meets deadlines and can handle multiple tasks simultaneously Experience working with suppliers and manufacturers Ability to handle a physical workload Ability to work as a team player and independently Experience applying sales numbers to floor layout plans When to hire a visual merchandiser If you usually don\u2019t have an eye for design and/or don\u2019t see your store living up to its full potential, invest in a visual merchandiser to help give your store the facelift it deserves. Similarly, if you\u2019re moving into a new retail store location, consider chatting with a visual merchandiser to understand how to adapt to your new space. 5. Buyers Buyer pay range: $96,000\u2013$170,000 per year (Glassdoor) A buyer does so much more than simply purchase your retail products. This retail job is responsible for doing the necessary research to determine exactly what products you should put on your shelves (or online) and locate the best possible price for you as the retail owner. A buyer is also responsible for establishing relationships with vendors, manufacturers, and other companies to get the best deals for your store\u2014and products for your customers. Buyer skills Experience negotiating and managing contracts Ability to effectively research, evaluate, and analyze products based on a variety of factors such as price and quality Experience working with suppliers and vendors Organizational skills and attention to detail Experience maintaining and tracking purchase orders and inventory levels When to hire a buyer If you lack the resources to find the best deals on products or need help revamping the products you\u2019re offering in-store, look to a buyer to help you save money and provide the best products to your customers. 6. Inventory control specialists Inventory control specialist pay range: $35,000\u2013$67,000 per year (Indeed and Glassdoor) An inventory control specialist is a great addition to your retail management team. This retail position\u2019s responsibilities include preventing loss, tracking and maintaining inventory, implementing procedures to control costs, controlling the ebb and flow of inventory, creating reports regarding defects, stock levels, demand, and quantity, and ensuring received products are accurate and up to company standards. Like the other roles in this list, the duties of an inventory control specialist should be subjective to what your retail business needs. The scope for this job can be as little or as much as your company structure demands. Inventory control specialist skills Proven experience controlling inventory within a retail setting Experience creating, analyzing, and maintaining reports Experience creating and maintaining inventory procedures Proven ability to increase or maintain a company\u2019s profits through inventory control Experience in a management role Ability to think strategically and analytically Familiarity and experience working with inventory management and control software When to hire an inventory control specialist An inventory control specialist may be the last missing piece to your scaling retail business, especially if the inventory tasks become more than what your buyer can handle with their other day-to-day responsibilities. Unify your inventory management with Shopify Only Shopify POS helps you manage warehouse and retail store inventory from the same back office. Shopify automatically syncs stock quantities as you receive, sell, return, or exchange products online or in store\u2014no manual reconciling necessary. Discover Shopify POS 7. Marketing and advertising specialist Marketing and advertising specialist pay range: $38,000\u2013$105,000 per year (Indeed and Glassdoor) As your retail business expands, bringing in a marketing and advertising specialist can boost brand visibility and sales. This role is pivotal in crafting and executing promotional campaigns, both online and offline, to attract and retain customers. Responsibilities include developing marketing strategies, managing advertising budgets, analyzing market trends, and coordinating promotional events. They also collaborate with other departments to ensure brand consistency and effectiveness across all channels. You can choose a general marketing role or get specialized depending on your needs. Marketing and advertising specialist skills Proven experience in marketing or advertising, preferably within the retail industry Strong analytical skills and proficiency in data-driven decision-making Creativity and innovation in developing compelling campaigns Proficiency in digital marketing tools and platforms Excellent communication and collaboration skills When to hire a marketing and advertising specialist Consider hiring a marketing and advertising specialist when you\u2019re looking to expand your customer base, launch new products, or enhance your brand presence in competitive markets. 8. Team leaders Team leader pay range: $11\u2013$25 per hour, or $40,000\u2013$116,000 (Indeed and Glassdoor) Introducing team leaders into your retail workforce can streamline operations and improve efficiency, especially as your team grows larger. These people oversee specific departments or teams, making sure teams are completing tasks correctly and also keeping them engaged and motivated. Responsibilities include supervising team members, delegating tasks, providing training and guidance to department managers, and maintaining productivity and morale within the team. They also serve as a bridge between employees and upper management, addressing concerns and fostering a positive work environment. With Shopify POS, team leaders can also streamline supervisor duties through retail staff management features like: Manage staff schedules Monitor cash handing and register assignments Access staff activity logs to identify training opportunities Set customer permission for different team roles Team leader skills Leadership experience in retail or a similar setting Strong interpersonal and conflict-resolution skills Ability to prioritize tasks and manage time effectively Knowledge of retail operations and customer service principles Adaptability and resilience in fast-paced environments When to hire a team leader When your retail team becomes too large for direct management oversight or when specific departments require focused leadership, it\u2019s time to consider adding team leaders to your organizational structure. 9. Store managers Store manager pay range: $37,000\u2013$104,000 per year (Indeed and Glassdoor) The specific responsibilities of a retail store manager should be tailored to your business\u2019s needs, but generally speaking, this retail position handles a lot of what you might have started out doing as a business owner. This may include maintaining day-to-day tasks, managing employee schedules, training new employees, understanding sales trends, and marketing your store. Your store manager may also be in charge of budgeting, payroll, store requirements (such as safety and other operational needs), implementing company policies and procedures, providing customer service, and more. All in all, your store manager needs to be responsible for filling your day-to-day role, so it\u2019s important to find someone you trust with the necessary skills and experience. Shopify POS helps store managers simplify store management tasks with features like: Staff scheduling and time tracking Employee performance tracking Custom permissions and role management Real-time sales reporting by staff member Store manager skills Experience leading a team within a retail setting Excellent problem-solving, leadership, and communication skills Proven ability to set and achieve financial and business objectives Experience enforcing and maintaining company policies and procedures Firm understanding of sales, promotions, trends, retail markets, and merchandising Excellent customer service skills Experience creating and maintaining employee scheduling When to hire a store manager Once you\u2019ve hired a few employees to handle a variety of tasks, you might find yourself ready to have a manager step in to oversee the day to day. This can also open up your schedule to focus on other areas of the business, such as opening a pop-up store in a new location. 10. Assistant store managers Assistant store manager pay range: $27,000\u2013$82,000 per year (Indeed and Glassdoor) An assistant store manager shares some duties with the store manager, but they generally provide support for day-to-day tasks and take over most of the employee-related responsibilities like management and scheduling. An assistant store manager might also be likely to first handle any elevated customer concerns or questions before handing them over to your store manager. Assistant store manager skills Experience managing a team within a retail setting Problem-solving, leadership, and communication skills Experience achieving financial and business objectives Experience enforcing and maintaining company policies and procedures Excellent customer service skills Experience creating and maintaining employee scheduling When to hire an assistant store manager If your store manager needs help with their tasks and your retail team continues to grow, you\u2019re ready to add an assistant store manager to the team. 11. Human resources manager Human resources manager pay range: $54,000\u2013$139,000 per year (Indeed and Glassdoor) As your retail business expands, proper human resource management becomes essential for maintaining employee satisfaction and compliance with labor laws. A human resources manager plays a crucial role in recruiting, training, and retaining talent, managing employee relations, and ensuring legal compliance. Responsibilities include developing HR policies and procedures, managing recruitment and onboarding processes, administering employee benefits and payroll, handling disciplinary actions, and fostering a positive work culture. Human resources manager skills Extensive experience in human resources management, preferably in the retail industry In-depth knowledge of employment laws and regulations Strong organizational and multitasking abilities Excellent communication and interpersonal skills Proficiency in HR software and systems When to hire a human resources manager Consider hiring a human resources manager when your workforce expands beyond a manageable size, or when you encounter HR-related challenges that require specialized expertise and attention. 12. Loss prevention or security guard Loss prevention or security guard pay range: $38,000\u2013$97,000 per year (Indeed) Protecting your retail assets and ensuring a safe shopping environment for customers and employees is important. Introducing a loss prevention officer or security guard position can help mitigate risks such as theft, vandalism, and safety incidents. Responsibilities include monitoring surveillance systems, conducting patrols, deterring theft and fraudulent activities, and responding to security incidents. They also collaborate with law enforcement agencies and implement security protocols to minimize risks. Loss prevention or security guard skills Experience in security or law enforcement, preferably in retail or a similar environment Strong observation and surveillance skills Ability to remain calm and act decisively in stressful situations Knowledge of security systems and protocols Excellent communication and conflict-resolution skills When to hire a loss prevention or security guard Consider hiring a loss prevention or security guard when your store experiences increasing incidents of theft or security breaches, or when you expand into larger premises that require enhanced security measures. 13. Retail operations manager Retail operations manager pay range: $86,000\u2013$150,000 per year (Glassdoor) A retail operations manager oversees all aspects of your retail locations and communicates with the corporate office. They make sure everything runs smoothly. An operations manager is responsible for implementing and optimizing operational procedures, managing budgets, and coordinating between different departments to improve operational efficiency. On any given day, your retail operations manager might manage inventory discrepancies, perform store audits, create store directives, or partner with visual managers to determine retail store personnel allotment. Retail operations manager skills Proven experience in retail operations management Strong analytical and problem-solving abilities Experience with budget management and financial planning Knowledge of retail software and systems Excellence in team leadership and cross-departmental collaboration Understanding of retail metrics and KPIs Experience in process optimization When to hire a retail operations manager A good time to hire a retail operations manager is when you have multiple store locations and need dedicated operational oversight. You\u2019ll need someone to standardize processes across locations and report to corporate about business performance. 14. Customer experience manager Customer experience manager pay range: $84,000\u2013$144,000 per year (Glassdoor) The custom... [truncated]",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "15 Common Retail Job Titles & Positions For Your Store (2025)"
+        },
+        {
+          "level": "h2",
+          "text": "15 retail job titles and positions"
+        },
+        {
+          "level": "h3",
+          "text": "1. Retail sales associates"
+        },
+        {
+          "level": "h4",
+          "text": "Retail sales associate skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a retail sales associate"
+        },
+        {
+          "level": "h3",
+          "text": "2. Cashiers"
+        },
+        {
+          "level": "h4",
+          "text": "Cashier skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a cashier"
+        },
+        {
+          "level": "h3",
+          "text": "3. Customer service representatives"
+        },
+        {
+          "level": "h4",
+          "text": "Customer service representative skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a customer service representative"
+        },
+        {
+          "level": "h3",
+          "text": "4. Visual merchandisers"
+        },
+        {
+          "level": "h4",
+          "text": "Visual merchandiser skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a visual merchandiser"
+        },
+        {
+          "level": "h3",
+          "text": "5. Buyers"
+        },
+        {
+          "level": "h4",
+          "text": "Buyer skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a buyer"
+        },
+        {
+          "level": "h3",
+          "text": "6. Inventory control specialists"
+        },
+        {
+          "level": "h4",
+          "text": "Inventory control specialist skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire an inventory control specialist"
+        },
+        {
+          "level": "h3",
+          "text": "7. Marketing and advertising specialist"
+        },
+        {
+          "level": "h4",
+          "text": "Marketing and advertising specialist skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a marketing and advertising specialist"
+        },
+        {
+          "level": "h3",
+          "text": "8. Team leaders"
+        },
+        {
+          "level": "h4",
+          "text": "Team leader skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a team leader"
+        },
+        {
+          "level": "h3",
+          "text": "9. Store managers"
+        },
+        {
+          "level": "h4",
+          "text": "Store manager skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a store manager"
+        },
+        {
+          "level": "h3",
+          "text": "10. Assistant store managers"
+        },
+        {
+          "level": "h4",
+          "text": "Assistant store manager skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire an assistant store manager"
+        },
+        {
+          "level": "h3",
+          "text": "11. Human resources manager"
+        },
+        {
+          "level": "h4",
+          "text": "Human resources manager skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a human resources manager"
+        },
+        {
+          "level": "h3",
+          "text": "12. Loss prevention or security guard"
+        },
+        {
+          "level": "h4",
+          "text": "Loss prevention or security guard skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a loss prevention or security guard"
+        },
+        {
+          "level": "h3",
+          "text": "13. Retail operations manager"
+        },
+        {
+          "level": "h4",
+          "text": "Retail operations manager skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a retail operations manager"
+        },
+        {
+          "level": "h3",
+          "text": "14. Customer experience manager"
+        },
+        {
+          "level": "h4",
+          "text": "Customer experience manager skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a customer experience manager"
+        },
+        {
+          "level": "h3",
+          "text": "15. Logistics and supply chain coordinator"
+        },
+        {
+          "level": "h4",
+          "text": "Logistics and supply chain coordinator skills"
+        },
+        {
+          "level": "h4",
+          "text": "When to hire a logistics and supply chain coordinator"
+        },
+        {
+          "level": "h2",
+          "text": "Start hiring for these retail jobs today"
+        },
+        {
+          "level": "h2",
+          "text": "Read more"
+        },
+        {
+          "level": "h2",
+          "text": "Retail job positions FAQ"
+        },
+        {
+          "level": "h3",
+          "text": "What job roles are there in retail?"
+        },
+        {
+          "level": "h3",
+          "text": "What are retail job duties?"
+        },
+        {
+          "level": "h3",
+          "text": "What is the highest-paying retail job?"
+        },
+        {
+          "level": "h3",
+          "text": "What is the job of someone who works in retail?"
+        },
+        {
+          "level": "h3",
+          "text": "What are retail store workers called?"
+        },
+        {
+          "level": "h5",
+          "text": "popular posts"
+        }
+      ],
+      "paragraphs": [
+        "Explore the Point of Sale system with everything you need to sell in person, backed by everything you need to sell online.",
+        "Are you a retail business owner who\u2019s decided to hire your first employee? Learn the top retail job titles to hire for in this guide.",
+        "Are you a retail business owner who\u2019s decided it\u2019s time to hire your first employee? If so, you\u2019ve made it over the first hurdle."
+      ],
+      "links": [],
+      "extraction_timestamp": "2025-09-25T23:38:09.769745"
+    },
+    "https://www.indeed.com/career-advice/finding-a-job/retail-work": {
+      "title": "Retail Work: The Definitive Guide | Indeed.com",
+      "description": "Learn about some of most common jobs within the retail industry and review our list of jobs with average salaries.",
+      "content": "Retail Work: The Definitive GuideWritten by Indeed Editorial TeamUpdated June 9, 2025Retail work encompasses a broad range of positions and job duties. From beginning as a member of the floor staff to working your way up to a top-level manager, you can create a lucrative and satisfying career in the retail industry. Understanding the different positions available and the skills needed to perform the required responsibilities can help you develop your retail career.In this article, we explain what retail work is and the hierarchy of common retail positions, and we provide a list of some common types of retail jobs and the national average salary for each.Related jobs on IndeedRetail jobsPart-time jobsFull-time jobsRemote jobsView more jobs on IndeedView MoreWhat is retail work?Retail work involves selling products directly to the consumer. While most people think of storefronts when they think of retail work, offices and online businesses that sell directly to the public are also engaging in retail work. Since the retail world is so vast and diverse, there are quite a few jobs to consider in this sector.Retail job titlesThe retail industry offers substantial room for growth, from entry-level positions to upper-management jobs. Listed below are some of the most common retail jobs. For the most up-to-date salary information from Indeed, visit indeed.com/salaries.1. CashierNational average salary: $24,193 per yearJob duties: Cashiers are responsible for checking customers out at the point of sale, helping customers return or exchange items and answering telephone calls at the sales desk area.Related: Learn About Being a Cashier2. Sales associateNational average salary: $62,315 per yearJob duties: Sales associates are responsible for assisting customers as they look for products, keeping the store clean, ensuring the shelves are well-stocked and occasionally helping customers check out.Related: Learn About Being a Sales Associate3. Inventory associateNational average salary: $30,108 per yearJob duties: Inventory associates are responsible for managing inventory, recording the details of shipments and sales and stocking particular items in the warehouse or front of the house.Related: Learn About Being an Inventory Clerk4. Customer service representativeNational average salary: $38,964 per yearJob duties: Customer service representatives manage online or phone-based customer comments, questions and concerns, resolve issues with customers and document customer interactions.Related: Learn About Being a Customer Service Representative5. Warehouse clerkNational average salary: $36,859 per yearJob duties: Warehouse clerks receive and manage goods and products, package and send orders to customers, maintain stock organization and track all products in the warehouse.6. Department managerNational average salary: $72,131 per yearJob duties: Department managers oversee a particular department within a retail company, recruit and maintain departmental staff, align departmental tasks with company goals and manage the department's budget.7. Assistant store managerNational average salary: $51,445 per yearJob duties: Assistant store managers maintain the employee work schedule, handle day-to-day store oversight, manage customer concerns and assist the store manager as needed.Related: Learn About Being an Assistant Store Manager8. Visual merchandiserNational average salary:$44,863 per yearJob duties: Visual merchandisers arrange product displays, ensure promoted items are easily accessible and build rapport and relationships with certain product suppliers.9. Inventory control specialistNational average salary: $48,054 per yearJob duties: Inventory control specialists maintain inventory, track all products, create and implement procedures to protect inventory and assess the quality of all incoming products for damage or defects.Related: Learn About Being an Inventory Specialist10. Store managerNational average salary: $53,002 per yearJob duties: Store managers oversee long-term store goals, manage the day-to-day responsibilities of the store, review sales trends and implement store procedures.Related: Learn About Being a Retail Store Manager11. Floor managerNational average salary: $58,934 per yearJob duties: Floor managers are responsible for overseeing the floor staff in a retail location, working with the store manager as needed, providing staff training and assisting customers with questions, comments or concerns.12. BuyerNational average salary: $71,123 per yearJob duties: Buyers find and purchase products for the store, ensure the prices are reasonable, build relationships with vendors and research purchase trends.Related: Learn About Being a BuyerHierarchy of retail jobsMost retail jobs follow a traditional hierarchy, with four distinct categories:Entry-level jobsEntry-level jobs usually require little to no experience. They're often hourly positions that might involve working nights and weekends rather than a typical 9 a.m. to 5 p.m. schedule. Examples of entry-level retail jobs include:CashierCustomer service assistantProduct demonstratorSales associateStock clerkIntermediate jobsIntermediate jobs usually require candidates to have some experience in the retail sector and possibly a little education or training. Some employees enter these positions after graduating from school, while others earn promotions for these jobs from entry-level retail roles. Examples of intermediate retail positions include:Customer service representativePromotions coordinatorRetail marketing specialistService supervisorTeam leaderManagement jobsManagement jobs require substantial retail experience and some specific training or education. Often, retail managers earn promotions from other retail positions, though some are hired from other sectors specifically for their management training and skills. Common management jobs for retail include:Department managerFloor managerAssistant managerStore managerRegional managerCorporate jobsCorporate jobs are those that require highly specific education and training, usually related to purchasing or merchandising. For large national or international companies, these employees usually work from the business's corporate headquarters rather than out of the store itself. A few examples include:BuyerDisplay merchandiserInventory managerProcurement specialistVisual merchandiserRelated: 25 Excellent Tips for How To Work in RetailCommon types of retail storesThe retail industry is broad and can include a number of different workplaces and environments. Common types of retail stores include:Specialty stores: These retail establishments sell a single product or type of product, like luggage, with a wide range of models and brands for shoppers to choose from.Department stores: This type of retail shop sells a variety of products and services from the same location, but everything is organized and separated into departments.Grocery stores: These retail stores traditionally sell food and cooking-related products, though many also sell household goods besides traditional groceries.Convenience stores: These small retail shops sell a few high-demand products like snack food and household supplies, often in urban areas or other walkable destinations.Discount stores: These retail stores provide their products at a discount, usually by selling a large number of products to offset the discounted prices.Outlets and warehouse stores: These types of retail stores usually sell products directly from the manufacturer, which allows them to sell their products at wholesale prices.Superstores: These retail locations sell an enormous range of products, including food, so customers can perform all their shopping in one location.Showrooms: These retail stores allow customers to meet with sales personnel and review samples for high-end or customizable purchases like bathroom tile, decks or patios, cars or similar products.Related: What Does a Shop Assistant Do? (With Salary and Skills)Search jobs and companies hiring nowJob title, keywords or companyLocation SearchNecessary skills and qualifications to work in retailMost retail professionals develop and use the following skills and qualifications in order to be successful:Attention to detail: Most retail employees have excellent attention to detail to ensure their store is neat and orderly and that their work is error-free.Communication: Most retail employees communicate with customers, but virtually all retail employees collaborate with other employees. Written and verbal communication skills are vital.Customer service: For any front-facing retail employees, customer service sensibilities are helpful.Computer literacy: Nearly every retail role requires some computer usage, from entering inventory numbers into a spreadsheet or ordering merchandise from a supplier. Knowing how to use a computer is a necessary skill.Interpersonal abilities: Empathy, kindness and other interpersonal skills are important for any retail employee who works with others.Sales abilities: Regardless of the retail employee's specific job, sales skills are vital. Every role in the company is aligned with the overarching goal of increasing sales.Time management: Most retail work is relatively independent and demands good time-management skills to ensure the employee completes all their responsibilities during their shift.Patience: Retail employees should have patience as customer needs may come before other necessary job duties during the working day.Related: 15 Retail Jobs That Pay Well&nbsp;The information on this site is provided as a courtesy and for informational purposes only. Indeed is not a career or legal advisor and does not guarantee job interviews or offers&nbsp;RetailShare:XLinkedInFacebookEmailCopy to ClipboardRelated ArticlesWhat Businesses and Jobs are Considered Retail?18 Retail Management Career Paths You Can Pursue (With Salaries)What Is Retail Management? (Definition and Responsibilities)Explore more articles10 Non-Clinical Jobs for M.D.sHow To Become an Architect (With Types and Skills)33 Key Account Manager Interview Questions (With Answers)22 Firefighter Side Jobs (With Salaries)How To Nicely Say \"No\" (With 50 Examples)Gross Annual Income: Definition and ExamplesWhat Businesses and Jobs are Considered Retail?How To Use the Subtotal Function in Excel: 3 MethodsHow To Calculate Net Profit After Tax (With Example)How To Become a Construction LaborerGuide to Writing a Second-Person Narrative (With Examples)How To Become a Lawyer in New York (With Steps and Salary)",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Retail Work: The Definitive Guide"
+        },
+        {
+          "level": "h2",
+          "text": "What is retail work?"
+        },
+        {
+          "level": "h2",
+          "text": "Retail job titles"
+        },
+        {
+          "level": "h3",
+          "text": "1. Cashier"
+        },
+        {
+          "level": "h3",
+          "text": "2. Sales associate"
+        },
+        {
+          "level": "h3",
+          "text": "3. Inventory associate"
+        },
+        {
+          "level": "h3",
+          "text": "4. Customer service representative"
+        },
+        {
+          "level": "h3",
+          "text": "5. Warehouse clerk"
+        },
+        {
+          "level": "h3",
+          "text": "6. Department manager"
+        },
+        {
+          "level": "h3",
+          "text": "7. Assistant store manager"
+        },
+        {
+          "level": "h3",
+          "text": "8. Visual merchandiser"
+        },
+        {
+          "level": "h3",
+          "text": "9. Inventory control specialist"
+        },
+        {
+          "level": "h3",
+          "text": "10. Store manager"
+        },
+        {
+          "level": "h3",
+          "text": "11. Floor manager"
+        },
+        {
+          "level": "h3",
+          "text": "12. Buyer"
+        },
+        {
+          "level": "h2",
+          "text": "Hierarchy of retail jobs"
+        },
+        {
+          "level": "h3",
+          "text": "Entry-level jobs"
+        },
+        {
+          "level": "h3",
+          "text": "Intermediate jobs"
+        },
+        {
+          "level": "h3",
+          "text": "Management jobs"
+        },
+        {
+          "level": "h3",
+          "text": "Corporate jobs"
+        },
+        {
+          "level": "h2",
+          "text": "Common types of retail stores"
+        },
+        {
+          "level": "h2",
+          "text": "Necessary skills and qualifications to work in retail"
+        },
+        {
+          "level": "h2",
+          "text": "Related Articles"
+        },
+        {
+          "level": "h3",
+          "text": "What Businesses and Jobs are Considered Retail?"
+        },
+        {
+          "level": "h3",
+          "text": "18 Retail Management Career Paths You Can Pursue (With Salaries)"
+        },
+        {
+          "level": "h3",
+          "text": "What Is Retail Management? (Definition and Responsibilities)"
+        },
+        {
+          "level": "h2",
+          "text": "Explore more articles"
+        }
+      ],
+      "paragraphs": [],
+      "links": [],
+      "extraction_timestamp": "2025-09-25T23:38:12.212317"
+    },
+    "https://www.bls.gov/ooh/sales/retail-sales-workers.htm": {
+      "error": "403 Client Error: Forbidden for url: https://www.bls.gov/ooh/sales/retail-sales-workers.htm"
+    },
+    "https://www.tealhq.com/job-titles/retail-manager": {
+      "title": "Retail Manager Job Titles in 2025 - Most Popular Titles by Career Level",
+      "description": "Explore the Retail Manager job title hierarchy, common titles by experience level, emerging job titles for Retail Managers in 2025, how to advance your title, and the most similar careers.",
+      "content": "Sign upRetail Manager Job TitlesExplore the most popular job titles, career levels, and alternative careers for Retail Managers in 2025.Career PathsRetail ManagerJob TitlesGetting Started as a Retail Manager What is a Retail ManagerHow to BecomeSkillsEducation Certifications Tools & Software LinkedIn Guide Interview Questions Job Titles Work-Life Balance Professional Goals ResourcesRetail Manager ResumesRetail Manager Cover Letters JobsFind and Track Job Postings with Your Target TitleStart Tracking FreeTypes of Retail Manager JobsRetail Management is a multifaceted field with a spectrum of job titles that cater to various aspects of the retail business. From overseeing store operations to strategizing sales techniques, each role carries distinct responsibilities that contribute to the success of the retail environment. Recognizing these diverse titles can empower individuals pursuing a career in retail management to identify the position that best aligns with their skills and career aspirations. Sales Floor Manager An on-the-ground role, Sales Floor Managers are responsible for managing the sales team and ensuring a positive customer experience. They often handle day-to-day operations, staff scheduling, and sales targets. Store Manager The pivotal role in a retail setting, Store Managers oversee the entire store operations. They are responsible for staff management, inventory control, budgeting, and ensuring customer satisfaction. Assistant Store Manager Supporting the Store Manager, Assistant Store Managers help with operational duties, staff training, and administrative tasks. They often act as a bridge between the staff and upper management. Department Manager Specializing in specific areas within a store, Department Managers oversee a particular department's operations, from staffing to merchandising and sales performance. Regional Retail Manager Overseeing multiple store locations within a region, Regional Retail Managers strategize to increase sales, ensure consistent store standards, and manage regional staff and operations. Director of Retail Operations A strategic role focusing on the overall retail operations of a company. Directors of Retail Operations work on improving operational efficiency, customer service standards, and achieving business objectives. VP of Retail An executive role, responsible for the larger retail strategy of the organization. VPs of Retail are involved in high-level decision-making, market expansion, and aligning retail operations with the company's goals. Chief Retail Officer (CRO) The highest retail management role within a company, overseeing all retail functions. CROs drive the retail strategy, innovation, and performance, ensuring the company's retail presence aligns with its vision and objectives. Each role within the Retail Management hierarchy requires a distinct skill set and offers unique challenges and opportunities, making the career path in retail management both dynamic and rewarding. Retail Manager Job Title HierarchyAssistant Store Manager Retail Supervisor Department Manager Team LeaderStore Manager Assistant General Manager Operations Manager Customer Experience ManagerSenior Store Manager Area Manager Regional Sales Manager Multi-Unit ManagerDistrict Manager Retail District Leader Group Manager Market LeaderDirector of Retail Operations VP of Retail Head of Retail Chief Retail OfficerExplore JobsBrowse the latest Retail Manager jobs across levels, industries, locations, and more. Find your next role.See jobsTop Retail Manager Job Titles by LevelEntry Level Job TitlesEmbarking on a career in Retail Management can be an exciting and rewarding journey, offering a chance to learn the ropes of store operations, customer service, and sales strategies. Entry-level positions in this field are designed to provide foundational knowledge and hands-on experience, preparing new professionals for a successful career in retail. These roles often encompass a variety of responsibilities that are crucial for the day-to-day management of retail stores. Here are five common entry-level job titles in Retail Management, each serving as a gateway to the dynamic world of retail. Assistant Store Manager Assistant Store Managers support the overall management of the store, working under the supervision of the Store Manager. They help in overseeing staff, maintaining inventory levels, and ensuring customer satisfaction. This role is a critical step towards understanding the comprehensive duties of store management. Sales Supervisor Sales Supervisors lead a team of sales associates, focusing on sales performance and customer service. They are often responsible for training new employees and may assist in merchandising and promotional activities. This position is key to learning how to motivate a team and drive sales. Department Manager Department Managers are in charge of a specific area or department within a retail store. They manage the staff, budget, and stock within their department while aiming to meet sales targets. This role offers a focused experience in managing a smaller segment of the retail operation. Retail Management Trainee Retail Management Trainees are part of structured programs that expose them to various aspects of retail operations. They rotate through different departments, learning about inventory control, purchasing, and customer service. This comprehensive training is designed to prepare them for future management roles. Customer Service Manager Customer Service Managers are responsible for ensuring a high level of customer satisfaction. They handle customer inquiries, complaints, and returns, while also training staff in customer service best practices. This role is essential for understanding the impact of customer service on retail success. Mid Level Job TitlesMoving up the career ladder in Retail Management means taking on greater responsibilities and honing one's ability to drive sales, manage teams, and contribute to the overall success of the store or retail chain. Mid-level retail managers are pivotal in ensuring operational efficiency, staff development, and customer satisfaction. They serve as the linchpin between the sales floor and upper management, implementing strategies to meet targets and improve store performance. Here are five key mid-level job titles in Retail Management, each representing a significant role in the career progression of a retail professional. Assistant Store Manager Assistant Store Managers are essential in supporting the Store Manager in daily operations. They help in supervising staff, managing inventory, and ensuring excellent customer service. Their role often includes training new employees, handling customer complaints, and stepping in for the Store Manager when necessary. Department Manager Department Managers take charge of a specific area or department within a larger retail setting. They are responsible for the sales performance, merchandising, and team leadership within their department. This role requires a keen understanding of product knowledge and the ability to motivate a team to meet sales goals. Visual Merchandising Manager Visual Merchandising Managers focus on the aesthetic presentation of products to enhance customer experience and drive sales. They develop and implement visual strategies, create eye-catching displays, and work closely with marketing and sales teams to ensure consistency across all visual touchpoints. Operations Manager Operations Managers oversee the behind-the-scenes functions that keep a retail store running smoothly. Their responsibilities include inventory control, supply chain management, and logistics. They ensure that store operations are efficient, cost-effective, and aligned with business objectives. Customer Experience Manager Customer Experience Managers are dedicated to creating and maintaining a positive shopping experience for customers. They analyze customer feedback, train staff on customer service excellence, and implement initiatives to increase customer loyalty and satisfaction. This role is crucial in building a strong brand reputation and driving repeat business. Senior Level Job TitlesEmbarking on a career in Retail Management can be an exciting and rewarding journey, offering a chance to learn the ropes of store operations, customer service, and sales strategies. Entry-level positions in this field are designed to provide foundational knowledge and hands-on experience, preparing new professionals for a successful career in retail. These roles often encompass a variety of responsibilities that are crucial for the day-to-day management of retail stores. Here are five common entry-level job titles in Retail Management, each serving as a gateway to the dynamic world of retail. Assistant Store Manager Assistant Store Managers support the overall management of the store, working under the supervision of the Store Manager. They help in overseeing staff, maintaining inventory levels, and ensuring customer satisfaction. This role is a critical step towards understanding the comprehensive duties of store management. Sales Supervisor Sales Supervisors lead a team of sales associates, focusing on sales performance and customer service. They are often responsible for training new employees and may assist in merchandising and promotional activities. This position is key to learning how to motivate a team and drive sales. Department Manager Department Managers are in charge of a specific area or department within a retail store. They manage the staff, budget, and stock within their department while aiming to meet sales targets. This role offers a focused experience in managing a smaller segment of the retail operation. Retail Management Trainee Retail Management Trainees are part of structured programs that expose them to various aspects of retail operations. They rotate through different departments, learning about inventory control, purchasing, and customer service. This comprehensive training is designed to prepare them for future management roles. Customer Service Manager Customer Service Managers are responsible for ensuring a high level of customer satisfaction. They handle customer inquiries, complaints, and returns, while also training staff in customer service best practices. This role is essential for understanding the impact of customer service on retail success. Director Level Job TitlesDirector-level roles in Retail Management are essential for overseeing large-scale operations, driving sales strategies, and ensuring a seamless customer experience across various channels. These positions demand a deep understanding of retail markets, consumer behavior, and the ability to lead diverse teams. With a focus on innovation, operational excellence, and revenue growth, director-level retail managers are pivotal in shaping the future of retail businesses. Here are five prominent director-level job titles in Retail Management. Director of Retail Operations The Director of Retail Operations is responsible for the overall performance of retail stores within a region or chain. They focus on optimizing in-store operations, enhancing customer satisfaction, and driving sales growth while maintaining operational standards and compliance. Director of Merchandising This role involves strategic oversight of product selection, presentation, and pricing strategies across retail outlets. The Director of Merchandising ensures that product offerings align with consumer trends and business objectives, working closely with buyers and suppliers to maximize profitability. Director of Store Development The Director of Store Development leads the planning and execution of new store openings, remodels, and closures. They are instrumental in location scouting, design, and layout to optimize foot traffic and sales, while also ensuring brand consistency across all physical touchpoints. Director of Retail Marketing Focused on driving brand awareness and sales through strategic marketing initiatives, the Director of Retail Marketing crafts campaigns that resonate with target audiences. They leverage data analytics to inform decisions and measure the effectiveness of marketing strategies in driving customer engagement and loyalty. Director of E-commerce While retail often refers to brick-and-mortar, the Director of E-commerce is crucial in managing the online retail strategy. They oversee website operations, digital marketing, online sales, and the integration of e-commerce with physical store operations, ensuring a cohesive customer experience across all shopping channels. VP Level Job TitlesAscending to a VP-level position in retail management marks a significant step into the realm of executive leadership. Individuals at this echelon are tasked with driving overarching retail strategies, optimizing operations across multiple locations, and ensuring that the retail experience aligns with the brand's values and goals. Here are five key VP-level job titles in Retail Management, each representing a vital role in guiding the retail operations and growth of the company. Vice President of Retail Operations This title signifies a top-tier executive who is responsible for the overall performance of the retail outlets. The VP of Retail Operations ensures operational excellence, oversees store management, and implements policies and procedures that drive sales and customer satisfaction. VP of Retail Sales and Development Focusing on sales growth and business expansion, this role involves leading sales strategies and exploring new market opportunities. The VP of Retail Sales and Development is pivotal in driving revenue, managing key accounts, and expanding the company's retail footprint. VP of Retail Merchandising This role is central to product assortment and in-store visual merchandising. The VP of Retail Merchandising analyzes consumer trends, oversees inventory selection, and ensures that product presentation aligns with the brand's image and sales objectives. VP of Customer Experience Bridging the gap between retail operations and customer satisfaction, this role is focused on creating an exceptional shopping experience. The VP of Customer Experience develops strategies to enhance service quality, customer engagement, and loyalty programs. VP of Omnichannel Retail Recognizing the convergence of online and offline shopping experiences, this role oversees the integration of all retail channels. The VP of Omnichannel Retail ensures a seamless customer journey, aligning digital strategies with physical store operations to meet the evolving shopping behaviors. How to Advance Your Current Retail Manager TitleIn the dynamic world of retail, advancing your title as a Retail Manager in 2024 means not only managing daily operations but also demonstrating strategic leadership and innovation. To climb the retail ladder, you'll need to showcase a combination of operational excellence, team leadership, and customer-centric strategies. Here are key tips to propel your Retail Manager title to new heights. Master Operational Efficiency As a Retail Manager, streamlining store operations is crucial. Focus on optimizing inventory management, enhancing store layout for better customer flow, and implementing efficient checkout processes. Demonstrating your ability to increase operational efficiency can set you apart as a candidate for higher management roles. Excel in Team Leadership and Development The success of a retail store often hinges on the performance of its staff. Invest in your team by providing regular training, setting clear performance goals, and offering constructive feedback. A Retail Manager who can build a high-performing team is well-positioned for advancement. Adopt a Customer-First Mindset In retail, the customer experience is paramount. Work to understand and anticipate customer needs, and train your team to deliver exceptional service. A Retail Manager who enhances customer satisfaction and loyalty is invaluable and more likely to be considered for promotion. Drive Sales with Innovative Marketing To move up in retail management, you need to show that you can drive sales. Stay abreast of marketing trends and leverage them to create compelling promotions and events that attract and retain customers. Your ability to contribute to the store's profitability is a clear indicator of your readiness for a higher title. Embrace Technology and Analytics Retail is increasingly driven by data and technology. Familiarize yourself with the latest retail analytics tools to understand customer behavior and sales patterns. Use this information to make strategic decisions that improve store performance. A Retail Manager who is tech-savvy and data-oriented stands out as a candidate for advancement. Similar Retail Manager Careers & TitlesThe Retail Manager role is a dynamic position that serves as a cornerstone in the retail industry, requiring a blend of leadership, customer service, and business acumen. As a Retail Manager, understanding the landscape of related careers can provide valuable insights into the skills and experiences necessary to advance your title. By exploring these adjacent roles, you can identify opportunities for professional growth, diversify your skill set, and position yourself for upward mobility within the retail sector. Store Director Store Directors operate at a higher level than Retail Managers, overseeing multiple store locations or larger flagship stores. They focus on strategic planning, brand consistency, and driving overall business success. Retail Managers aiming to advance to this title need to develop a strong understanding of large-scale operations and corporate strategy. Supply Chain Manager Supply Chain Managers play a crucial role in the retail industry by ensuring that products are available when and where they are needed. As a Retail Manager, gaining expertise in supply chain logistics can lead to career advancement by demonstrating an ability to manage inventory effectively, reduce costs, and improve customer satisfaction. Human Resources Manager Human Resources Managers in retail are responsible for staff recruitment, training, and development, which are key components of a Retail Manager's duties. By honing skills in talent management and employee relations, Retail Managers can transition into HR roles, contributing to workforce planning and organizational culture. Visual Merchandising Manager Visual Merchandising Managers specialize in creating compelling store layouts and displays that enhance the shopping experience and drive sales. Retail Managers with a flair for design and an understanding of consumer psychology can leverage these skills to move into this creative and impactful role. Operations Manager Operations Managers focus on the efficiency and effectiveness of a company's day-to-day activities. Retail Managers who excel in streamlining processes, managing budgets, and improving operational workflows can advance their careers by transitioning into this role, which has a broader scope and often includes oversight of multiple departments. By exploring these related careers, Retail Managers can identify the pathways and skills needed to advance their titles and achieve their career goals within the retail industry. FAQs about Retail Manager TitlesHow do Retail Manager job titles vary across industries?Retail Management job titles adapt to sector-specific demands. In fashion, you might see 'Apparel Retail Manager', focusing on trend forecasting and inventory curation. For home improvement stores, titles such as 'Operations Retail Manager' are common, highlighting supply chain and vendor relations expertise. Luxury boutiques often use 'Boutique Manager' or 'Luxury Retail Manager', underscoring a premium customer experience. Supermarkets may employ 'Grocery Retail Manager', with an emphasis on perishable goods management. Each industry shapes Retail Manager roles to address it... [truncated]",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Retail Manager Job Titles"
+        },
+        {
+          "level": "h4",
+          "text": "Getting Started as a Retail Manager"
+        },
+        {
+          "level": "h2",
+          "text": "Types of Retail Manager Jobs"
+        },
+        {
+          "level": "h3",
+          "text": "Sales Floor Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Assistant Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Department Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Regional Retail Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Director of Retail Operations"
+        },
+        {
+          "level": "h3",
+          "text": "VP of Retail"
+        },
+        {
+          "level": "h3",
+          "text": "Chief Retail Officer (CRO)"
+        },
+        {
+          "level": "h2",
+          "text": "Retail Manager Job Title Hierarchy"
+        },
+        {
+          "level": "h3",
+          "text": "Assistant Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Senior Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "District Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Director of Retail Operations"
+        },
+        {
+          "level": "h2",
+          "text": "Explore Jobs"
+        },
+        {
+          "level": "h2",
+          "text": "Top Retail Manager Job Titles by Level"
+        },
+        {
+          "level": "h2",
+          "text": "Entry Level Job Titles"
+        },
+        {
+          "level": "h3",
+          "text": "Assistant Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Sales Supervisor"
+        },
+        {
+          "level": "h3",
+          "text": "Department Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Retail Management Trainee"
+        },
+        {
+          "level": "h3",
+          "text": "Customer Service Manager"
+        },
+        {
+          "level": "h2",
+          "text": "Mid Level Job Titles"
+        },
+        {
+          "level": "h3",
+          "text": "Assistant Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Department Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Visual Merchandising Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Operations Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Customer Experience Manager"
+        },
+        {
+          "level": "h2",
+          "text": "Senior Level Job Titles"
+        },
+        {
+          "level": "h3",
+          "text": "Assistant Store Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Sales Supervisor"
+        },
+        {
+          "level": "h3",
+          "text": "Department Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Retail Management Trainee"
+        },
+        {
+          "level": "h3",
+          "text": "Customer Service Manager"
+        },
+        {
+          "level": "h2",
+          "text": "Director Level Job Titles"
+        },
+        {
+          "level": "h3",
+          "text": "Director of Retail Operations"
+        },
+        {
+          "level": "h3",
+          "text": "Director of Merchandising"
+        },
+        {
+          "level": "h3",
+          "text": "Director of Store Development"
+        },
+        {
+          "level": "h3",
+          "text": "Director of Retail Marketing"
+        },
+        {
+          "level": "h3",
+          "text": "Director of E-commerce"
+        },
+        {
+          "level": "h2",
+          "text": "VP Level Job Titles"
+        },
+        {
+          "level": "h3",
+          "text": "Vice President of Retail Operations"
+        },
+        {
+          "level": "h3",
+          "text": "VP of Retail Sales and Development"
+        },
+        {
+          "level": "h3",
+          "text": "VP of Retail Merchandising"
+        },
+        {
+          "level": "h3",
+          "text": "VP of Customer Experience"
+        },
+        {
+          "level": "h3",
+          "text": "VP of Omnichannel Retail"
+        },
+        {
+          "level": "h2",
+          "text": "How to Advance Your Current Retail Manager Title"
+        },
+        {
+          "level": "h3",
+          "text": "Master Operational Efficiency"
+        },
+        {
+          "level": "h3",
+          "text": "Excel in Team Leadership and Development"
+        },
+        {
+          "level": "h3",
+          "text": "Adopt a Customer-First Mindset"
+        },
+        {
+          "level": "h3",
+          "text": "Drive Sales with Innovative Marketing"
+        },
+        {
+          "level": "h3",
+          "text": "Embrace Technology and Analytics"
+        },
+        {
+          "level": "h2",
+          "text": "Similar Retail Manager Careers & Titles"
+        },
+        {
+          "level": "h3",
+          "text": "Store Director"
+        },
+        {
+          "level": "h3",
+          "text": "Supply Chain Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Human Resources Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Visual Merchandising Manager"
+        },
+        {
+          "level": "h3",
+          "text": "Operations Manager"
+        },
+        {
+          "level": "h2",
+          "text": "FAQs about Retail Manager Titles"
+        },
+        {
+          "level": "h3",
+          "text": "How do Retail Manager job titles vary across industries?"
+        },
+        {
+          "level": "h3",
+          "text": "Are there any emerging job titles for Retail Managers that are gaining popularity?"
+        },
+        {
+          "level": "h3",
+          "text": "Which Retail Manager job title has the highest salary potential?"
+        },
+        {
+          "level": "h2",
+          "text": "Related Job Title Guides"
+        }
+      ],
+      "paragraphs": [
+        "Explore the most popular job titles, career levels, and alternative careers for Retail Managers in 2025.",
+        "Browse the latest Retail Manager jobs across levels, industries, locations, and more. Find your next role.",
+        "Driving regional success through strategic oversight, team leadership, and business growth",
+        "Optimizing stock control, ensuring efficient product availability and business success"
+      ],
+      "links": [],
+      "extraction_timestamp": "2025-09-25T23:38:15.796698"
+    },
+    "https://www.onetonline.org/link/summary/41-2031.00": {
+      "title": "41-2031.00 - Retail Salespersons",
+      "description": "",
+      "content": "Retail Salespersons 41-2031.00 Bright Outlook Updated 2025 Sell merchandise, such as furniture, motor vehicles, appliances, or apparel to consumers. Sample of reported job titles: Car Salesman, Customer Assistant, Retail Salesperson, Sales Associate, Sales Clerk, Sales Consultant, Sales Person, Sales Representative, Salesman See the easy-read overview for Retail Salespersons at My Next Move You will be leaving O*NET OnLine to visit our sister site My Next Move. You can return by using the Back button in your browser, or by choosing \u201cO*NET OnLine\u201d from the O*NET Sites menu at the bottom of any page in My Next Move. Yes, let\u2019s go No, stay here Don\u2019t ask again this session See the easy-read overview for Retail Salespersons at My Next Move for Veterans You will be leaving O*NET OnLine to visit our sister site My Next Move for Veterans. You can return by using the Back button in your browser, or by choosing \u201cO*NET OnLine\u201d from the O*NET Sites menu at the bottom of any page in My Next Move for Veterans. Yes, let\u2019s go No, stay here Don\u2019t ask again this session Ver la perspectiva general f\u00e1cil de leer para Vendedores Minoristas en Mi Pr\u00f3ximo Paso Saldr\u00e1 de O*NET OnLine para visitar nuestro sitio afiliado Mi Pr\u00f3ximo Paso. Puede regresar usando el bot\u00f3n Atr\u00e1s en su navegador, o eligiendo \u201cO*NET OnLine\u201d en el men\u00fa Sitios O*NET en la parte inferior de cualquier p\u00e1gina en Mi Pr\u00f3ximo Paso. S\u00ed, vamos No, qu\u00e9date aqu\u00ed No preguntar de nuevo para esta sesi\u00f3n Contents Occupation-Specific Information Overview TasksTechnology Skills Occupational Requirements Work ActivitiesDetailed Work ActivitiesWork Context Experience Requirements Job ZoneTraining & CredentialsApprenticeship Worker Requirements SkillsKnowledgeEducation Worker Characteristics AbilitiesInterestsWork ValuesWork Styles Workforce Characteristics Wages & EmploymentJob Openings More Information Related OccupationsProfessional Associations Occupation-Specific Information Tasks 5 ofAll 24 displayed (Show allShow top 5) Greet customers and ascertain what each customer wants or needs. Related occupations Recommend, select, and help locate or obtain merchandise based on customer needs and desires. Related occupations Compute sales prices, total purchases, and receive and process cash or credit payment. Related occupations Prepare merchandise for purchase or rental. Related occupations Answer questions regarding the store and its merchandise. Related occupations Maintain knowledge of current sales and promotions, policies regarding payment and exchanges, and security practices. Related occupations Demonstrate use or operation of merchandise. Related occupations Describe merchandise and explain use, operation, and care of merchandise to customers. Related occupations Ticket, arrange, and display merchandise to promote sales. Related occupations Inventory stock and requisition new stock. Related occupations Exchange merchandise for customers and accept returns. Related occupations Watch for and recognize security risks and thefts and know how to prevent or handle these situations. Related occupations Place special orders or call other stores to find desired items. Related occupations Clean shelves, counters, and tables. Related occupations Maintain records related to sales. Related occupations Open and close cash registers, performing tasks such as counting money, separating charge slips, coupons, and vouchers, balancing cash drawers, and making deposits. Related occupations Prepare sales slips or sales contracts. Related occupations Estimate and quote trade-in allowances. Related occupations Bag or package purchases and wrap gifts. Related occupations Help customers try on or fit merchandise. Related occupations Sell or arrange for delivery, insurance, financing, or service contracts for merchandise. Related occupations Estimate quantity and cost of merchandise required, such as paint or floor covering. Related occupations Rent merchandise to customers. Related occupations Estimate cost of repair or alteration of merchandise. Related occupations Find occupations related to multiple tasks back to top Technology Skills 5 ofAll 24 displayed (Show allShow top 5) Accounting software \u2014 Intuit QuickBooks ; Sage 50 Accounting Related occupations Cloud-based data access and sharing software \u2014 Google Drive Related occupations Computer aided design CAD software \u2014 Autodesk AutoCAD Related occupations Customer relationship management CRM software \u2014 Microsoft Dynamics ; Salesforce software Related occupations Data base user interface and query software \u2014 Database software; FileMaker Pro; Gift registry software; Microsoft Access ; 1 more Related occupations Desktop publishing software \u2014 Adobe InDesign Related occupations Development environment software \u2014 Eclipse IDE Related occupations Document management software \u2014 Adobe Acrobat ; Microsoft SharePoint Related occupations Electronic mail software \u2014 IBM Notes; Microsoft Outlook Related occupations Enterprise resource planning ERP software \u2014 Oracle PeopleSoft ; SAP software Related occupations Graphics or photo imaging software \u2014 Adobe Creative Cloud software ; Adobe Illustrator ; Adobe Photoshop ; SmugMug Flickr Related occupations Human resources software \u2014 Exact business software Related occupations Instant messaging software \u2014 Blink; GroupMe Related occupations Internet browser software Related occupations Inventory management software \u2014 Inventory management systems Related occupations Office suite software \u2014 Microsoft Office software Related occupations Operating system software \u2014 Apple macOS ; Handheld computer device software; Microsoft Windows Related occupations Point of sale POS software \u2014 iQmetrix RQ4 Retail Management System; Plexis Software Plexis POS; The General Store; TokenWorks Magnetic Card Reader; 33 more Related occupations Presentation software \u2014 Microsoft PowerPoint Related occupations Spreadsheet software \u2014 Microsoft Excel Related occupations Video conferencing software \u2014 Google Meet Related occupations Video creation and editing software \u2014 YouTube Related occupations Web page creation and editing software \u2014 Facebook ; LinkedIn; Social media sites Related occupations Word processing software \u2014 Google Docs ; Microsoft Word Related occupations Hot Technologies are requirements most frequently included across all employer job postings. See all 23 Hot Technologies for this occupation. back to top Occupational Requirements Work Activities 5 ofAll 19 displayed (Show allShow top 5) Performing for or Working Directly with the Public \u2014 Performing for people or dealing directly with the public. This includes serving customers in restaurants and stores, and receiving clients or guests. Related occupations Selling or Influencing Others \u2014 Convincing others to buy merchandise/goods or to otherwise change their minds or actions. Related occupations Getting Information \u2014 Observing, receiving, and otherwise obtaining information from all relevant sources. Related occupations Establishing and Maintaining Interpersonal Relationships \u2014 Developing constructive and cooperative working relationships with others, and maintaining them over time. Related occupations Making Decisions and Solving Problems \u2014 Analyzing information and evaluating results to choose the best solution and solve problems. Related occupations Communicating with Supervisors, Peers, or Subordinates \u2014 Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person. Related occupations Identifying Objects, Actions, and Events \u2014 Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events. Related occupations Updating and Using Relevant Knowledge \u2014 Keeping up-to-date technically and applying new knowledge to your job. Related occupations Working with Computers \u2014 Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information. Related occupations Handling and Moving Objects \u2014 Using hands and arms in handling, installing, positioning, and moving materials, and manipulating things. Related occupations Resolving Conflicts and Negotiating with Others \u2014 Handling complaints, settling disputes, and resolving grievances and conflicts, or otherwise negotiating with others. Related occupations Judging the Qualities of Objects, Services, or People \u2014 Assessing the value, importance, or quality of things or people. Related occupations Monitoring Processes, Materials, or Surroundings \u2014 Monitoring and reviewing information from materials, events, or the environment, to detect or assess problems. Related occupations Organizing, Planning, and Prioritizing Work \u2014 Developing specific goals and plans to prioritize, organize, and accomplish your work. Related occupations Processing Information \u2014 Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data. Related occupations Thinking Creatively \u2014 Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions. Related occupations Assisting and Caring for Others \u2014 Providing personal assistance, medical attention, emotional support, or other personal care to others such as coworkers, customers, or patients. Related occupations Interpreting the Meaning of Information for Others \u2014 Translating or explaining what information means and how it can be used. Related occupations Performing General Physical Activities \u2014 Performing general physical activities includes doing activities that require considerable use of your arms and legs and moving your whole body, such as climbing, lifting, balancing, walking, stooping, and handling materials. Related occupations back to top Detailed Work Activities 5 ofAll 24 displayed (Show allShow top 5) Gather customer or product information to determine customer needs. Related occupations Greet customers, patrons, or visitors. Related occupations Recommend products or services to customers. Related occupations Maintain records of sales or other business transactions. Related occupations Process sales or other transactions. Related occupations Set up merchandise displays. Related occupations Calculate costs of goods or services. Related occupations Answer customer questions about goods or services. Related occupations Review laws or regulations to maintain professional knowledge. Related occupations Reconcile records of sales or other financial transactions. Related occupations Prepare sales or other contracts. Related occupations Advise customers on the use of products or services. Related occupations Demonstrate products to consumers. Related occupations Explain technical product or service information to customers. Related occupations Monitor inventories of products or materials. Related occupations Purchase stocks of merchandise or supplies. Related occupations Estimate costs or terms of sales. Related occupations Assist customers with product selection. Related occupations Package materials or products. Related occupations Monitor work areas to provide security. Related occupations Arrange delivery of goods or services. Related occupations Sell products or services. Related occupations Clean work areas. Related occupations Arrange services or reservations for patrons. Related occupations Find occupations related to multiple detailed work activities back to top Work Context 5 ofAll 22 displayed (Show allShow top 5) Contact With Others \u2014 89% responded \u201cConstant contact with others.\u201d Related occupations Face-to-Face Discussions with Individuals and Within Teams \u2014 88% responded \u201cEvery day.\u201d Related occupations Deal With External Customers or the Public in General \u2014 64% responded \u201cExtremely important.\u201d Related occupations Telephone Conversations \u2014 90% responded \u201cEvery day.\u201d Related occupations Work With or Contribute to a Work Group or Team \u2014 50% responded \u201cExtremely important.\u201d Related occupations Frequency of Decision Making \u2014 71% responded \u201cEvery day.\u201d Related occupations Importance of Being Exact or Accurate \u2014 43% responded \u201cExtremely important.\u201d Related occupations Indoors, Environmentally Controlled \u2014 78% responded \u201cEvery day.\u201d Related occupations Determine Tasks, Priorities and Goals \u2014 44% responded \u201cSome freedom.\u201d Related occupations Spend Time Standing \u2014 46% responded \u201cContinually or almost continually.\u201d Related occupations Impact of Decisions on Co-workers or Company Results \u2014 47% responded \u201cVery important results.\u201d Related occupations Dealing With Unpleasant, Angry, or Discourteous People \u2014 59% responded \u201cOnce a week or more but not every day.\u201d Related occupations E-Mail \u2014 62% responded \u201cEvery day.\u201d Related occupations Physical Proximity \u2014 55% responded \u201cModerately close (at arm's length).\u201d Related occupations Spend Time Walking or Running \u2014 43% responded \u201cMore than half the time.\u201d Related occupations Level of Competition \u2014 39% responded \u201cExtremely competitive.\u201d Related occupations Coordinate or Lead Others in Accomplishing Work Activities \u2014 37% responded \u201cExtremely important.\u201d Related occupations Importance of Repeating Same Tasks \u2014 34% responded \u201cExtremely important.\u201d Related occupations Freedom to Make Decisions \u2014 29% responded \u201cA lot of freedom.\u201d Related occupations Time Pressure \u2014 50% responded \u201cOnce a month or more but not every week.\u201d Related occupations Spend Time Using Your Hands to Handle, Control, or Feel Objects, Tools, or Controls \u2014 27% responded \u201cContinually or almost continually.\u201d Related occupations Conflict Situations \u2014 38% responded \u201cOnce a week or more but not every day.\u201d Related occupations back to top Experience Requirements Job Zone TitleJob Zone Two: Some Preparation NeededEducationThese occupations usually require a high school diploma.Related ExperienceSome previous work-related skill, knowledge, or experience is usually needed. For example, a teller would benefit from experience working directly with the public.Job TrainingEmployees in these occupations need anywhere from a few months to one year of working with experienced employees. A recognized apprenticeship program may be associated with these occupations.Job Zone ExamplesThese occupations often involve using your knowledge and skills to help others. Examples include orderlies, counter and rental clerks, customer service representatives, security guards, upholsterers, tellers, and dental laboratory technicians.SVP Range(4.0 to < 6.0)back to top Training & Credentials State training Select a State Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware District of Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New Hampshire New Jersey New Mexico New York North Carolina North Dakota Ohio Oklahoma Oregon Pennsylvania Rhode Island South Carolina South Dakota Tennessee Texas Utah Vermont Virginia Washington West Virginia Wisconsin Wyoming American Samoa Guam Northern Mariana Islands Puerto Rico Virgin Islands Go Local training ZIP Code Go Certifications Find certifications nationwide State licenses Select a State Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware District of Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New Hampshire New Jersey New Mexico New York North Carolina North Dakota Ohio Oklahoma Oregon Pennsylvania Rhode Island South Carolina South Dakota Tennessee Texas Utah Vermont Virginia Washington West Virginia Wisconsin Wyoming American Samoa Guam Northern Mariana Islands Puerto Rico Virgin Islands Go back to top Apprenticeship Opportunities Start your career and build your skillset. Visit Apprenticeship.gov external site to learn about opportunities related to this occupation. back to top Worker Requirements Skills 5 ofAll 13 displayed (Show allShow top 5) Persuasion \u2014 Persuading others to change their minds or behavior. Related occupations Active Listening \u2014 Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times. Related occupations Service Orientation \u2014 Actively looking for ways to help people. Related occupations Speaking \u2014 Talking to others to convey information effectively. Related occupations Negotiation \u2014 Bringing others together and trying to reconcile differences. Related occupations Social Perceptiveness \u2014 Being aware of others' reactions and understanding why they react as they do. Related occupations Critical Thinking \u2014 Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems. Related occupations Active Learning \u2014 Understanding the implications of new information for both current and future problem-solving and decision-making. Related occupations Coordination \u2014 Adjusting actions in relation to others' actions. Related occupations Monitoring \u2014 Monitoring/Assessing performance of yourself, other individuals, or organizations to make improvements or take corrective action. Related occupations Reading Comprehension \u2014 Understanding written sentences and paragraphs in work-related documents. Related occupations Time Management \u2014 Managing one's own time and the time of others. Related occupations Writing \u2014 Communicating effectively in writing as appropriate for the needs of the audience. Related occupations back to top Knowledge 5 ofAll 6 displayed (Show allShow top 5) Sales and Marketing \u2014 Knowledge of principles and methods for showing, promoting, and selling products or services. This includes marketing strategy and tactics, product demonstration, sales techniques, and sales control systems. Related occupations Customer and Personal Service \u2014 Knowledge of principles and processes for providing customer and personal services. This includes customer needs assessment, meeting quality standards for services, and evaluation of customer satisfaction. Related occupations English Language \u2014 Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar. Related occupations Administration and Management \u2014 Knowledge of business and management principles involved in strategic planning, resource allocation, human resources modeling, leadership technique, production methods, and coordination of people and resources. Related occupations Mathematics \u2014 Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications. Related occupations Administrative \u2014 Knowledge of administrative and office procedures and systems such as word processing, managing files and records, stenography and transcription, designing forms, and workplace terminology. Related occupations back to top Education How much education does a new hire need to perform a job in this occupation? Respondents said: 63% responded: High school diploma or equivalent requiredmore info 19% responded: Less than high school diploma required 10% responded: Associate\u2019s degree required back to top Worker Characteristics Abilities 5 ofAll 9 displayed (Show allShow top 5) Oral Expression \u2014 The ability to communicate information and ideas in speaking so others will understand. Related occupations Oral Comprehension \u2014 The ability to listen to and understand information and ideas presented through spoken words and sentences. Related occupations Speech Clarity \u2014 The ability to speak clearly so others can understand you. Related occupations Speech Recognition \u2014 The ability to identify and understand the speech of another person. Related occupations Problem Sensitivity \u2014 The ability to tell when something is wrong or is likely to go wrong. It does not involve solvi... [truncated]",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Retail Salespersons 41-2031.00 Bright Outlook Updated 2025"
+        },
+        {
+          "level": "h3",
+          "text": "See the easy-read overview for Retail Salespersons at My Next Move"
+        },
+        {
+          "level": "h3",
+          "text": "See the easy-read overview for Retail Salespersons at My Next Move for Veterans"
+        },
+        {
+          "level": "h3",
+          "text": "Ver la perspectiva general f\u00e1cil de leer para Vendedores Minoristas en Mi Pr\u00f3ximo Paso"
+        },
+        {
+          "level": "h6",
+          "text": "Occupation-Specific Information"
+        },
+        {
+          "level": "h6",
+          "text": "Occupational Requirements"
+        },
+        {
+          "level": "h6",
+          "text": "Experience Requirements"
+        },
+        {
+          "level": "h6",
+          "text": "Worker Requirements"
+        },
+        {
+          "level": "h6",
+          "text": "Worker Characteristics"
+        },
+        {
+          "level": "h6",
+          "text": "Workforce Characteristics"
+        },
+        {
+          "level": "h6",
+          "text": "More Information"
+        },
+        {
+          "level": "h2",
+          "text": "Occupation-Specific Information"
+        },
+        {
+          "level": "h2",
+          "text": "Tasks"
+        },
+        {
+          "level": "h2",
+          "text": "Technology Skills"
+        },
+        {
+          "level": "h2",
+          "text": "Occupational Requirements"
+        },
+        {
+          "level": "h2",
+          "text": "Work Activities"
+        },
+        {
+          "level": "h2",
+          "text": "Detailed Work Activities"
+        },
+        {
+          "level": "h2",
+          "text": "Work Context"
+        },
+        {
+          "level": "h2",
+          "text": "Experience Requirements"
+        },
+        {
+          "level": "h2",
+          "text": "Job Zone"
+        },
+        {
+          "level": "h2",
+          "text": "Training & Credentials"
+        },
+        {
+          "level": "h2",
+          "text": "Apprenticeship Opportunities"
+        },
+        {
+          "level": "h2",
+          "text": "Worker Requirements"
+        },
+        {
+          "level": "h2",
+          "text": "Skills"
+        },
+        {
+          "level": "h2",
+          "text": "Knowledge"
+        },
+        {
+          "level": "h2",
+          "text": "Education"
+        },
+        {
+          "level": "h2",
+          "text": "Worker Characteristics"
+        },
+        {
+          "level": "h2",
+          "text": "Abilities"
+        },
+        {
+          "level": "h2",
+          "text": "Interests"
+        },
+        {
+          "level": "h2",
+          "text": "Work Values"
+        },
+        {
+          "level": "h2",
+          "text": "Work Styles"
+        },
+        {
+          "level": "h2",
+          "text": "Workforce Characteristics"
+        },
+        {
+          "level": "h2",
+          "text": "Wages & Employment Trends"
+        },
+        {
+          "level": "h2",
+          "text": "Job Openings on the Web"
+        },
+        {
+          "level": "h2",
+          "text": "More Information"
+        },
+        {
+          "level": "h2",
+          "text": "Related Occupations"
+        },
+        {
+          "level": "h2",
+          "text": "Professional Associations"
+        },
+        {
+          "level": "h3",
+          "text": "O*NET Ally"
+        },
+        {
+          "level": "h5",
+          "text": "National Associations"
+        },
+        {
+          "level": "h5",
+          "text": "Accreditation, Certification, & Unions"
+        },
+        {
+          "level": "h3",
+          "text": "Loading..."
+        }
+      ],
+      "paragraphs": [
+        "Sell merchandise, such as furniture, motor vehicles, appliances, or apparel to consumers.",
+        "Sample of reported job titles: Car Salesman, Customer Assistant, Retail Salesperson, Sales Associate, Sales Clerk, Sales Consultant, Sales Person, Sales Representative, Salesman"
+      ],
+      "links": [],
+      "extraction_timestamp": "2025-09-25T23:38:18.408986"
+    }
+  }
+}
+
+## Step 3
+Action: tool='reddit_search' tool_input={'query': 'retail', 'operation_mode': 'search_only', 'subreddit': 'retail', 'time_filter': 'month', 'sort': 'new', 'limit': 10, 'max_posts': 20} log="\nInvoking: `reddit_search` with `{'query': 'retail', 'operation_mode': 'search_only', 'subreddit': 'retail', 'time_filter': 'month', 'sort': 'new', 'limit': 10, 'max_posts': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"retail","operation_mode":"search_only","subreddit":"retail","time_filter":"month","sort":"new","limit":10,"max_posts":20}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--b9d66ec2-80e2-430e-96eb-526b106361e9')]
+Observation: Searching r/retail found 10 posts:
+Post Title: 'Yes. The retail life is real'
+                    User: Bambam302014
+                    Subreddit: r/retail:
+                    Text body: 
+                    Post URL: https://i.redd.it/jndf7ilgedrf1.jpeg
+                    Post Category: N/A.
+                    Score: 30
+
+Post Title: 'What is a good phrase to use when customers come to me for a known discontinued product?'
+                    User: eru777
+                    Subreddit: r/retail:
+                    Text body: I work at a hardware store for home appliance spares. Fridges, TV remotes etc. I would have at least 5-20 customers per week for discontinued products. They know it's discontinued for years, so it's not possible for me (or anyone else) to order it, and there is no known alternative.
+
+Still, desperate customers (e.g. for grandma's 40 year old pressure cooker) will still come up to me or endlessly wander the streets for it and ask if we "maybe have it in stock" They know it's been discontinued for years, maybe decades and **no one in the world** has it and it **will never be in production again**. Often big companies will tell them to look at stores such as ours to get them off their back. Then they start wandering off every store to find the holy grail (e.g. a discontinued valve for a pressure cooker, a belt for a 50 year old washing machine, *yes they do last that long sometimes*).
+
+Let us ignore the fact that it's physically impossible for me to have a 40 year old spare part in stock (just think of the logistics of that, for 100k+ different models), what's a good and respectable way for me to say I don't have it? I'm getting real tired of this so I need a good, expressive yet kind phrase to let them know it's something that is a lost cause.
+                    Post URL: https://www.reddit.com/r/retail/comments/1nq8okq/what_is_a_good_phrase_to_use_when_customers_come/
+                    Post Category: N/A.
+                    Score: 19
+
+Post Title: 'Starting new job tomorrow - dreading it. It will get better right?'
+                    User: Dry-Classic-0000
+                    Subreddit: r/retail:
+                    Text body: Not much experience in retail but it was close to my place so. I will working 2 on 2 off. Shift starts at 8 and ends at 22:30. We can sit but taking bathroom breaks and lunch breaks is kind of problematic. I have to ask the adjacent place to look out and it sounded like a hassle to me. I can eat at the place if I just crouch down lol. I guess I can just power through 2 days and rest for 2. I mean I will be fine right haha? I have keep this job for at least 6-7 months and pay off some of my debts. 
+Its a jewelry store at the mall. And the inventory counting kind of confused me and im scared i might mess it up too. Any advice is appreciated 
+                    Post URL: https://www.reddit.com/r/retail/comments/1nq7ej4/starting_new_job_tomorrow_dreading_it_it_will_get/
+                    Post Category: N/A.
+                    Score: 4
+
+Post Title: 'Return/Refund, WTF'
+                    User: Fair_Silver_2871
+                    Subreddit: r/retail:
+                    Text body: So I had to buy a pair of dress pants last minute. I ended up going to Kohls to purchase them. Since I was in such a hurry, the event was very last minute literally, I ended up purchasing two pairs. I did not have time to try them on at the store. 
+
+So I bought both of them, entered my mom’s phone number (like membership) for her discount or to earn her points it’s just a habit because I never shop at stores like that. 
+
+Fast forward 2 weeks , I still have the second pair that is new, I go to town and go to return them but I lost the receipt, they tell me that my card does not match the card that purchased them. 
+
+I then proceed to pull up my bank statements showing it was that specific card on that specific date. They keep telling me “I’m confused” that really pissed me the fuck off. 
+
+But anyways they opted to refund to the “card” they had on file for the purchase. 
+
+That was one month ago. I still never got a refund. And these funds went to an imaginary card. 
+
+
+So wtf do I do now? 
+
+It’s only $60 and I don’t really care but I really do feel like stirring up the pot and going up the chain to see what I can get out of it at this point… I get super bored during my work so give me some opinions other that I’m dumb for loosing my receipt!
+
+I have my bank statements and their receipt showing the funds going to a completely separate card. 
+                    Post URL: https://www.reddit.com/r/retail/comments/1nq0qd6/returnrefund_wtf/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: '3505'
+                    User: Perfect_Fox_618
+                    Subreddit: r/retail:
+                    Text body: 
+                    Post URL: /r/menards/comments/1noq2xc/3505/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Things customers do that piss me off as a produce stocker'
+                    User: ClassicInside4645
+                    Subreddit: r/retail:
+                    Text body: 
+                    Post URL: /r/wegmans/comments/1nmcuai/things_customers_do_that_piss_me_off_as_a_produce/
+                    Post Category: N/A.
+                    Score: 5
+
+Post Title: 'Are all retail jobs require working the cash register even if the position says “stocking or merchandising?”'
+                    User: popcornlulu11
+                    Subreddit: r/retail:
+                    Text body: Stores like hobby lobby, old navy, jcpenny all have titles like “operations associate” but it sounds too good to be true NOT to operate a register and managers wanting you to sell loyalty and points cards to customers 
+                    Post URL: https://www.reddit.com/r/retail/comments/1npati2/are_all_retail_jobs_require_working_the_cash/
+                    Post Category: N/A.
+                    Score: 14
+
+Post Title: 'Is this even legal?'
+                    User: JoZaJaB
+                    Subreddit: r/retail:
+                    Text body: So I work at a store with a free membership system that just requires a phone number and email address to sign up. 
+
+Recently, my manager told me that I wasn't getting enough customers to sign up for our membership and that there could be consequences if don't get my numbers up. I already ask every customer if they want to sign up but they usually decline. I told that to my manager, and they told me to just ask for the customer's phone number and email address before each transaction and sign them up without telling them if the computer shows that they aren't signed up. They said that it's what all the mangers and employees with the highest sign up rates are doing.
+
+I can't argue with the results, but at the same time it feels really wrong. It's free to sign up, but this still has to be some type of fraud, right?
+                    Post URL: https://www.reddit.com/r/retail/comments/1novvjs/is_this_even_legal/
+                    Post Category: N/A.
+                    Score: 222
+
+Post Title: 'I am stupid as HELL!'
+                    User: lefleurgolf
+                    Subreddit: r/retail:
+                    Text body: Hey y'all, I am a manager and the only worker inside of a bookstore.
+
+To cut to the chase, I basically gave away $2k in products because I for sure got scammed by a customer with a fraudulent credit card. I've already told my boss, and told our regional LP manager, in which all I was told was to just be more cautious in the future, and that transactions like such have been happening more frequently in the region.
+
+I feel SO stupid man, it's an honest mistake and it's insane how unfazed my boss was once I brought it up to her. My regional manager is coming to visit the store tomorrow and I was thinking of just being upfront with him as well on the matter, but not completely sure yet. I don't know how I wasn't fired immediately, I feel like such a fucking dumbass!
+
+Would anyone like to share some words of advice/comfort, or stories of their own mistakes? I cannot get this off of my mind and probably won't for the entire week lol.
+                    Post URL: https://www.reddit.com/r/retail/comments/1nnwyb7/i_am_stupid_as_hell/
+                    Post Category: N/A.
+                    Score: 52
+
+Post Title: 'is the 1hr music loop in retail a form of psychological torture'
+                    User: huge_sandcastle
+                    Subreddit: r/retail:
+                    Text body: 
+                    Post URL: /r/retailhell/comments/1nnbn37/is_the_1hr_music_loop_in_retail_a_form_of/
+                    Post Category: N/A.
+                    Score: 22
+
+
+## Step 4
+Action: tool='reddit_search' tool_input={'query': 'retail workflows frustrations United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'sort': 'new', 'limit': 10, 'max_posts': 20} log="\nInvoking: `reddit_search` with `{'query': 'retail workflows frustrations United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'sort': 'new', 'limit': 10, 'max_posts': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"retail workflows frustrations United States","operation_mode":"search_only","subreddit":"entrepreneur","time_filter":"month","sort":"new","limit":10,"max_posts":20}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--aa2d1129-d787-4080-b9e4-e4a832b3724b')]
+Observation: Searching r/entrepreneur found 10 posts:
+Post Title: 'Shut Down My Amazon FBA + Shopify Store (20k Units in Storage) Trying to Revive It. Any Advice?'
+                    User: Brave-Broccoli135
+                    Subreddit: r/Entrepreneur:
+                    Text body: Hey everyone,
+I ran an ecommerce brand selling eco-friendly laundry detergent sheets we were on both Shopify and Amazon FBAand had solid traction for a while. But by the end of 2023, things just got too expensive to sustain FBA fees, ads, logistics so we had to shut down.
+Now I’m sitting on almost 20,000 units of inventory and looking for ways to restart or pivot.
+Here’s what we’ve done so far:
+* The product is strong: 64-load laundry detergent sheets we’re literally half the price of major eco brands that only offer 32 loads
+* We tried to get into stores (almost landed Walmart, but SKU issues held us back)
+* We’ve collaborated with non-profits, tried selling to residential homes and students, and even donate 20% of profits to charity
+We did vendor markets, handed out 500+ samples, and only saw 2 sales come from that
+Product is not made in Canada, which hurt some retailer interest
+We’ve clearly hit roadblocks, but I still believe in the product and mission. So now I'm looking at:
+Relaunching via Shopify + FBA
+Selling to wholesalers, retailers, or distributors
+Exploring B2B (gyms, student housing, Airbnb hosts, etc.)
+Open to collabs or partnerships, esp. with influencers or eco-friendly brands
+If you’ve been through something similar or have any ideas, I’d love to hear them. Open to feedback, intros, or even creative pivots.
+Thanks in advance for reading!
+
+
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nqf26m/shut_down_my_amazon_fba_shopify_store_20k_units/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'What do I do here? Am I supposed to negotiate on Alibaba?'
+                    User: SpellEvening509
+                    Subreddit: r/Entrepreneur:
+                    Text body: Hi! I have finally decided to start getting a product I have been creating (in my head) made. It is something that I don’t believe is already out there but it is a combination of two items that are popular and often made at the same factories/with the same skills. 
+I have got in contact with a handful of manufacturers and most say they are able to make it (one actually said it was simple as just a combination of two things they already did). I feel that some companies don’t fully understand what I am requesting and am worried that if I get a sample it will be only one of the two aspects of the design I am requesting (around the sampling stage with where the messages are at). A lot of the manufacturers seem quite volatile in their responses and I’m worried that if I go back on the chat progress and I ask more questions they will get annoyed or just stop replying. How should I go about this?
+Some of the manufacturers requested how much I wanted to have produced, however, most of the manufacturers I asked what the minimum order quantity was so they decided what the minimum produced would be (got from around 500-1000pcs). I really cannot afford to drop that much money on my first batch of products. Especially when I don’t know the demand and how much will get sold. Of course, if it goes successfully I will continue to purchase in the future (and continue using and buying from them) but I just don’t have the tens of thousands to use right now as things are very tight (though I am willing to use some savings and continue working to afford this, but it will just have to be on a smaller scale to start). Will I have to negotiate on MOQ? Again, I’m worried they will get frustrated or stop responding. 
+Also, am I expected to negotiate on the sample cost? On the product I used to find all the manufacturers off (you know how I said it was made from two products, I searched up the product that it was most similar to in order to find results of people that have the highest chance of being able to manufacture my idea) most had an estimated sample cost on the main page. When I requested sample costs they were all at least double and were very varied in price, from $40USD to $120USD (but the cheapest sample was the company that stated the highest MOQ), of course I expected a custom order to be a little more but I don’t think that the business would even be feasible if they all costed around that just to produce (I know sample cost are more, but also, what if they think I am willing to pay higher prices and try to charge more when I order bulk as well?). I want to buy a couple of different samples to choose the best manufacturers (is this the best way to go??) but I don’t have that initial money just to drop on samples (I am in Australia, so price doubles for me and then shipping on top). 
+What do I do here? Am I expected to negotiate? Is there a way to go about it in order to try not to offend them or get ghosted? I really want to try and make this work but it all seems quite overwhelming in terms of costs at the moment. Do you think they will negotiate on MOQ? Is that even something I can do? What would you guys do in my situation? How can I go about this in hopes of setting all this up best (having good products, good relationships with manufacturers, buyers for products, getting known)?
+Thank you! Sorry for the long read 🤍
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nobpa6/what_do_i_do_here_am_i_supposed_to_negotiate_on/
+                    Post Category: N/A.
+                    Score: 7
+
+Post Title: 'honestly never thought i'd be stalking my competitors like this but here we are lol'
+                    User: MarcusDaEntrpnr
+                    Subreddit: r/Entrepreneur:
+                    Text body: so i run this small outdoor gear shop, been there for a couple years now. business is decent but you know how it is in the outdoor space - everyone copies everyone and gear pricing changes daily. im just winging it at this point lol
+
+  
+anyway this past winter i completely missed that rei dropped their down jacket prices by like 30%. lost two regular customers who came in asking why my jackets were so much more expensive. honestly that stung pretty bad.
+
+  
+started checking competitor sites manually every morning like some kind of weirdo. rei, patagonia, backcountry, all the big names. took me forever and i kept missing stuff anyway because theres just mountains of data lol
+
+  
+tried a couple different tools to automate this. first one was way too expensive for a small shop like mine, second one kept breaking and support was terrible. was getting pretty frustrated tbh.
+
+  
+then someone on reddit mentioned this tool called tracksimple in some random comment about business automation. took me like 3 weeks to actually try it because i was procrastinating hard. setup was kinda annoying at first but now i dont have to check 15 different sites every morning.
+
+  
+not perfect - wish it had more customization options and it glitched twice last month. but beats going insane manually stalking competitor websites you know? customer support actually helped fix the glitches too which was surprising.
+
+  
+anyone else deal with this competitor pricing madness in retail? feels like im always playing catchup these days
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nkptqs/honestly_never_thought_id_be_stalking_my/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'Brokerage recommendations - Quiet Light, Website Closers, Latona's, and other'
+                    User: mfing-coleslaw
+                    Subreddit: r/Entrepreneur:
+                    Text body: Been in business for a little over 7 years in the Automotive space. My business is ecom/dropship but there was previously a retail presence which I got rid of to spend more time with my growing family. 
+
+  
+I have a product that my business is the biggest seller of in the United States, and we have exclusive pricing with our distributor for. This product, like nearly every product in the automotive space, is made in China. We had some major complications with inventory during COVID. Ever since then there have been minor steps made to shift to USA production. When Trump got re-elected the decision was officially made despite not being 100% ready for the move. This year from Jan-March I was down to selling C/D tier SKUs because a lot of the main stuff was running out due to not reordering from China. It was all supposed to work out though to pick back up in March/April for the USA made units to hit. Well, as anything would go, there were some issues with the process which have since been ironed out, but it meant that the March/April timeline didn't work out. So from April through the end of July I didn't have shit to sell so I just took it as a little break with the family. Some units started arriving in late July but things are just now getting going again. However, it will probably be the end of the year before inventory is where it needs to be to be rolling good again. 
+
+  
+My profit after add-backs for 2023- 373K
+
+My profit after add-backs for 2024- 434K
+
+My profit after add-backs for TTM- 273K
+
+  
+(Numbers are varying a little as we are still working through the add-backs)
+
+  
+Quiet Light is wanting to do a 2x valuation for TTM. So around 550k sale
+
+Website Closers is wanting to do a 2-3x valuation on 2024. So around 1m, but they say that it will probably take an earn out, seller financing, or some other incentive to get this valuation of 1m, and a sale of around 500-750 is more likely. 
+
+Latonas is wanting to do 4x valuation for TTM. So around 1.15m sale
+
+  
+My personal thoughts, Quiet Light seems more about getting it sold and getting it sold quickly. I would hope it would sell for 550k pretty fast and easy, but I don't really want to go that low on it. I would like to get as close to 1m as possible and I am aware that I need to get sales back up but the guy at Latonas made a great point. I have been in business for 7 years and done a lot to the business. I have carved out a place in my industry that is sort of my own with my exclusive pricing, and with the manufacturing moving to the USA I have solved a big problem for the future of the business. So should I really be punished for bead sales during a necessary transition period? One that many competitors have not made and will be way behind on. I also spent 2024 getting rid of the retail store, getting rid of bigger expenses, and making the business pretty hands off. There are still customer service and sales aspects I have to do on a daily basis but as much of the business is automated as can be. I was working 10-12 hours 6 days a week in 2023 and in 2024 I was working 2-4 hour days 5 days a week. So it has gone from a 60-72 hour a week job, to a 10-20 hour a week business. 
+
+  
+I get that the smart thing to do would be to wait and rebound sales and then list it, but I decided to sell the business back in March/April when all this started occurring. I ran my business through COVID and countless other hurtles and I am tired of the stress and mental strain that comes with a business. I have a 2 year old and a 2 month old and I want to just take the next few years off to spend with them until they go off to grade school. I am just tired and I know it is not the ideal time to sell but it is the right time for me to sell for personal reasons. I am not selling it to get rid of the work because I have some billion dollar new venture. I am selling it to fund a few years off, so I need to get as much for it as I can to not only afford to live but also try to mentally and emotionally justify getting rid of my "baby" of 7 years. 
+
+  
+So others that have sold through this tariff dip or in similar situations, how did that affect your sale, what did you do, and where are you now? Also open to any and all brokers that can get me a sale for as much as possible without it taking a year to happen? 
+
+  
+I am really needing guidance here because signing with any of them means a 3-6 month commitment and I don't want to have to deal with a bunch of tales or double commissions. I want to pick the right broker the first time but I also don't want to settle for a lower valuation just because of a bad year due to some manufacturing changes.
+
+
+
+
+
+
+
+
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1njh47w/brokerage_recommendations_quiet_light_website/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Did my first sales call yesterday and the prospect gave me feedback - would love expert insights'
+                    User: Black_hole8000
+                    Subreddit: r/Entrepreneur:
+                    Text body: Sorry for the long post I just wanted to give as much context context as possible to get as much feedback as possible. Be brutally honest.
+
+I co founded a YouTube video editing agency with my wife, yesterday I had my first sales call. During the call I focused fully on the client, I did not try to sell or push anything. Just asked him about his business his YouTube channel what obstacles does he have what he envisions for it in the future, than according to his answers I explained our services that can be of help to him in the short and long run he said he just wants video editing for now till he confirms we're a good fit then we can move to a bigger package, than proceeded to ask about workflow and other relevant stuff. 
+
+In the end when he asked for a quote I said I'll send it to you withing the hour (needed to consult my wife cuz she does the editing while I handle marketing and sales). he said he feels like we connected and he likes me so he'll give me feedback, he said he wished there was a presentation explaining for example workflow to help him visualise, and he said he wished I was more salesy, I didn't want to be too salesy to not disrupt the connection I created with him and to not seem transactional, I confidently stated that we can deliver what he wants and more, even offered advice on what he should do since he's just starting and we have a modest experience already. 
+
+So my questions are:
+- should I be more salesy next time? Or focus more on the connection like I did?
+- should I include a presentation? Note that there is nothing particularly complicated. 
+- any other feedback is welcome 
+
+PS: he said he liked me so he'll look past that, he just wanted to help me improve my process which I believe that is his intention. I sent him the quote a d waiting for his reply
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nd9d59/did_my_first_sales_call_yesterday_and_the/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Cashflow will kill us'
+                    User: NikhilSaif
+                    Subreddit: r/Entrepreneur:
+                    Text body: So I have a textile company that sells fabric B2C . The workflow is simple - Source the fabric from supplier > supply the fabric to the retailer > the retailer sells to the customer > collect payment from retailer. The problem is that we pay the supplier upfront and supply to the retailer on credit ( credit cycle of a year with payment installments given out every 3 months ). I am new in business, so the supplier is not ready to give us the fabric on credit and the retailer is not ready to shorten the credit cycle as it is the industry practice. I am not ready to take debt or loc as I'm not familiar with the business and the nuances of debt as we are too early. The business is growing though, there is demand for the product but till now the supplier is paid from out of my pocket and i dont know how we can keep financing new inventory purchases as the demand grows. How can I solve this? Thanks 
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nd553n/cashflow_will_kill_us/
+                    Post Category: N/A.
+                    Score: 2
+
+Post Title: 'I would like some advice in terms of finding space for my small food business and retail idea on a shoestring budget?'
+                    User: kosar7
+                    Subreddit: r/Entrepreneur:
+                    Text body: I am currently working on making my small retail and food business idea come alive. I originally thought of buying or leasing a commercial property but recently came across the idea of making a business on a shoestring budget. I decided on two options but not sure which one would make more sense for me and I tried using AI to help me decide but still would like an opinion of a person who has a little more experience. 
+
+My retail idea would deal with selling artisan products from around the world similar to the sort of products you would find in World Market (textiles, kitchenware, clothes, jewelry, tableware, food and drinks.) but would include a gift/care package service and would be more curated while supporting small businesses and artists. Then for my food idea, originally I wanted to create a cafeteria style restaurant but decided instead the best option for me as of right now is to create packaged or premade food instead. I am based in NJ and my businesses will be registered in the same state.
+
+The issue I am having is which of the following options are best to use since I need to be able to receive shipments from suppliers and to store items including ones that need to be refrigerated while also having a professional address since some suppliers have claimed they do not distribute to companies that do not have a professional address. 
+
+  
+**Options:**
+
+(1) Virtual Office (For Shop) +  Shared Commercial Kitchen / Food Incubator (For Eatery)
+
+* The virtual offices I have found claim to provide a professional address, dedicated phone number, private office, access to worldwide business lounges, and discounts on day offices, meeting rooms and video conferencing. 
+* Shared Commercial Kitchen / Food Incubator has storage, equipment, and  Co packing, contract manufacturing, marketing assistance
+
+(2) Virtual Mailbox Service (Through USPS or UPS) + Self Storage (For Shop) and Shared Commercial Kitchen / Food Incubator (For Eatery)
+
+* Virtual Mailbox Service = $5 - 50/month. 
+*  Self Storage  = Some offer free one month and then can be as low as $40.
+* There are some spaces with office space, found one in Craigslist for $500
+
+Thank you in advance.
+
+
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nco0d4/i_would_like_some_advice_in_terms_of_finding/
+                    Post Category: N/A.
+                    Score: 2
+
+Post Title: 'I used ChatGPT to analyse 3,000+ high-performing ads and turned it into a marketing newsletter'
+                    User: Character_Magician_5
+                    Subreddit: r/Entrepreneur:
+                    Text body: Hey everyone! I've been lurking here for a while and wanted to share something I've been working on that combines my love for marketing with ChatGPT's analysis capabilities.
+
+i'm a performance marketer who was constantly frustrated by how hard it is to find good ad inspiration, you know the struggle of scrolling through Meta Ad Library for hours and finding nothing useful. 
+
+so I started using ChatGPT to help me analyze high-performing ads from hundreds of brands, and honestly, it's been a game changer. I'll feed it ad screenshots and ask it to break down the psychology, copywriting patterns, and why certain creatives work so well. 
+
+The insights it provides are incredible, stuff I would never have caught on my own. I've been collecting these analyses for months now, and 
+
+i recently decided to turn it into a weekly newsletter called theadvault.co.uk where I share the best ads I find along with ChatGPT's breakdowns of why they're effective. 
+
+it's completely free because I genuinely believe this kind of actionable marketing knowledge shouldn't be gatekept behind paywalls. 
+
+i'm not trying to sell anyone anything, I just think fellow marketers (and anyone curious about persuasion and psychology) might find value in seeing real ads that are driving results right now, plus understanding the "why" behind what makes them work. 
+
+if you're interested in marketing, copywriting, or just curious about how ChatGPT can analyze creative content, theadvault.co.uk might be worth checking out. 
+
+i'd also love to hear if anyone else is using ChatGPT for similar marketing analysis, always looking to improve my prompts and workflow!
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nbfc6c/i_used_chatgpt_to_analyse_3000_highperforming_ads/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'Does anyone else struggle with people not trusting your guarantee?'
+                    User: Rabz_123
+                    Subreddit: r/Entrepreneur:
+                    Text body: I keep hitting the same wall with our guarantees. We'll put something solid out there - "we guarantee X" - and without fail, people come back with "yeah right, everyone says that."
+
+It's so frustrating because we genuinely stand behind what we promise. But I get why people are skeptical - they've been burned before by companies that talk a big game and then disappear when it's time to make good on their word.
+
+Anyone else run into this? I'm trying to figure out:
+
+* How do you make your guarantee sound legit instead of like typical marketing BS?
+* Are testimonials and reviews better than just stating the guarantee?
+* Or is this just something you have to build over time by actually following through?
+
+Really curious how other people handle this issue.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nbctow/does_anyone_else_struggle_with_people_not/
+                    Post Category: N/A.
+                    Score: 6
+
+Post Title: 'Why do companies sponsor sports teams and live events and local institutions unrelated to the products they sell and industry they are involved in? Not just that but often to the point of big profits loss with no advancements in the specific industry they sponsored in?'
+                    User: NaturalPorky
+                    Subreddit: r/Entrepreneur:
+                    Text body: When I lived at the borders of North Carolina as an exchante student and would take trips to nearby states, I remember seeing a theatre sponsored by Dominion Electric in one of the other states which IIRC an local electric utility company. That they would fund for various shows from concerts to plays and operas and skits. They'd even occasionally hire expensive professionals from various entertainment industries like Broadway stars and niche genre famous Indie bands for their events.
+
+It reminds me that in the anime Attack No. 1 which is about a girls volleyball at one point the protagonist in desperate search of money decided to dropout of school and play for tone of the various contemporary companies at the time who were major national business whose headquarters were in Tokyo. The protagonsit and her team mates were literally being played to play volleyball at a low tier professional level by different corporations who had nothing to do with sports at all from laundry detergent makers to computer tech developers and fancy handbag retail sellers. And so much more. IIRC the first professional game she played in this arc was against a volleyball team sponsored by a major gas station chain in Japan (that still survives today)!
+
+You just have to see how Bill Gates not only crowed funded charitie but also, while ridrectly related to the computer industry, how Microsoft held video and PC game tournaments with no profits from the spectators and participants at a loss since the 90s all the way up to today and more unrelated to computer tech all the libraries that got new technology and raw cash.
+
+So I'm wondering what the purpose behind this Why would the the Army National Guard not only have a race car driver paint their logo on a Nascar team but even sponsor the same Nascar driver fully as a professional career sportsman? Why would a cereal company like General Mills hold various anime and comics stalls a conventions and also fund book fairs for little children? Or the fact Apple pays for concerts in New York City? Why waste all this money on stuff not related to company's industry that don't bring any profits back at all? Esp when the sports team they fund don't win any victories at all as seen in the military interservice football teams where Navy has won a long streak of victories for a long time before the 2000s?
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1naz8nk/why_do_companies_sponsor_sports_teams_and_live/
+                    Post Category: N/A.
+                    Score: 1
+
+

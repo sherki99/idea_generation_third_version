@@ -1,0 +1,143 @@
+{
+  "domain": "healthcare",
+  "country": "Morocco",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Healthcare Data Management System",
+      "market_size_estimate": 16000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "Health connect",
+          "Wibmo",
+          "MediX"
+        ],
+        "indirect_competitors": [
+          "Excel spreadsheets",
+          "Manual record keeping"
+        ],
+        "pricing_ranges": [
+          "$30-100/month discovered"
+        ],
+        "feature_gaps": [
+          "Lack of integration with existing systems",
+          "Difficult user interfaces",
+          "Inadequate reporting features"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Budget mentions in healthcare forums",
+          "ROI studies on time saved vs cost"
+        ],
+        "estimated_price_range": "$50-120/month",
+        "budget_score": 9
+      },
+      "market_access": {
+        "primary_channels": [
+          "Healthcare webinars",
+          "LinkedIn groups",
+          "Local medical conferences"
+        ],
+        "content_opportunities": [
+          "SEO for healthcare management tools",
+          "Educational content on data management"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    },
+    {
+      "pain_id": 2,
+      "problem_title": "Telemedicine Platform for Rural Health Services",
+      "market_size_estimate": 8000,
+      "market_size_score": 8,
+      "competition_analysis": {
+        "direct_competitors": [
+          "DabaDoc",
+          "YAPILI Health"
+        ],
+        "indirect_competitors": [
+          "Google Meet",
+          "WhatsApp calls for consultations"
+        ],
+        "pricing_ranges": [
+          "$100-350/month depending on features"
+        ],
+        "feature_gaps": [
+          "Connectivity issues in rural areas",
+          "Insufficient local language support"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Reports of healthcare institutions' spending on telehealth",
+          "Discussions on affordability in forums"
+        ],
+        "estimated_price_range": "$80-250/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "Health NGOs",
+          "Government health initiatives"
+        ],
+        "content_opportunities": [
+          "SEO for telemedicine practices",
+          "Community outreach programs"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.25,
+      "recommendation": "Moderate Priority"
+    },
+    {
+      "pain_id": 3,
+      "problem_title": "Admin Task Automation for Healthcare Facilities",
+      "market_size_estimate": 12000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "Qventus",
+          "Kno2"
+        ],
+        "indirect_competitors": [
+          "Manual scheduling systems",
+          "Outsourced administrative services"
+        ],
+        "pricing_ranges": [
+          "$40-150/month based on size/domains"
+        ],
+        "feature_gaps": [
+          "Lack of customizable workflows",
+          "Insufficient patient communication features"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Healthcare facilities' budget allocations to admin solutions",
+          "Time efficiency studies shared on platforms"
+        ],
+        "estimated_price_range": "$50-100/month",
+        "budget_score": 9
+      },
+      "market_access": {
+        "primary_channels": [
+          "LinkedIn targeting healthcare administrators",
+          "Medical software review sites"
+        ],
+        "content_opportunities": [
+          "SEO targeting administrative efficiency",
+          "Networking through local health associations"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    }
+  ],
+  "high_potential_count": 3,
+  "total_validated": 3
+}

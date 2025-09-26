@@ -1,0 +1,401 @@
+{
+  "start_time": "2025-09-26T00:02:09.070392",
+  "mode": "complete_workflow",
+  "total_combinations": 30,
+  "completed": [
+    {
+      "country": "Italy",
+      "industry": "transportation",
+      "timestamp": "2025-09-26T00:03:30.271093",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "healthcare",
+      "timestamp": "2025-09-26T00:04:41.253245",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 1,
+        "business_models": 1,
+        "final_recommendations": 1
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "education",
+      "timestamp": "2025-09-26T00:06:28.933655",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "real_estate",
+      "timestamp": "2025-09-26T00:07:54.866747",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "manufacturing",
+      "timestamp": "2025-09-26T00:09:19.461583",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 4,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "retail",
+      "timestamp": "2025-09-26T00:10:46.030787",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 0,
+        "final_recommendations": 3
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "finance",
+      "timestamp": "2025-09-26T00:12:03.291433",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 3,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "marketing",
+      "timestamp": "2025-09-26T00:13:10.387140",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 1,
+        "business_models": 1,
+        "final_recommendations": 1
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "construction",
+      "timestamp": "2025-09-26T00:15:24.170960",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "agriculture",
+      "timestamp": "2025-09-26T00:16:41.438353",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 1,
+        "business_models": 1,
+        "final_recommendations": 1
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "hospitality",
+      "timestamp": "2025-09-26T00:18:34.399783",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "logistics",
+      "timestamp": "2025-09-26T00:19:47.582081",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 0,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "consulting",
+      "timestamp": "2025-09-26T00:20:59.060892",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 1,
+        "business_models": 1,
+        "final_recommendations": 1
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "legal_services",
+      "timestamp": "2025-09-26T00:22:04.081680",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Italy",
+      "industry": "software_development",
+      "timestamp": "2025-09-26T00:23:25.996009",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 3,
+        "business_models": 3,
+        "final_recommendations": 3
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "transportation",
+      "timestamp": "2025-09-26T00:24:53.518710",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "healthcare",
+      "timestamp": "2025-09-26T00:26:13.010089",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 3,
+        "business_models": 3,
+        "final_recommendations": 3
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "education",
+      "timestamp": "2025-09-26T00:27:50.374557",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "real_estate",
+      "timestamp": "2025-09-26T00:29:11.185067",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "manufacturing",
+      "timestamp": "2025-09-26T00:30:30.441689",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 3,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "retail",
+      "timestamp": "2025-09-26T00:31:49.394199",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 1,
+        "business_models": 1,
+        "final_recommendations": 1
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "finance",
+      "timestamp": "2025-09-26T00:32:53.357402",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 0,
+        "business_models": 1,
+        "final_recommendations": 1
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "marketing",
+      "timestamp": "2025-09-26T00:34:19.613885",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "construction",
+      "timestamp": "2025-09-26T00:35:33.283602",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "agriculture",
+      "timestamp": "2025-09-26T00:36:55.357249",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "hospitality",
+      "timestamp": "2025-09-26T00:38:20.526682",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 1,
+        "business_models": 1,
+        "final_recommendations": 1
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "logistics",
+      "timestamp": "2025-09-26T00:42:06.246921",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "consulting",
+      "timestamp": "2025-09-26T00:43:52.647620",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 3,
+        "business_models": 0,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "legal_services",
+      "timestamp": "2025-09-26T00:45:15.501557",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    },
+    {
+      "country": "Morocco",
+      "industry": "software_development",
+      "timestamp": "2025-09-26T00:46:34.008522",
+      "workflow_results": {
+        "personas_found": 0,
+        "pain_points_found": 0,
+        "feasible_solutions": 0,
+        "validated_opportunities": 2,
+        "business_models": 2,
+        "final_recommendations": 2
+      }
+    }
+  ],
+  "failed": [],
+  "progress": 100.0,
+  "end_time": "2025-09-26T00:46:39.010240",
+  "final_progress": 100
+}

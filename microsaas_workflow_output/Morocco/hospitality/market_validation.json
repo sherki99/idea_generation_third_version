@@ -1,0 +1,50 @@
+{
+  "domain": "hospitality",
+  "country": "Morocco",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Hotel Management Software",
+      "market_size_estimate": 144000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "RoomRaccoon",
+          "Cloudbeds"
+        ],
+        "indirect_competitors": [
+          "Booking.com",
+          "Airbnb"
+        ],
+        "pricing_ranges": [
+          "$50-150/month discovered"
+        ],
+        "feature_gaps": [
+          "Lack of flexibility in integrations",
+          "Insufficient localized support"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Budget mentions of $100-200/month for integrated solutions"
+        ],
+        "estimated_price_range": "$100-200/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "LinkedIn",
+          "Local hospitality associations"
+        ],
+        "content_opportunities": [
+          "Hotel management software SEO"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    }
+  ],
+  "high_potential_count": 1,
+  "total_validated": 1
+}

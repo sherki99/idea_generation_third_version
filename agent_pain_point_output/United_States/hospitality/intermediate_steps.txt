@@ -1,0 +1,445 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'hospitality professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'hospitality professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"hospitality professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--7d994bce-dee1-49c1-9219-676769634d4c')]
+Observation: {
+  "query": "hospitality professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Hospitality Job Description: Titles & Skill Sets | Blog - TTEC",
+      "snippet": "1. Concierge \u00b7 2. Hotel Manager \u00b7 3. Executive Housekeeper \u00b7 4. Travel Customer Service Representative \u00b7 5. Food and Beverage Director \u00b7 6. Chef ( ...",
+      "url": "https://www.ttecjobs.com/en/hospitality-job-description-titles-and-skill-sets",
+      "date": "Apr 18, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hotel positions: Types of jobs in the hotel industry - SiteMinder",
+      "snippet": "Hotel positions span five main categories: hotel management (general managers, operations managers), guest-facing roles (front desk, concierge, guest services) ...",
+      "url": "https://www.siteminder.com/r/job-positions-hotel/",
+      "date": "Jun 24, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality careers: options, job titles, and descriptions - Ladders",
+      "snippet": "Kitchen Manager; Sommelier; Executive Chef; Dietary Manager; Banquet Manager; Food Service Director. Housekeeper. Housekeepers play an important ...",
+      "url": "https://www.theladders.com/career-advice/hospitality-careers-options",
+      "date": "Apr 7, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Restaurant Industry Job Descriptions",
+      "snippet": "An Executive Chef is responsible for creating and implementing innovative menus, overseeing kitchen operations, and ensuring the highest quality of food and ...",
+      "url": "https://restaurant.org/education-and-resources/learning-center/workforce-engagement/restaurant-industry-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Careers & Job Descriptions (Manager Roles & Duties)",
+      "snippet": "Hotel Manager \u00b7 Restaurant Manager \u00b7 Meeting, Convention, and Event Planners \u00b7 Facilities Manager \u00b7 Marketing and PR Manager \u00b7 A Day in the Life of a Hotel Manager ...",
+      "url": "https://www.allbusinessschools.com/hospitality-management/careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Career Paths: Sales and Marketing - Hcareers",
+      "snippet": "1. Sales Coordinator \u00b7 2. Catering Sales Manager \u00b7 3. Group Sales Manager \u00b7 4. Director of Sales \u00b7 5. Marketing Manager \u00b7 6. Revenue Manager \u00b7 7.",
+      "url": "https://www.hcareers.com/article/career-advice/hospitality-career-paths-sales-and-marketing",
+      "date": "May 13, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Careers: Options, Job Titles, and Descriptions",
+      "snippet": "Caf\u00e9 Manager; Catering Manager; Chef; Cook; Food and Beverage Manager; Kitchen Manager; Pastry Chef; Restaurant Manager; Sous Chef. Housekeeper. Housekeepers ...",
+      "url": "https://augstudy.com/hospitality-careers-options-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job Titles for a Hospitality - Canyon",
+      "snippet": "Senior Level Job Titles \u00b7 Hotel Manager \u00b7 Director of Sales and Marketing \u00b7 Executive Chef \u00b7 Director of Operations \u00b7 Director of Food and Beverage.",
+      "url": "https://www.usecanyon.com/job-titles/hospitality",
+      "date": "Aug 7, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Careers: Options, Job Titles, and Descriptions - LiveAbout",
+      "snippet": "An executive chef oversees the food operations in restaurants, hotels, casinos, or other venues that serve food. People in this role supervise cooks, sous chefs ...",
+      "url": "https://www.liveabout.com/hospitality-job-titles-2061496",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What is a Hospitality Professional? A Comprehensive Guide",
+      "snippet": "Hospitality professionals work in various hospitality management positions, each with unique responsibilities. Some examples of career paths include: Hotel ...",
+      "url": "https://hospitalitymanagement-jobs.com/what-is-a-hospitality-professional-a-comprehensive-guide/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'hospitality professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'hospitality professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"hospitality professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--0e58b662-e7ae-464e-b8b9-937e785e6a86')]
+Observation: {
+  "query": "hospitality professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Hospitality Job Description: Titles & Skill Sets | Blog - TTEC",
+      "snippet": "1. Concierge \u00b7 2. Hotel Manager \u00b7 3. Executive Housekeeper \u00b7 4. Travel Customer Service Representative \u00b7 5. Food and Beverage Director \u00b7 6. Chef ( ...",
+      "url": "https://www.ttecjobs.com/en/hospitality-job-description-titles-and-skill-sets",
+      "date": "Apr 18, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Careers: Options, Job Titles, and Descriptions",
+      "snippet": "Caf\u00e9 Manager; Catering Manager; Chef; Cook; Food and Beverage Manager; Kitchen Manager; Pastry Chef; Restaurant Manager; Sous Chef. Housekeeper. Housekeepers ...",
+      "url": "https://augstudy.com/hospitality-careers-options-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hotel positions: Types of jobs in the hotel industry - SiteMinder",
+      "snippet": "Hotel positions span five main categories: hotel management (general managers, operations managers), guest-facing roles (front desk, concierge, guest services) ...",
+      "url": "https://www.siteminder.com/r/job-positions-hotel/",
+      "date": "Jun 24, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Restaurant Industry Job Descriptions",
+      "snippet": "An Executive Chef is responsible for creating and implementing innovative menus, overseeing kitchen operations, and ensuring the highest quality of food and ...",
+      "url": "https://restaurant.org/education-and-resources/learning-center/workforce-engagement/restaurant-industry-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality job descriptions - Recruiting Resources - Workable",
+      "snippet": "Assistant Property Manager job description \u00b7 Baker job description \u00b7 Barback job description \u00b7 Bartender job description \u00b7 Busser job description \u00b7 Butler job ...",
+      "url": "https://resources.workable.com/job-descriptions/hospitality-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Careers: Options, Job Titles, and Descriptions - LiveAbout",
+      "snippet": "An executive chef oversees the food operations in restaurants, hotels, casinos, or other venues that serve food. People in this role supervise cooks, sous chefs ...",
+      "url": "https://www.liveabout.com/hospitality-job-titles-2061496",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 10 Hospitality Careers: Job Descriptions and Salary Ranges",
+      "snippet": "Executive chefs, in short, run the kitchen. While chefs are responsible solely for cooking high-quality food, executive chefs also manage all kitchen staff.",
+      "url": "https://www.ucf.edu/online/hospitality/news/top-10-hospitality-careers-job-descriptions-and-salary-ranges/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What is a Hospitality Professional? A Comprehensive Guide",
+      "snippet": "Hospitality professionals work in various hospitality management positions, each with unique responsibilities. Some examples of career paths include: Hotel ...",
+      "url": "https://hospitalitymanagement-jobs.com/what-is-a-hospitality-professional-a-comprehensive-guide/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Different Roles in Hospitality: Find Your Fit - Landmark Hotel Group",
+      "snippet": "Specific Job Titles: \u00b7 Guest Services Representative: The first point of contact for guests, responsible for check-ins and providing information.",
+      "url": "https://www.landmarkhotelgroup.com/blog/find-your-fit-in-different-roles-in-hospitality/",
+      "date": "Jul 7, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "38 Types of Hotel Jobs You Can Pursue | Indeed.com",
+      "snippet": "1. Hotel housekeeper. National Average Salary: $39,675 per year Primary Duties: A housekeeper cleans guest rooms between check-ins, ensuring ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/what-are-the-different-jobs-in-a-hotel",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='reddit_search' tool_input={'query': 'hospitality workflow frustration United States', 'operation_mode': 'search_only', 'subreddit': 'hospitality', 'time_filter': 'month', 'limit': 10, 'max_posts': 20} log="\nInvoking: `reddit_search` with `{'query': 'hospitality workflow frustration United States', 'operation_mode': 'search_only', 'subreddit': 'hospitality', 'time_filter': 'month', 'limit': 10, 'max_posts': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"hospitality workflow frustration United States","operation_mode":"search_only","subreddit":"hospitality","time_filter":"month","limit":10,"max_posts":20}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--adbdf3dd-4c4d-4eb4-9847-6fd74c5ff1d3')]
+Observation: Searching r/hospitality did not find any posts:
+
+## Step 4
+Action: tool='web_search' tool_input={'query': 'hospitality professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'hospitality professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"hospitality professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--9c786ffb-7e92-472a-a4a3-e7c01f239bb6')]
+Observation: {
+  "query": "hospitality professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Hospitality Job Description: Titles & Skill Sets | Blog - TTEC",
+      "snippet": "1. Concierge \u00b7 2. Hotel Manager \u00b7 3. Executive Housekeeper \u00b7 4. Travel Customer Service Representative \u00b7 5. Food and Beverage Director \u00b7 6. Chef ( ...",
+      "url": "https://www.ttecjobs.com/en/hospitality-job-description-titles-and-skill-sets",
+      "date": "Apr 18, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Careers: Options, Job Titles, and Descriptions",
+      "snippet": "Caf\u00e9 Manager; Catering Manager; Chef; Cook; Food and Beverage Manager; Kitchen Manager; Pastry Chef; Restaurant Manager; Sous Chef. Housekeeper. Housekeepers ...",
+      "url": "https://augstudy.com/hospitality-careers-options-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Restaurant Industry Job Descriptions",
+      "snippet": "An Executive Chef is responsible for creating and implementing innovative menus, overseeing kitchen operations, and ensuring the highest quality of food and ...",
+      "url": "https://restaurant.org/education-and-resources/learning-center/workforce-engagement/restaurant-industry-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hotel positions: Types of jobs in the hotel industry - SiteMinder",
+      "snippet": "Hotel positions span five main categories: hotel management (general managers, operations managers), guest-facing roles (front desk, concierge, guest services) ...",
+      "url": "https://www.siteminder.com/r/job-positions-hotel/",
+      "date": "Jun 24, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Careers: Options, Job Titles, and Descriptions - LiveAbout",
+      "snippet": "An executive chef oversees the food operations in restaurants, hotels, casinos, or other venues that serve food. People in this role supervise cooks, sous chefs ...",
+      "url": "https://www.liveabout.com/hospitality-job-titles-2061496",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Different Roles in Hospitality: Find Your Fit - Landmark Hotel Group",
+      "snippet": "Specific Job Titles: \u00b7 Guest Services Representative: The first point of contact for guests, responsible for check-ins and providing information.",
+      "url": "https://www.landmarkhotelgroup.com/blog/find-your-fit-in-different-roles-in-hospitality/",
+      "date": "Jul 7, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What is a Hospitality Professional? A Comprehensive Guide",
+      "snippet": "Hospitality professionals work in various hospitality management positions, each with unique responsibilities. Some examples of career paths include: Hotel ...",
+      "url": "https://hospitalitymanagement-jobs.com/what-is-a-hospitality-professional-a-comprehensive-guide/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality job descriptions - Recruiting Resources - Workable",
+      "snippet": "Assistant Property Manager job description \u00b7 Baker job description \u00b7 Barback job description \u00b7 Bartender job description \u00b7 Busser job description \u00b7 Butler job ...",
+      "url": "https://resources.workable.com/job-descriptions/hospitality-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Hospitality Management Careers: Top 10 Positions within a Hotel",
+      "snippet": "From concierge to reservation manager, you have many key roles, all of which are vital to ensuring hotel operations run smoothly.",
+      "url": "https://hospitalityinsights.ehl.edu/hospitality-careers-hospitality-jobs-hotels",
+      "date": "May 7, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "38 Types of Hotel Jobs You Can Pursue | Indeed.com",
+      "snippet": "1. Hotel housekeeper. National Average Salary: $39,675 per year Primary Duties: A housekeeper cleans guest rooms between check-ins, ensuring ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/what-are-the-different-jobs-in-a-hotel",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 5
+Action: tool='reddit_search' tool_input={'query': 'hospitality workflow frustration United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'limit': 10, 'max_posts': 20} log="\nInvoking: `reddit_search` with `{'query': 'hospitality workflow frustration United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'limit': 10, 'max_posts': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"hospitality workflow frustration United States","operation_mode":"search_only","subreddit":"entrepreneur","time_filter":"month","limit":10,"max_posts":20}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--4f2261ef-72e2-4a41-b7e2-f73b6bd2c2d2')]
+Observation: Searching r/entrepreneur found 8 posts:
+Post Title: 'What do I do here? Am I supposed to negotiate on Alibaba?'
+                    User: SpellEvening509
+                    Subreddit: r/Entrepreneur:
+                    Text body: Hi! I have finally decided to start getting a product I have been creating (in my head) made. It is something that I don’t believe is already out there but it is a combination of two items that are popular and often made at the same factories/with the same skills. 
+I have got in contact with a handful of manufacturers and most say they are able to make it (one actually said it was simple as just a combination of two things they already did). I feel that some companies don’t fully understand what I am requesting and am worried that if I get a sample it will be only one of the two aspects of the design I am requesting (around the sampling stage with where the messages are at). A lot of the manufacturers seem quite volatile in their responses and I’m worried that if I go back on the chat progress and I ask more questions they will get annoyed or just stop replying. How should I go about this?
+Some of the manufacturers requested how much I wanted to have produced, however, most of the manufacturers I asked what the minimum order quantity was so they decided what the minimum produced would be (got from around 500-1000pcs). I really cannot afford to drop that much money on my first batch of products. Especially when I don’t know the demand and how much will get sold. Of course, if it goes successfully I will continue to purchase in the future (and continue using and buying from them) but I just don’t have the tens of thousands to use right now as things are very tight (though I am willing to use some savings and continue working to afford this, but it will just have to be on a smaller scale to start). Will I have to negotiate on MOQ? Again, I’m worried they will get frustrated or stop responding. 
+Also, am I expected to negotiate on the sample cost? On the product I used to find all the manufacturers off (you know how I said it was made from two products, I searched up the product that it was most similar to in order to find results of people that have the highest chance of being able to manufacture my idea) most had an estimated sample cost on the main page. When I requested sample costs they were all at least double and were very varied in price, from $40USD to $120USD (but the cheapest sample was the company that stated the highest MOQ), of course I expected a custom order to be a little more but I don’t think that the business would even be feasible if they all costed around that just to produce (I know sample cost are more, but also, what if they think I am willing to pay higher prices and try to charge more when I order bulk as well?). I want to buy a couple of different samples to choose the best manufacturers (is this the best way to go??) but I don’t have that initial money just to drop on samples (I am in Australia, so price doubles for me and then shipping on top). 
+What do I do here? Am I expected to negotiate? Is there a way to go about it in order to try not to offend them or get ghosted? I really want to try and make this work but it all seems quite overwhelming in terms of costs at the moment. Do you think they will negotiate on MOQ? Is that even something I can do? What would you guys do in my situation? How can I go about this in hopes of setting all this up best (having good products, good relationships with manufacturers, buyers for products, getting known)?
+Thank you! Sorry for the long read 🤍
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nobpa6/what_do_i_do_here_am_i_supposed_to_negotiate_on/
+                    Post Category: N/A.
+                    Score: 5
+
+Post Title: 'From $3M to $8M in one year - what pivot saved your business?'
+                    User: goodwickgoods
+                    Subreddit: r/Entrepreneur:
+                    Text body: In 2020, when Covid hit, my industry (promotional products) basically shut down. Most competitors cut back or closed their doors. We decided to double down and in March 2020, we were one of the first state side companies to start importing PPE. We had a global network of suppliers for so many goods in trade, and opened our doors to meet immediate needs to other businesses, municipalities, hospitals, and more. Using cold email campaigns, supply chain pivots, and long nights we turned $3M into $8M in a single year.
+
+Looking back, the biggest lesson was this: chaos creates opportunity. I also learned ADAPT OR DIE. My of our competitors closed their doors to wait out the storm, and never reopened and we had one of our best years ever.
+
+  
+What's the biggest pivot you made in business that had a positive effect?
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nkc0ba/from_3m_to_8m_in_one_year_what_pivot_saved_your/
+                    Post Category: N/A.
+                    Score: 35
+
+Post Title: 'Brokerage recommendations - Quiet Light, Website Closers, Latona's, and other'
+                    User: mfing-coleslaw
+                    Subreddit: r/Entrepreneur:
+                    Text body: Been in business for a little over 7 years in the Automotive space. My business is ecom/dropship but there was previously a retail presence which I got rid of to spend more time with my growing family. 
+
+  
+I have a product that my business is the biggest seller of in the United States, and we have exclusive pricing with our distributor for. This product, like nearly every product in the automotive space, is made in China. We had some major complications with inventory during COVID. Ever since then there have been minor steps made to shift to USA production. When Trump got re-elected the decision was officially made despite not being 100% ready for the move. This year from Jan-March I was down to selling C/D tier SKUs because a lot of the main stuff was running out due to not reordering from China. It was all supposed to work out though to pick back up in March/April for the USA made units to hit. Well, as anything would go, there were some issues with the process which have since been ironed out, but it meant that the March/April timeline didn't work out. So from April through the end of July I didn't have shit to sell so I just took it as a little break with the family. Some units started arriving in late July but things are just now getting going again. However, it will probably be the end of the year before inventory is where it needs to be to be rolling good again. 
+
+  
+My profit after add-backs for 2023- 373K
+
+My profit after add-backs for 2024- 434K
+
+My profit after add-backs for TTM- 273K
+
+  
+(Numbers are varying a little as we are still working through the add-backs)
+
+  
+Quiet Light is wanting to do a 2x valuation for TTM. So around 550k sale
+
+Website Closers is wanting to do a 2-3x valuation on 2024. So around 1m, but they say that it will probably take an earn out, seller financing, or some other incentive to get this valuation of 1m, and a sale of around 500-750 is more likely. 
+
+Latonas is wanting to do 4x valuation for TTM. So around 1.15m sale
+
+  
+My personal thoughts, Quiet Light seems more about getting it sold and getting it sold quickly. I would hope it would sell for 550k pretty fast and easy, but I don't really want to go that low on it. I would like to get as close to 1m as possible and I am aware that I need to get sales back up but the guy at Latonas made a great point. I have been in business for 7 years and done a lot to the business. I have carved out a place in my industry that is sort of my own with my exclusive pricing, and with the manufacturing moving to the USA I have solved a big problem for the future of the business. So should I really be punished for bead sales during a necessary transition period? One that many competitors have not made and will be way behind on. I also spent 2024 getting rid of the retail store, getting rid of bigger expenses, and making the business pretty hands off. There are still customer service and sales aspects I have to do on a daily basis but as much of the business is automated as can be. I was working 10-12 hours 6 days a week in 2023 and in 2024 I was working 2-4 hour days 5 days a week. So it has gone from a 60-72 hour a week job, to a 10-20 hour a week business. 
+
+  
+I get that the smart thing to do would be to wait and rebound sales and then list it, but I decided to sell the business back in March/April when all this started occurring. I ran my business through COVID and countless other hurtles and I am tired of the stress and mental strain that comes with a business. I have a 2 year old and a 2 month old and I want to just take the next few years off to spend with them until they go off to grade school. I am just tired and I know it is not the ideal time to sell but it is the right time for me to sell for personal reasons. I am not selling it to get rid of the work because I have some billion dollar new venture. I am selling it to fund a few years off, so I need to get as much for it as I can to not only afford to live but also try to mentally and emotionally justify getting rid of my "baby" of 7 years. 
+
+  
+So others that have sold through this tariff dip or in similar situations, how did that affect your sale, what did you do, and where are you now? Also open to any and all brokers that can get me a sale for as much as possible without it taking a year to happen? 
+
+  
+I am really needing guidance here because signing with any of them means a 3-6 month commitment and I don't want to have to deal with a bunch of tales or double commissions. I want to pick the right broker the first time but I also don't want to settle for a lower valuation just because of a bad year due to some manufacturing changes.
+
+
+
+
+
+
+
+
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1njh47w/brokerage_recommendations_quiet_light_website/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Did my first sales call yesterday and the prospect gave me feedback - would love expert insights'
+                    User: Black_hole8000
+                    Subreddit: r/Entrepreneur:
+                    Text body: Sorry for the long post I just wanted to give as much context context as possible to get as much feedback as possible. Be brutally honest.
+
+I co founded a YouTube video editing agency with my wife, yesterday I had my first sales call. During the call I focused fully on the client, I did not try to sell or push anything. Just asked him about his business his YouTube channel what obstacles does he have what he envisions for it in the future, than according to his answers I explained our services that can be of help to him in the short and long run he said he just wants video editing for now till he confirms we're a good fit then we can move to a bigger package, than proceeded to ask about workflow and other relevant stuff. 
+
+In the end when he asked for a quote I said I'll send it to you withing the hour (needed to consult my wife cuz she does the editing while I handle marketing and sales). he said he feels like we connected and he likes me so he'll give me feedback, he said he wished there was a presentation explaining for example workflow to help him visualise, and he said he wished I was more salesy, I didn't want to be too salesy to not disrupt the connection I created with him and to not seem transactional, I confidently stated that we can deliver what he wants and more, even offered advice on what he should do since he's just starting and we have a modest experience already. 
+
+So my questions are:
+- should I be more salesy next time? Or focus more on the connection like I did?
+- should I include a presentation? Note that there is nothing particularly complicated. 
+- any other feedback is welcome 
+
+PS: he said he liked me so he'll look past that, he just wanted to help me improve my process which I believe that is his intention. I sent him the quote a d waiting for his reply
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nd9d59/did_my_first_sales_call_yesterday_and_the/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'I used ChatGPT to analyse 3,000+ high-performing ads and turned it into a marketing newsletter'
+                    User: Character_Magician_5
+                    Subreddit: r/Entrepreneur:
+                    Text body: Hey everyone! I've been lurking here for a while and wanted to share something I've been working on that combines my love for marketing with ChatGPT's analysis capabilities.
+
+i'm a performance marketer who was constantly frustrated by how hard it is to find good ad inspiration, you know the struggle of scrolling through Meta Ad Library for hours and finding nothing useful. 
+
+so I started using ChatGPT to help me analyze high-performing ads from hundreds of brands, and honestly, it's been a game changer. I'll feed it ad screenshots and ask it to break down the psychology, copywriting patterns, and why certain creatives work so well. 
+
+The insights it provides are incredible, stuff I would never have caught on my own. I've been collecting these analyses for months now, and 
+
+i recently decided to turn it into a weekly newsletter called theadvault.co.uk where I share the best ads I find along with ChatGPT's breakdowns of why they're effective. 
+
+it's completely free because I genuinely believe this kind of actionable marketing knowledge shouldn't be gatekept behind paywalls. 
+
+i'm not trying to sell anyone anything, I just think fellow marketers (and anyone curious about persuasion and psychology) might find value in seeing real ads that are driving results right now, plus understanding the "why" behind what makes them work. 
+
+if you're interested in marketing, copywriting, or just curious about how ChatGPT can analyze creative content, theadvault.co.uk might be worth checking out. 
+
+i'd also love to hear if anyone else is using ChatGPT for similar marketing analysis, always looking to improve my prompts and workflow!
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nbfc6c/i_used_chatgpt_to_analyse_3000_highperforming_ads/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'Does anyone else struggle with people not trusting your guarantee?'
+                    User: Rabz_123
+                    Subreddit: r/Entrepreneur:
+                    Text body: I keep hitting the same wall with our guarantees. We'll put something solid out there - "we guarantee X" - and without fail, people come back with "yeah right, everyone says that."
+
+It's so frustrating because we genuinely stand behind what we promise. But I get why people are skeptical - they've been burned before by companies that talk a big game and then disappear when it's time to make good on their word.
+
+Anyone else run into this? I'm trying to figure out:
+
+* How do you make your guarantee sound legit instead of like typical marketing BS?
+* Are testimonials and reviews better than just stating the guarantee?
+* Or is this just something you have to build over time by actually following through?
+
+Really curious how other people handle this issue.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nbctow/does_anyone_else_struggle_with_people_not/
+                    Post Category: N/A.
+                    Score: 3
+
+Post Title: 'after advising 50+ hotel tech implementations, here's what i'd do differently'
+                    User: im_hvsingh
+                    Subreddit: r/Entrepreneur:
+                    Text body: been consulting on hospitality technology for 8 years. helped properties ranging from 20-room b&bs to 500-room conference centers. looking back, there are definitely patterns in what works and what doesn't.
+
+**what i used to get wrong:**
+
+**1. led with features instead of problems** would show clients amazing demos with every possible bell and whistle. half the features never got used, and training became a nightmare.
+
+**2. trusted vendor timelines** if they said 6 weeks, i'd tell clients 8 weeks. should have said 12. software implementations always take longer than promised.
+
+**3. didn't prioritize staff adoption enough** picked technically superior solutions that front desk staff hated. doesn't matter how good the system is if people won't use it properly.
+
+**what i do now:**
+
+**start with research phase using platforms like hoteltechreport** \- real user reviews from similar properties matter more than marketing materials. though you have to filter out the obvious fake reviews.
+
+**prototype with actual staff** before any major decision. the night auditor who's been there 10 years knows more about workflow than any consultant.
+
+**plan for 30% longer implementation** than vendor estimates. always.
+
+**focus on core functionality first** \- can always add fancy features later once the basics are solid.
+
+**biggest lesson:** the "best" system is the one that actually gets used properly. sometimes that's not the most technically advanced option.
+
+consulting is humbling. you think you know what clients need until reality hits during implementation.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1n19czt/after_advising_50_hotel_tech_implementations/
+                    Post Category: N/A.
+                    Score: 5
+
+Post Title: 'outreach to doctors'
+                    User: taybbyxxx
+                    Subreddit: r/Entrepreneur:
+                    Text body: Hi there,
+
+I am a paramedical tattoo artist who specializes in areola tattoos after breast reconstruction surgeries, primarily targeting breast cancer survivors.
+
+This is obviously a very niche market. I previously had a salon in Texas where I would receive clients by referrals but have since started over and moved to NYC. Here I have a studio I can rent by the day but am ultimately seeking work within a hospital or other medical facility on allotted days where I will directly be put in contact with the patient after the doctor within the facility preforms their breast surgery. I have met other artists of my kind who have partnered in this way, the facility obviously would take a payment cut of each service I do while being able to charge the patients insurance (something I am unable to do when I am in my own studio) so it really is a better deal for all parties involved.
+
+Now on to my outreach problem... doctors are ***extremely*** hard to get in touch with. Most do not have emails listed, are not active on LinkedIn, and are heavily guarded by their front desk staff. I have printed very nice introduction/information packets requesting meetings and taken them by hand to multiple plastic surgeons offices who's website directly mention breast cancer reconstruction and despite my smiles, convos and compliments to the gate keepers (receptionists) I currently have a 0% return rate. Living in NYC and continuing this route using public transport and my own two feet is going to lead to burn out quickly. It took me 4 hours to go to 4 offices last week, 2 of which weren't interested and my polished appearance was quickly dismantled by the heat lol.
+
+I understand doctors are extremely busy and do not typically have time to engage directly but I know that there ***has*** to be doctors who would like to elevate their patient care experience with the addition of my services.
+
+So I am trying to think of better methods to get in communication with who I need to.
+
+I am currently considering sending handwritten letters to offices widespread throughout the tri-state area but am seeing others mention it becoming costly and advising smaller target areas.. still looking in to this.
+
+Online ads and social media is hard for me as they get flagged for nudity, my account becomes restricted and aren't directly leading to me securing consistent work/partnership within an office.
+
+Targeting the patients through events and support groups was an idea from a friend which could help me find clients and possssibly lead to a doctor meeting but it is just not feeling like the most effective way to be able to meet with who I am really wanting to!
+
+so please if you have any ideas or thoughts what so ever that i could use towards **CONNECTING DIRECTLY WITH DOCTORS/SURGEONS/ MEDICAL FACILITIES** please let me know!
+
+The work I provide is commonly unheard of by the people who desire it most while it makes an immense difference to their emotional and mental psyche so finding an effective approach is very important to me.
+
+TIA!!!!!!!!!!
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1n000o3/outreach_to_doctors/
+                    Post Category: N/A.
+                    Score: 1
+
+

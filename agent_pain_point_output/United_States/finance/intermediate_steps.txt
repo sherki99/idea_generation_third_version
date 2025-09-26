@@ -1,0 +1,242 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'finance professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'finance professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"finance professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--8e37f304-3e00-4a51-800c-2389a978fa61')]
+Observation: {
+  "query": "finance professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Finance Job Descriptions - The Association for Financial Professionals",
+      "snippet": "CHIEF FINANCIAL OFFICER (CFO) ... Directs the fiscal functions of the company. Monitors, controls and reports the financial assets and results.",
+      "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/corporate-finance-job-descriptions",
+      "date": "Nov 21, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Financial Managers : Occupational Outlook Handbook",
+      "snippet": "Financial managers create financial reports, direct investment activities, and develop plans for the long-term financial goals of their organization.",
+      "url": "https://www.bls.gov/ooh/management/financial-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Common Job Titles and Duties in Accounting and Finance - Indeed",
+      "snippet": "Financial analyst \u00b7 Investment analyst \u00b7 Real estate analyst \u00b7 Trust officer \u00b7 Securities analyst \u00b7 Financial advisor \u00b7 Portfolio manager ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/accounting-titles",
+      "date": "Jun 6, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Do Financial Services Professionals Do: Daily Work & Skills",
+      "snippet": "Financial Services Professionals buy and sell securities or commodities in investment and trading firms, or provide financial services to businesses and ...",
+      "url": "https://www.franklin.edu/career-guide/financial-services-sales-agents/what-do-financial-services-professionals-do",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Description and Career Options (Roles & Duties)",
+      "snippet": "Popular roles in the finance industry include financial planner, financial analyst, actuary, securities trader, portfolio manager, and quantitative analyst ( ...",
+      "url": "https://www.allbusinessschools.com/finance/job-description/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Titles and Descriptions - PEG Staffing & Recruiting",
+      "snippet": "Some common titles in the finance job titles hierarchy include financial analysts, senior financial analysts, directors of finance, finance managers, CFOs, and ...",
+      "url": "https://www.pegstaff.com/finance-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Do Finance Professionals Do? - CSU Global",
+      "snippet": "Finance professionals are typically responsible for finance-related tasks, including preparing budgets, analyzing financial statements, providing financial ...",
+      "url": "https://csuglobal.edu/blog/what-do-finance-professionals-do",
+      "date": "Feb 27, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Business and Financial Occupations - Bureau of Labor Statistics",
+      "snippet": "Personal financial advisors provide advice to help individuals manage their money and plan for their financial future.",
+      "url": "https://www.bls.gov/ooh/business-and-financial/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance careers: How many jobs are available in finance?",
+      "snippet": "9. Finance Manager. The Finance Manager plays a vital role in the success of the business, providing financial guidance and support when needed.",
+      "url": "https://www.financealliance.io/finance-careers-how-many-jobs-are-available-in-finance/",
+      "date": "Nov 7, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Financial Professional Job Description - Career Center - AFCPE",
+      "snippet": "Financial professionals assist clients in achieving their financial goals by analyzing their financial situation, developing a customized financial plan, and ...",
+      "url": "https://careercenter.afcpe.org/career/financial-professional/job-descriptions",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'finance professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'finance professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"finance professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--cd36c07b-d046-4565-a648-22b45691ac13')]
+Observation: {
+  "query": "finance professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Finance Job Descriptions - The Association for Financial Professionals",
+      "snippet": "Finance jobs include Chief Financial Officer, Vice President, Director, Manager, and Senior Analyst in Financial Planning and Analysis.",
+      "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/corporate-finance-job-descriptions",
+      "date": "Nov 21, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Financial Managers : Occupational Outlook Handbook",
+      "snippet": "Financial managers create reports, direct investments, develop financial plans, prepare statements, monitor details, and analyze market trends.",
+      "url": "https://www.bls.gov/ooh/management/financial-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Common Job Titles and Duties in Accounting and Finance - Indeed",
+      "snippet": "Financial analyst \u00b7 Investment analyst \u00b7 Real estate analyst \u00b7 Trust officer \u00b7 Securities analyst \u00b7 Financial advisor \u00b7 Portfolio manager ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/accounting-titles",
+      "date": "Jun 6, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Do Financial Services Professionals Do: Daily Work & Skills",
+      "snippet": "Financial Services Professionals buy and sell securities or commodities in investment and trading firms, or provide financial services to businesses and ...",
+      "url": "https://www.franklin.edu/career-guide/financial-services-sales-agents/what-do-financial-services-professionals-do",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Description and Career Options (Roles & Duties)",
+      "snippet": "Popular finance careers include financial planner, financial analyst, actuary, securities trader, portfolio manager, and quantitative analyst.",
+      "url": "https://www.allbusinessschools.com/finance/job-description/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Do Finance Professionals Do? - CSU Global",
+      "snippet": "Finance professionals prepare budgets, analyze financial statements, provide financial advice, manage risk, and gather/analyze data.",
+      "url": "https://csuglobal.edu/blog/what-do-finance-professionals-do",
+      "date": "Feb 27, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Titles and Descriptions - PEG Staffing & Recruiting",
+      "snippet": "Some common titles in the finance job titles hierarchy include financial analysts, senior financial analysts, directors of finance, finance managers, CFOs, and ...",
+      "url": "https://www.pegstaff.com/finance-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance careers: How many jobs are available in finance?",
+      "snippet": "There are many finance jobs, including roles like CFO, Financial Analyst, and Financial Advisor, and this list is just the tip of the iceberg.",
+      "url": "https://www.financealliance.io/finance-careers-how-many-jobs-are-available-in-finance/",
+      "date": "Nov 7, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Business and Financial Occupations - Bureau of Labor Statistics",
+      "snippet": "Business and Financial Occupations ; Financial Analysts. Financial analysts guide businesses and individuals in decisions about expending money to attain profit.",
+      "url": "https://www.bls.gov/ooh/business-and-financial/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Does a Financial Manager Do? - Accounting.com",
+      "snippet": "Financial managers direct their employers' financial activities. Their key duties include analyzing financial statements, creating revenue and budget ...",
+      "url": "https://www.accounting.com/careers/financial-manager/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='web_search' tool_input={'query': 'Finance job descriptions site:reddit.com OR site:linkedin.com OR site:g2.com OR site:capterra.com', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'Finance job descriptions site:reddit.com OR site:linkedin.com OR site:g2.com OR site:capterra.com', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"Finance job descriptions site:reddit.com OR site:linkedin.com OR site:g2.com OR site:capterra.com","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--6ee6716b-186c-4911-9339-6a8657cc4f62')]
+Observation: {
+  "query": "Finance job descriptions site:reddit.com OR site:linkedin.com OR site:g2.com OR site:capterra.com",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Corporate Finance Job Responsibilities: A Comprehensive ...",
+      "snippet": "As a seasoned professional, you'll be responsible for identifying and mitigating financial risks, such as currency fluctuations, interest rate ...",
+      "url": "https://www.linkedin.com/pulse/corporate-finance-job-responsibilities-comprehensive-guide-halder",
+      "date": "2 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Financial Officer Job Description Template",
+      "snippet": "A financial officer is responsible for managing the financial transactions of a business. This includes overseeing financial planning, budgeting, forecasting ...",
+      "url": "https://business.linkedin.com/en-in/talent-solutions/resources/talent-acquisition/job-descriptions/financial-officer",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Professionals Job Description Template",
+      "snippet": "Objectives of this role \u00b7 Work with account directors to manage growth, profitability, and delivery forecasts across accounts \u00b7 Interpret, develop, implement, ...",
+      "url": "https://business.linkedin.com/talent-solutions/resources/how-to-hire-guides/finance-professional/job-description",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Here's the original post: 6 Types of Finance Professionals ...",
+      "snippet": "Finance Analysts are adept at financial modeling, analytics, and reporting to support data-driven decisions. \u2022 Accountants emphasize accounting ...",
+      "url": "https://www.linkedin.com/posts/business-infographics_types-of-finance-professionals-credits-to-activity-7156531707649617922-qqp-",
+      "date": "1 year ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Financial Accountant Job Description Template",
+      "snippet": "The primary responsibilities of financial accountants include recording and classifying fiscal data, reconciling accounts, managing payroll and expenses, ...",
+      "url": "https://business.linkedin.com/en-in/talent-solutions/resources/talent-acquisition/job-descriptions/financial-accountant",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "12 Realities to Know About a Finance Career",
+      "snippet": "Common entry-level roles include financial analyst, investment banking analyst, junior accountant, and financial advisor. These roles offer a ...",
+      "url": "https://www.linkedin.com/pulse/12-realities-know-finance-career-365financialanalyst-spx9f",
+      "date": "5 months ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Nicolas Boucher's Post",
+      "snippet": "Here are 30 jobs with a short description of their roles and responsibilities. It will help you navigate in your finance career journey!",
+      "url": "https://www.linkedin.com/posts/bouchernicolas_30-finance-jobs-which-one-is-yours-here-activity-7126679473466302465-m1eG",
+      "date": "1 year ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Can anyone explain to me what the hierarchy of finance ...",
+      "snippet": "There isn't really a strict hierarchy per se.. It boils down to what you're interested in, what you're good at and what type of lifestyle you want.",
+      "url": "https://www.reddit.com/r/FinancialCareers/comments/h8q5i8/can_anyone_explain_to_me_what_the_hierarchy_of/",
+      "date": "5 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Financial Director Job Description Template",
+      "snippet": "Financial directors oversee the economic health of an organisation, ensuring adequate financial planning, management, and reporting.",
+      "url": "https://business.linkedin.com/en-in/talent-solutions/resources/talent-acquisition/job-descriptions/financial-director",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Chief Financial Officer Job Description Template",
+      "snippet": "A chief financial officer (CFO) is a senior executive who is responsible for managing and leading the financial initiatives of a company.",
+      "url": "https://business.linkedin.com/talent-solutions/resources/how-to-hire-guides/chief-financial-officer/job-description",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+

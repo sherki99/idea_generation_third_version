@@ -1,0 +1,360 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'education professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'education professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"education professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--6df04a7c-4984-49fc-a420-4252a3a515c8')]
+Observation: {
+  "query": "education professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "25 Types of Jobs in the Education Field (With Salaries) | Indeed.com",
+      "snippet": "10 types of jobs in the education field \u00b7 1. Substitute teacher \u00b7 2. School librarian \u00b7 3. School counselor \u00b7 4. Middle school teacher \u00b7 5.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/types-of-jobs-in-education-field",
+      "date": "Aug 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Teacher Job Titles in 2025 - Most Popular Titles by Career Level - Teal",
+      "snippet": "Teacher Job Title Hierarchy: Assistant Teacher, Teacher, Senior Teacher, Department Head, Director of Education",
+      "url": "https://www.tealhq.com/job-titles/teacher",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Educational Instruction and Library Occupations",
+      "snippet": "Instructional coordinators oversee school curriculums and teaching standards. They develop instructional material, implement it, and assess its effectiveness.",
+      "url": "https://www.bls.gov/ooh/education-training-and-library/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education-Related Job Titles and Required Skills - LiveAbout",
+      "snippet": "Education Job Titles \u00b7 Academic Adviser \u00b7 Academic Support Coordinator \u00b7 Administrator \u00b7 Admissions Assistant \u00b7 Admissions Representative \u00b7 Adjunct ...",
+      "url": "https://www.liveabout.com/education-job-titles-2061553",
+      "date": "Oct 7, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "6 Different Careers in Education - American University",
+      "snippet": "Lead teachers work with new teachers or those brushing up their skills to teach them the latest research and innovative classroom techniques.",
+      "url": "https://soeonline.american.edu/blog/the-careers-in-education-you-may-not-know-much-about/",
+      "date": "Feb 17, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "7 High-Level Careers in Higher Education | Rockhurst University",
+      "snippet": "Consider seven high-level careers in higher education, including their job descriptions, required levels of education, and projected rate of growth.",
+      "url": "https://onlinedegrees.rockhurst.edu/blog/higher-education-careers",
+      "date": "Feb 29, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education Job Titles & Getting Hired | Enriching Ed Jobs",
+      "snippet": "This article takes a look at various job titles, and tips for how to get hired in the education industry.",
+      "url": "https://enrichingedjobs.com/job-seeking/a-guide-to-education-job-titles-and-getting-hired/",
+      "date": "Apr 17, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job Sector Guide: K-12 Education - Bonner Wiki",
+      "snippet": "Roles within K-12 administration can include superintendent, school principal, vice principal, director of instruction or curriculum, data analysis and ...",
+      "url": "http://bonner.pbworks.com/Job+Sector+Guide%3A+K-12+Education",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Occupation Profile for Education Teachers, Postsecondary",
+      "snippet": "Guide class discussions. Evaluate effectiveness of educational programs. Develop instructional objectives. Advise students on academic or career matters.",
+      "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Education%20Teachers,%20Postsecondary&location=de&onetcode=25108100",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Paths, Salaries, Responsibilities & Demand",
+      "snippet": "An education administrator is responsible for all administrative duties at a school, including budgets, schedules, disciplinary actions, and event planning.",
+      "url": "https://www.gmercyu.edu/academics/learn/careers-in-education",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'education professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'education professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"education professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--1bc42d74-2714-41e2-b442-a5a1f7ba41ed')]
+Observation: {
+  "query": "education professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "25 Types of Jobs in the Education Field (With Salaries) | Indeed.com",
+      "snippet": "10 types of jobs in the education field \u00b7 1. Substitute teacher \u00b7 2. School librarian \u00b7 3. School counselor \u00b7 4. Middle school teacher \u00b7 5.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/types-of-jobs-in-education-field",
+      "date": "Aug 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Educational Instruction and Library Occupations",
+      "snippet": "Instructional coordinators oversee school curriculums and teaching standards. They develop instructional material, implement it, and assess its effectiveness.",
+      "url": "https://www.bls.gov/ooh/education-training-and-library/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Teacher Job Titles in 2025 - Most Popular Titles by Career Level - Teal",
+      "snippet": "Teacher Job Title Hierarchy: Assistant Teacher, Teacher, Senior Teacher, Department Head, Director of Education",
+      "url": "https://www.tealhq.com/job-titles/teacher",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education-Related Job Titles and Required Skills - LiveAbout",
+      "snippet": "Education jobs include teachers, administrators, principals, and roles like Academic Adviser, Assistant Coach, and School Nurse.",
+      "url": "https://www.liveabout.com/education-job-titles-2061553",
+      "date": "Oct 7, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Occupation Profile for Education Teachers, Postsecondary",
+      "snippet": "Guide class discussions. Evaluate effectiveness of educational programs. Develop instructional objectives. Advise students on academic or career matters.",
+      "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Education%20Teachers,%20Postsecondary&location=de&onetcode=25108100",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "6 Different Careers in Education - American University",
+      "snippet": "Lead teachers work with new teachers or those brushing up their skills to teach them the latest research and innovative classroom techniques.",
+      "url": "https://soeonline.american.edu/blog/the-careers-in-education-you-may-not-know-much-about/",
+      "date": "Feb 17, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "7 High-Level Careers in Higher Education | Rockhurst University",
+      "snippet": "Consider seven high-level careers in higher education, including their job descriptions, required levels of education, and projected rate of growth.",
+      "url": "https://onlinedegrees.rockhurst.edu/blog/higher-education-careers",
+      "date": "Feb 29, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Postsecondary Teachers : Occupational Outlook Handbook",
+      "snippet": "Postsecondary teachers instruct students in a variety of academic subjects beyond the high school level. They may also conduct research and publish ...",
+      "url": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in Education You Can Pursue (Salary and Job Outlook)",
+      "snippet": "The field of education offers various career paths you can pursue, from teaching to administrative positions to supportive roles.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/careers-in-education",
+      "date": "Jul 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "12 Best Careers in Higher Education Administration",
+      "snippet": "Top careers include Provost, Chief Academic Officer, Vice President of Enrollment Management, Dean of Admissions, and Director of Student Financial Aid.",
+      "url": "https://graduate.northeastern.edu/knowledge-hub/best-careers-in-higher-education-administration/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='web_search' tool_input={'query': 'education professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'education professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"education professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--8311aa4e-cb72-45f8-8b12-4cd6fa7af49b')]
+Observation: {
+  "query": "education professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "25 Types of Jobs in the Education Field (With Salaries) | Indeed.com",
+      "snippet": "10 types of jobs in the education field \u00b7 1. Substitute teacher \u00b7 2. School librarian \u00b7 3. School counselor \u00b7 4. Middle school teacher \u00b7 5.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/types-of-jobs-in-education-field",
+      "date": "Aug 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "6 Different Careers in Education - American University",
+      "snippet": "Lead teachers work with new teachers or those brushing up their skills to teach them the latest research and innovative classroom techniques.",
+      "url": "https://soeonline.american.edu/blog/the-careers-in-education-you-may-not-know-much-about/",
+      "date": "Feb 17, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Teacher Job Titles in 2025 - Most Popular Titles by Career Level - Teal",
+      "snippet": "Teacher Job Title Hierarchy: Assistant Teacher, Teacher, Senior Teacher, Department Head, Director of Education",
+      "url": "https://www.tealhq.com/job-titles/teacher",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Educational Instruction and Library Occupations",
+      "snippet": "Instructional coordinators oversee school curriculums and teaching standards. They develop instructional material, implement it, and assess its effectiveness.",
+      "url": "https://www.bls.gov/ooh/education-training-and-library/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education Job Titles & Getting Hired | Enriching Ed Jobs",
+      "snippet": "This article takes a look at various job titles, and tips for how to get hired in the education industry.",
+      "url": "https://enrichingedjobs.com/job-seeking/a-guide-to-education-job-titles-and-getting-hired/",
+      "date": "Apr 17, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "7 High-Level Careers in Higher Education | Rockhurst University",
+      "snippet": "Consider seven high-level careers in higher education, including their job descriptions, required levels of education, and projected rate of growth.",
+      "url": "https://onlinedegrees.rockhurst.edu/blog/higher-education-careers",
+      "date": "Feb 29, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education-Related Job Titles and Required Skills - LiveAbout",
+      "snippet": "Education Job Titles \u00b7 Academic Adviser \u00b7 Academic Support Coordinator \u00b7 Administrator \u00b7 Admissions Assistant \u00b7 Admissions Representative \u00b7 Adjunct ...",
+      "url": "https://www.liveabout.com/education-job-titles-2061553",
+      "date": "Oct 7, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job Sector Guide: K-12 Education - Bonner Wiki",
+      "snippet": "Roles within K-12 administration can include superintendent, school principal, vice principal, director of instruction or curriculum, data analysis and ...",
+      "url": "http://bonner.pbworks.com/Job+Sector+Guide%3A+K-12+Education",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Occupation Profile for Education Teachers, Postsecondary",
+      "snippet": "Guide class discussions. Evaluate effectiveness of educational programs. Develop instructional objectives. Advise students on academic or career matters.",
+      "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Education%20Teachers,%20Postsecondary&location=de&onetcode=25108100",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Paths, Salaries, Responsibilities & Demand",
+      "snippet": "An education administrator is responsible for all administrative duties at a school, including budgets, schedules, disciplinary actions, and event planning.",
+      "url": "https://www.gmercyu.edu/academics/learn/careers-in-education",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 4
+Action: tool='reddit_search' tool_input={'query': 'manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States', 'operation_mode': 'search_only', 'subreddit': 'education', 'time_filter': 'month', 'sort': 'new', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States', 'operation_mode': 'search_only', 'subreddit': 'education', 'time_filter': 'month', 'sort': 'new', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States","operation_mode":"search_only","subreddit":"education","time_filter":"month","sort":"new","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--d3bd5812-ed59-47ef-9978-6d0c58be4e30')]
+Observation: Searching r/education did not find any posts:
+
+## Step 5
+Action: tool='reddit_search' tool_input={'query': 'manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'sort': 'new', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'sort': 'new', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States","operation_mode":"search_only","subreddit":"entrepreneur","time_filter":"month","sort":"new","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--5ead800d-eb96-4b5c-9004-e9232fd5b8da')]
+Observation: Searching r/entrepreneur found 1 posts:
+Post Title: 'honestly never thought i'd be stalking my competitors like this but here we are lol'
+                    User: MarcusDaEntrpnr
+                    Subreddit: r/Entrepreneur:
+                    Text body: so i run this small outdoor gear shop, been there for a couple years now. business is decent but you know how it is in the outdoor space - everyone copies everyone and gear pricing changes daily. im just winging it at this point lol
+
+  
+anyway this past winter i completely missed that rei dropped their down jacket prices by like 30%. lost two regular customers who came in asking why my jackets were so much more expensive. honestly that stung pretty bad.
+
+  
+started checking competitor sites manually every morning like some kind of weirdo. rei, patagonia, backcountry, all the big names. took me forever and i kept missing stuff anyway because theres just mountains of data lol
+
+  
+tried a couple different tools to automate this. first one was way too expensive for a small shop like mine, second one kept breaking and support was terrible. was getting pretty frustrated tbh.
+
+  
+then someone on reddit mentioned this tool called tracksimple in some random comment about business automation. took me like 3 weeks to actually try it because i was procrastinating hard. setup was kinda annoying at first but now i dont have to check 15 different sites every morning.
+
+  
+not perfect - wish it had more customization options and it glitched twice last month. but beats going insane manually stalking competitor websites you know? customer support actually helped fix the glitches too which was surprising.
+
+  
+anyone else deal with this competitor pricing madness in retail? feels like im always playing catchup these days
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nkptqs/honestly_never_thought_id_be_stalking_my/
+                    Post Category: N/A.
+                    Score: 0
+
+
+## Step 6
+Action: tool='reddit_search' tool_input={'query': 'manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States', 'operation_mode': 'search_only', 'subreddit': 'smallbusiness', 'time_filter': 'month', 'sort': 'new', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States', 'operation_mode': 'search_only', 'subreddit': 'smallbusiness', 'time_filter': 'month', 'sort': 'new', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manually repetitive time-consuming spreadsheet hell copy-paste takes forever wish there was a tool automate this United States","operation_mode":"search_only","subreddit":"smallbusiness","time_filter":"month","sort":"new","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--707b3446-d363-4e8c-938f-ede727de7e1d')]
+Observation: Searching r/smallbusiness did not find any posts:
+
+## Step 7
+Action: tool='web_search' tool_input={'query': 'education professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'education professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"education professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--c0cc9d38-ae45-48b1-89b1-1b6aca3413cd')]
+Observation: {
+  "query": "education professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "25 Types of Jobs in the Education Field (With Salaries) | Indeed.com",
+      "snippet": "10 types of jobs in the education field \u00b7 1. Substitute teacher \u00b7 2. School librarian \u00b7 3. School counselor \u00b7 4. Middle school teacher \u00b7 5.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/types-of-jobs-in-education-field",
+      "date": "Aug 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "6 Different Careers in Education - American University",
+      "snippet": "Lead teachers work with new teachers or those brushing up their skills to teach them the latest research and innovative classroom techniques.",
+      "url": "https://soeonline.american.edu/blog/the-careers-in-education-you-may-not-know-much-about/",
+      "date": "Feb 17, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Educational Instruction and Library Occupations",
+      "snippet": "Instructional coordinators oversee school curriculums and teaching standards. They develop instructional material, implement it, and assess its effectiveness.",
+      "url": "https://www.bls.gov/ooh/education-training-and-library/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education-Related Job Titles and Required Skills - LiveAbout",
+      "snippet": "Education jobs include teachers, administrators, principals, and roles like Academic Adviser, Assistant Coach, and School Nurse.",
+      "url": "https://www.liveabout.com/education-job-titles-2061553",
+      "date": "Oct 7, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "7 High-Level Careers in Higher Education | Rockhurst University",
+      "snippet": "Consider seven high-level careers in higher education, including their job descriptions, required levels of education, and projected rate of growth.",
+      "url": "https://onlinedegrees.rockhurst.edu/blog/higher-education-careers",
+      "date": "Feb 29, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "12 Best Careers in Higher Education Administration",
+      "snippet": "This includes roles within student affairs, alumni relations, financial aid, marketing, consulting, accreditation agencies, and more.",
+      "url": "https://graduate.northeastern.edu/knowledge-hub/best-careers-in-higher-education-administration/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Teacher Job Titles in 2025 - Most Popular Titles by Career Level - Teal",
+      "snippet": "Teacher Job Title Hierarchy: Assistant Teacher, Teacher, Senior Teacher, Department Head, Director of Education",
+      "url": "https://www.tealhq.com/job-titles/teacher",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Paths, Salaries, Responsibilities & Demand",
+      "snippet": "An education administrator is responsible for all administrative duties at a school, including budgets, schedules, disciplinary actions, and event planning.",
+      "url": "https://www.gmercyu.edu/academics/learn/careers-in-education",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Occupation Profile for Education Teachers, Postsecondary",
+      "snippet": "Guide class discussions. Evaluate effectiveness of educational programs. Develop instructional objectives. Advise students on academic or career matters.",
+      "url": "https://www.careeronestop.org/Toolkit/Careers/Occupations/occupation-profile.aspx?keyword=Education%20Teachers,%20Postsecondary&location=de&onetcode=25108100",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Jobs for a Master of Education: Advance Your Teaching",
+      "snippet": "M.Ed. graduates can pursue advanced teaching, administrative, and curriculum development roles, such as advanced classroom teacher, school ...",
+      "url": "https://www.park.edu/blog/10-jobs-for-a-master-of-education-advance-your-teaching/",
+      "date": "Jan 2, 2024",
+      "source": "UnKnow"
+    }
+  ]
+}
+

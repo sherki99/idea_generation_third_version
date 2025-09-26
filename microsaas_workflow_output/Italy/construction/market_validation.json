@@ -1,0 +1,99 @@
+{
+  "domain": "construction",
+  "country": "Italy",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Project Management and Collaboration",
+      "market_size_estimate": 1355427,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "Procore",
+          "PlanGrid",
+          "Asana for Construction",
+          "Buildertrend"
+        ],
+        "indirect_competitors": [
+          "Trello",
+          "Microsoft Project"
+        ],
+        "pricing_ranges": [
+          "€20-200/month discovered"
+        ],
+        "feature_gaps": [
+          "Limited mobile functionality",
+          "Lack of integration with local accounting software"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Budget mentions in forums suggesting €50-150/month spend for comprehensive tools",
+          "ROI discussions showing time saved with streamlined project management"
+        ],
+        "estimated_price_range": "€50-150/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "Local construction trade shows",
+          "Partnerships with construction management institutions",
+          "Online marketing targeting construction forums"
+        ],
+        "content_opportunities": [
+          "SEO on topics such as 'best project management practices for construction'",
+          "Case studies on improving construction project efficiency"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    },
+    {
+      "pain_id": 2,
+      "problem_title": "Construction Safety Management",
+      "market_size_estimate": 1355427,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "Sphera",
+          "iAuditor",
+          "SafetyCulture"
+        ],
+        "indirect_competitors": [
+          "General safety training platforms"
+        ],
+        "pricing_ranges": [
+          "€15-120/month discovered"
+        ],
+        "feature_gaps": [
+          "Limited customization for local regulations",
+          "Insufficient offline capabilities"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Surveys indicating €30-100/month budget for safety software",
+          "Testimonials highlighting legal compliance as a key ROI"
+        ],
+        "estimated_price_range": "€30-100/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "Conferences focused on construction safety",
+          "Partnerships with health and safety organizations"
+        ],
+        "content_opportunities": [
+          "SEO on topics like 'ensuring safety in construction sites'",
+          "Creating whitepapers on the cost of safety compliance"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    }
+  ],
+  "high_potential_count": 2,
+  "total_validated": 2
+}

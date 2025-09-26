@@ -1,0 +1,235 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'transportation professionals United Kingdom job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'transportation professionals United Kingdom job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"transportation professionals United Kingdom job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--79de5f09-022e-4edb-9bd0-bcb83101ed95')]
+Observation: {
+  "query": "transportation professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "10 transportation careers (With duties and salaries) | Indeed.com UK",
+      "snippet": "10 transportation careers \u00b7 1. Bus driver \u00b7 2. Transport planner \u00b7 3. Taxi driver \u00b7 4. Warehouse lead \u00b7 5. Mechanic \u00b7 6. Air traffic controller \u00b7 7.",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/transportation-careers",
+      "date": "Mar 4, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation and Logistics Job Descriptions - Hiring People",
+      "snippet": "Transportation and logistics roles include logistics coordinators, transport managers, cabin crew, delivery drivers, and warehouse staff, managing supply ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/transportation-and-logistics/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Job titles and responsibilities of senior staff 2022",
+      "snippet": "Senior staff include 3rd Engineer (supervising plant team), Access Manager (ensuring Tramlink works are operational), and Accommodation Manager (customer- ...",
+      "url": "https://tfl.gov.uk/cdn/static/cms/documents/job-titles-and-responsibilities-of-senior-staff-2022.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Passenger transport manager job profile | Prospects.ac.uk",
+      "snippet": "Passenger transport managers ensure smooth transport services, managing operations, staff, routes, budgets, and timetabling to meet customer needs.",
+      "url": "https://www.prospects.ac.uk/job-profiles/passenger-transport-manager",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transport planner | Explore Careers",
+      "snippet": "Transport planners manage road, rail and air transport networks at local, regional and national level. Average salary (a year). \u00a320,000 Starter. to. \u00a344,000 ...",
+      "url": "https://nationalcareers.service.gov.uk/job-profiles/transport-planner",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Traffic operator / Skills England - Institute for Apprenticeships",
+      "snippet": "An employee in this occupation will be responsible for assisting routing and planning of vehicles to ensure all deliveries and collections meet ...",
+      "url": "https://skillsengland.education.gov.uk/apprenticeship-standards/st1394?view=standard",
+      "date": "Feb 12, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job titles and responsibilities of senior staff ... - Transport for London",
+      "snippet": "... Manager, will optimise the allocation and utilisation of project and programme management professionals, subject matter experts and external suppliers ...",
+      "url": "https://tfl.gov.uk/cdn/static/cms/documents/job-titles-and-responsibilities-of-senior-staff-2024.csv",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation planner: job description - TARGETjobs",
+      "snippet": "Transportation planners (also known as transport planners) assess public, private and commercial transportation needs and devise new transport schemes.",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/transportation-planner-job-description",
+      "date": "Jul 19, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transport managers \u2013 What's in a name? - Backhouse Jones",
+      "snippet": "A transport manager must be a UK resident, of good repute, professionally competent, and effectively manage transport activities, and not be ...",
+      "url": "https://backhousejones.co.uk/transport-managers-whats-in-a-name/",
+      "date": "Sep 29, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in the Coach and Bus Industry - RHA - UK.NET",
+      "snippet": "As an Operations or Transport Manager (TM) you will be responsible for the overall control, coordination and planning of the vehicle operations. Coach operation ...",
+      "url": "https://www.rha.uk.net/About/Careers-in-the-Coach-and-Bus-Industry",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'transportation professionals United Kingdom job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'transportation professionals United Kingdom job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"transportation professionals United Kingdom job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--cb6b8acd-8e33-4b94-950d-b60ceca42355')]
+Observation: {
+  "query": "transportation professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "9 Careers in Transportation To Explore | Indeed.com",
+      "snippet": "The transportation industry offers diverse careers, including roles like train conductor, forklift operator, and logistics analyst, with ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/careers-in-transportation",
+      "date": "Jul 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation and Logistics Job Descriptions - Hiring People",
+      "snippet": "Transportation and logistics roles include logistics coordinators, transport managers, cabin crew, delivery drivers, and warehouse staff, managing supply ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/transportation-and-logistics/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Job titles and responsibilities of senior staff 2022",
+      "snippet": "Senior staff include 3rd Engineer (supervising plant team), Access Manager (ensuring Tramlink works are operational), and Accommodation Manager (customer- ...",
+      "url": "https://tfl.gov.uk/cdn/static/cms/documents/job-titles-and-responsibilities-of-senior-staff-2022.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Road transport manager - National Careers Service",
+      "snippet": "Road transport managers make sure goods and passengers reach their destinations safely, on time and in the most cost effective way.",
+      "url": "https://nationalcareers.service.gov.uk/job-profiles/road-transport-manager",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation planner: job description - TARGETjobs",
+      "snippet": "Transportation planners (also known as transport planners) assess public, private and commercial transportation needs and devise new transport schemes.",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/transportation-planner-job-description",
+      "date": "Jul 19, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Passenger transport manager job profile | Prospects.ac.uk",
+      "snippet": "Passenger transport managers ensure smooth transport services, managing operations, staff, routes, budgets, and timetabling to meet customer needs.",
+      "url": "https://www.prospects.ac.uk/job-profiles/passenger-transport-manager",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transport supervisor job duties, skills and work environment - Indeed",
+      "snippet": "Transport supervisors oversee safety, efficiency, and compliance, monitor driver performance, supervise loading/offloading, and manage staff.",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/transport-supervisor",
+      "date": "Feb 13, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Traffic operator / Skills England - Institute for Apprenticeships",
+      "snippet": "An employee in this occupation will be responsible for assisting routing and planning of vehicles to ensure all deliveries and collections meet ...",
+      "url": "https://skillsengland.education.gov.uk/apprenticeship-standards/st1394?view=standard",
+      "date": "Feb 12, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Category Specialist, Ground Transportation - Jobs - McKinsey",
+      "snippet": "The Ground Transportation Specialist will oversee a portfolio focusing on the strategic execution and operational implementation of the ground ...",
+      "url": "https://www.mckinsey.com/careers/search-jobs/jobs/categoryspecialistgroundtransportation-99972",
+      "date": "Jul 23, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] JOB DESCRIPTION Job Title Transport Project Manager Salary",
+      "snippet": "The Transport Project Manager manages transport projects, works with external bodies, ensures on-time delivery, and reports on progress and finances.",
+      "url": "https://ebbsfleetgardencity.org.uk/wp-content/uploads/2024/01/Transport-Project-Manager.pdf",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='web_search' tool_input={'query': 'job titles and responsibilities logistics roles UK', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'job titles and responsibilities logistics roles UK', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"job titles and responsibilities logistics roles UK","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--a9fb5fca-7c24-47b4-b7c1-95fc9465f2c8')]
+Observation: {
+  "query": "job titles and responsibilities logistics roles UK",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "All Supply Chain & Logistics Job Titles in the UK - Joblist",
+      "snippet": "Supply Chain & Logistics Job Titles \u00b7 Procurement Manager \u00b7 Buyer \u00b7 Supply Chain \u00b7 Service Manager \u00b7 Supply Chain Manager \u00b7 Senior Buyer \u00b7 Procurement Specialist ...",
+      "url": "https://www.joblist.com/uk/b/Supply-Chain-and-Logistics-jobs-hiring",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation and Logistics Job Descriptions - Hiring People",
+      "snippet": "Logistics Coordinators; Transport Manager; Cabin Crew; Delivery Driver. Transportation And Logistics Responsibilities And Duties. Transportation duties are the ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/transportation-and-logistics/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Logistics and distribution manager job profile | Prospects.ac.uk",
+      "snippet": "Your role as a logistics and distribution manager is to organise the storage and distribution of goods. You'll ensure that the right products are delivered to ...",
+      "url": "https://www.prospects.ac.uk/job-profiles/logistics-and-distribution-manager",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Director Of Logistics: Job Description & Salary - ShipBob UK",
+      "snippet": "A Logistics Director manages operations for a business's entire supply chain. This includes logistics planning, warehouse and inventory ...",
+      "url": "https://www.shipbob.com/uk/blog/director-of-logistics/",
+      "date": "Sep 15, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Popular job titles within Logistics - Jobsite",
+      "snippet": "Popular jobs in Logistics \u00b7 7.5 Tonne Driver \u00b7 Amazon Warehouse Operative \u00b7 Articulated Dump Truck Driver \u00b7 Delivery \u00b7 Delivery Driver \u00b7 Driver \u00b7 Driving \u00b7 Forklift ...",
+      "url": "https://www.jobsite.co.uk/JobSearch/logistics",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Logistics Coordinator Job Description [Updated 2025] - Indeed",
+      "snippet": "A Logistics Coordinator, or Supply Chain Manager, plans and manages, processes, projects and people. Their primary duties include using IT systems to manage ...",
+      "url": "https://uk.indeed.com/hire/job-description/logistics-coordinator",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Logistics Manager \u2013 Job Description",
+      "snippet": "Example roles this job description may cover: \u2022 Logistics and Distribution Manager. \u2022 Logistics and Planning Manager. \u2022 Logistics Co-ordinator. \u2022 Logistics ...",
+      "url": "https://www.automotiveip.co.uk/wp-content/uploads/sites/7/2016/01/Logistics-Manager-Generic-JD.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Supply chain manager - National Careers Service",
+      "snippet": "Supply chain managers organise the movement of goods and materials from suppliers and manufacturers to customers. Average salary (a year). \u00a328,000 Starter. to.",
+      "url": "https://nationalcareers.service.gov.uk/job-profiles/supply-chain-manager",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Job Description \u2013 Logistics Buyer Two Roles available",
+      "snippet": "The Logistics Buyer will be working for the GM UK Logistics department, who are responsible for transportation of production parts into Opel/Vauxhall\u201fs ...",
+      "url": "https://static.wcn.co.uk/company/gm/2010_11/job_descriptions/All%20Purch%20&%20Logs.pdf",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+

@@ -1,0 +1,639 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals United Kingdom job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals United Kingdom job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals United Kingdom job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--03333c40-b769-4a8a-9929-11f6ab33267d')]
+Observation: {
+  "query": "manufacturing professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "A Complete Guide to Manufacturing Jobs (With Examples) - Indeed",
+      "snippet": "Job titles in this role include: quality engineer; quality control analyst; quality manager; inspector; quality assurance engineer; reliability ...",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/manufacturing-jobs",
+      "date": "Mar 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Job Descriptions - Hiring People",
+      "snippet": "Below you will find Manufacturing job description templates for all job titles, including Assembler, Cabinet Maker, Equipment Operator, Manufacturing Manager, ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Industrial Job Role Descriptions - Integra Recruitment",
+      "snippet": "Job roles include FLT operative, HGV driver, food production assistant, production operative, and industrial cleaner.",
+      "url": "https://integrarecruitment.co.uk/manufacturing-and-industrial-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What is a production worker? (With duties and skills) | Indeed.com UK",
+      "snippet": "Production workers assemble products, operate equipment, work on production lines, test products, and may pack and ship them.",
+      "url": "https://uk.indeed.com/career-advice/career-development/what-production-worker",
+      "date": "Mar 4, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Operations (UK Careers) - CoorsTek",
+      "snippet": "Key responsibilities are: Perform complex, multi-axis CNC machinery set-up; Operate CNC manufacturing equipment; Read and interpret technical drawings to ...",
+      "url": "https://www.coorstek.com/uk/coorstek-careers-in-the-united-kingdom/manufacturing-and-operations/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production manager: job description - TargetJobs",
+      "snippet": "Production managers are responsible for the technical management, supervision and control of industrial production processes.",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/production-manager-job-description",
+      "date": "Aug 21, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production manager (manufacturing) - National Careers Service",
+      "snippet": "Production managers ensure manufacturing processes run smoothly, are cost-effective, and deliver products on time and of the right quality.",
+      "url": "https://nationalcareers.service.gov.uk/job-profiles/production-manager-manufacturing-",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "All Manufacturing, Warehouse & Production Job Titles in the UK",
+      "snippet": "Manufacturing, Warehouse & Production Job Titles \u00b7 Operator \u00b7 Manufacturing \u00b7 Fabricator \u00b7 Machinist \u00b7 Forklift \u00b7 Product Designer \u00b7 Manufacturing Engineer \u00b7 Cnc ...",
+      "url": "https://www.joblist.com/uk/b/Manufacturing~Warehouse-and-Production-jobs-hiring",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing engineer job profile | Prospects.ac.uk",
+      "snippet": "Manufacturing engineers improve processes, design new systems, work with other engineers, and ensure efficient, cost-effective production of goods.",
+      "url": "https://www.prospects.ac.uk/job-profiles/manufacturing-engineer",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Graduate Career Profile | GRB",
+      "snippet": "In the manufacturing industry, the workday typically involves overseeing production processes, managing teams, and ensuring adherence to quality standards. In ...",
+      "url": "https://www.grb.uk.com/industry-profiles/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals United Kingdom job titles responsibilities', 'num_results': 20} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals United Kingdom job titles responsibilities', 'num_results': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals United Kingdom job titles responsibilities","num_results":20}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--e92d291e-ca0d-412c-bffc-04ab9b64d6df')]
+Observation: {
+  "query": "manufacturing professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "A Complete Guide to Manufacturing Jobs (With Examples)",
+      "snippet": "Job titles in this role include: quality engineer; quality control analyst; quality manager; inspector; quality assurance engineer; reliability ...",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/manufacturing-jobs",
+      "date": "Mar 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Job Descriptions",
+      "snippet": "Below you will find Manufacturing job description templates for all job titles, including Assembler, Cabinet Maker, Equipment Operator, Manufacturing Manager, ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What is a production worker? (With duties and skills)",
+      "snippet": "Production workers assemble products in factories and manufacturing facilities and prepare them for onward delivery.",
+      "url": "https://uk.indeed.com/career-advice/career-development/what-production-worker",
+      "date": "Mar 4, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Industrial Job Role Descriptions",
+      "snippet": "Duties include checking and weighing raw materials, ensuring that machine settings are correct, maintaining a clean production environment, running quality ...",
+      "url": "https://integrarecruitment.co.uk/manufacturing-and-industrial-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Operations (UK Careers)",
+      "snippet": "Key responsibilities are: Perform complex, multi-axis CNC machinery set-up; Operate CNC manufacturing equipment; Read and interpret technical drawings to ...",
+      "url": "https://www.coorstek.com/uk/coorstek-careers-in-the-united-kingdom/manufacturing-and-operations/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production manager (manufacturing) | Explore Careers",
+      "snippet": "Production managers make sure manufacturing processes run smoothly, are cost-effective and deliver products on time and of the right quality.",
+      "url": "https://nationalcareers.service.gov.uk/job-profiles/production-manager-manufacturing-",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production manager: job description",
+      "snippet": "Production managers are responsible for the technical management, supervision and control of industrial production processes.",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/production-manager-job-description",
+      "date": "Aug 21, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Graduate Career Profile | GRB",
+      "snippet": "In the manufacturing industry, the workday typically involves overseeing production processes, managing teams, and ensuring adherence to quality standards. In ...",
+      "url": "https://www.grb.uk.com/industry-profiles/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production managers and directors in manufacturing",
+      "snippet": "Production managers and directors in manufacturing plan, organise, direct and co-ordinate the activities and resources necessary for production in manufacturing ...",
+      "url": "https://www.unionlearn.org.uk/careers/production-managers-and-directors-manufacturing",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing, Warehouse & Production Industry Job Titles",
+      "snippet": "Manufacturing, Warehouse & Production Job Titles \u00b7 Operator Jobs \u00b7 Forklift Jobs \u00b7 Material Handler Jobs \u00b7 Manufacturing Jobs \u00b7 Unloader Jobs \u00b7 Assembler Jobs ...",
+      "url": "https://www.joblist.com/b/Manufacturing~Warehouse-and-Production-jobs-hiring",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='reddit_search' tool_input={'query': 'manufacturing United Kingdom', 'operation_mode': 'search_only', 'subreddit': 'r/manufacturing', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'manufacturing United Kingdom', 'operation_mode': 'search_only', 'subreddit': 'r/manufacturing', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing United Kingdom","operation_mode":"search_only","subreddit":"r/manufacturing","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--a3b5b797-9c14-4510-b454-0faa5cddf015')]
+Observation: Reddit operation failed for query 'manufacturing United Kingdom': received 400 HTTP response
+
+## Step 4
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals United Kingdom job titles responsibilities', 'num_results': 20} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals United Kingdom job titles responsibilities', 'num_results': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals United Kingdom job titles responsibilities","num_results":20}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--09a26b9b-8ec1-4589-a767-bd3dc95027d6')]
+Observation: {
+  "query": "manufacturing professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Manufacturing Job Descriptions",
+      "snippet": "Below you will find Manufacturing job description templates for all job titles, including Assembler, Cabinet Maker, Equipment Operator, Manufacturing Manager, ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What is a production worker? (With duties and skills)",
+      "snippet": "Production workers assemble products, operate equipment, work on production lines, test products, and may pack and ship them.",
+      "url": "https://uk.indeed.com/career-advice/career-development/what-production-worker",
+      "date": "Mar 4, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Industrial Job Role Descriptions",
+      "snippet": "Job roles include FLT operative, HGV driver, food production assistant, production operative, and industrial cleaner.",
+      "url": "https://integrarecruitment.co.uk/manufacturing-and-industrial-job-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Operations (UK Careers)",
+      "snippet": "Key responsibilities are: Perform complex, multi-axis CNC machinery set-up; Operate CNC manufacturing equipment; Read and interpret technical drawings to ...",
+      "url": "https://www.coorstek.com/uk/coorstek-careers-in-the-united-kingdom/manufacturing-and-operations/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production manager: job description",
+      "snippet": "Production managers are responsible for the technical management, supervision and control of industrial production processes.",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/production-manager-job-description",
+      "date": "Aug 21, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production manager (manufacturing) | Explore Careers",
+      "snippet": "Production managers ensure manufacturing processes run smoothly, are cost-effective, and deliver products on time and of the right quality.",
+      "url": "https://nationalcareers.service.gov.uk/job-profiles/production-manager-manufacturing-",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Graduate Career Profile | GRB",
+      "snippet": "In the manufacturing industry, the workday typically involves overseeing production processes, managing teams, and ensuring adherence to quality standards. In ...",
+      "url": "https://www.grb.uk.com/industry-profiles/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing, Warehouse & Production Job Titles in the UK",
+      "snippet": "Manufacturing, Warehouse & Production Job Titles \u00b7 Operator \u00b7 Manufacturing \u00b7 Fabricator \u00b7 Machinist \u00b7 Forklift \u00b7 Product Designer \u00b7 Manufacturing Engineer \u00b7 Cnc ...",
+      "url": "https://www.joblist.com/uk/b/Manufacturing~Warehouse-and-Production-jobs-hiring",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "A Complete Guide to Manufacturing Jobs (With Examples)",
+      "snippet": "Job titles in this role include: quality engineer; quality control analyst; quality manager; inspector; quality assurance engineer; reliability ...",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/manufacturing-jobs",
+      "date": "Mar 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing engineer job profile | Prospects.ac.uk",
+      "snippet": "Manufacturing engineers improve processes, design new systems, work with other engineers, and ensure efficient, cost-effective production of goods.",
+      "url": "https://www.prospects.ac.uk/job-profiles/manufacturing-engineer",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 5
+Action: tool='web_search' tool_input={'query': 'common pain points in manufacturing operations United Kingdom', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'common pain points in manufacturing operations United Kingdom', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"common pain points in manufacturing operations United Kingdom","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--feb61f6c-933b-4930-823e-927501cc371a')]
+Observation: {
+  "query": "common pain points in manufacturing operations United Kingdom",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "UK Manufacturing 2025: 5 Key Challenges | B2B Marketing Outlook",
+      "snippet": "UK manufacturers are now grappling with the cumulative impact of higher payroll taxes, ongoing skills shortages, and flatlining domestic orders.",
+      "url": "https://www.beachmarketing.co.uk/uk-manufacturing-challenges-2025/",
+      "date": "Dec 24, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Addressing manufacturing pain points... - LinkedIn",
+      "snippet": "Our article will delve into eight common pain points that British manufacturing companies face and offer possible remedies to address them and transform them ...",
+      "url": "https://www.linkedin.com/pulse/addressing-manufacturing-pain-points-root-see",
+      "date": "May 16, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK manufacturing sector facing major challenges",
+      "snippet": "The UK manufacturing sector faces weak market confidence, client destocking, Red Sea crisis disruptions, cost caution, rising labor costs, and ...",
+      "url": "https://opusllp.com/uk-manufacturing-sector-facing-major-challenges/",
+      "date": "May 15, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Digital transformation in UK manufacturing: challenges and ...",
+      "snippet": "As manufacturing systems evolve and become more interconnected, they face a growing vulnerability to cyber-attacks \u2013 a challenge previously ...",
+      "url": "https://www.themanufacturer.com/articles/digital-transformation-in-uk-manufacturing-challenges-and-opportunities/",
+      "date": "Jan 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK Manufacturing Struggles: A Call For Alternative Finance",
+      "snippet": "UK manufacturing struggles with global competition, Brexit, pandemic disruptions, supply chain issues, rising costs, and skills shortages. Traditional finance ...",
+      "url": "https://www.centurybusinessfinance.co.uk/blog/the-struggles-of-the-uk-manufacturing-industry-a-call-for-alternative-finance-solutions",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Present and future workforce challenges for UK manufacturers",
+      "snippet": "UK manufacturers face challenges including hiring, negative perceptions, lack of flexibility, increasing tech skills, mental health, and an ...",
+      "url": "https://opusllp.com/present-and-future-workforce-challenges-for-uk-manufacturers/",
+      "date": "Jan 30, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Navigating the challenges of rising manufacturing costs in the UK",
+      "snippet": "As the UK's industrial manufacturing sector contends with soaring costs, labour constraints, and supply chain disruptions, a proactive and strategic approach ...",
+      "url": "https://www.arcadis.com/en-gb/insights/blog/united-kingdom/natalie-sauber/2023/navigating-the-challenges-of-rising-manufacturing-costs-in-the-uk",
+      "date": "Oct 6, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK Manufacturing 2023: The Challenges, Opportunities and Trends",
+      "snippet": "Inflationary pressures and the rising energy costs have also posed significant challenges to UK manufacturing. What's more, supply chain ...",
+      "url": "https://www.excellmetalspinning.com/uk-manufacturing-2023-trends/",
+      "date": "Nov 22, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Debunking 4 Common Myths About UK Manufacturing",
+      "snippet": "In this blog post, we aim to bust some of the most common myths surrounding UK manufacturing and shine a light on the actual state of the industry.",
+      "url": "https://www.businessgrowthhub.com/resources/debunking-4-common-myths-about-uk-manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 6
+Action: tool='web_search' tool_input={'query': 'repetitive tasks manufacturing industry roles United Kingdom', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'repetitive tasks manufacturing industry roles United Kingdom', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"repetitive tasks manufacturing industry roles United Kingdom","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--f716f516-a773-4506-afb1-e0f746396a72')]
+Observation: {
+  "query": "repetitive tasks manufacturing industry roles United Kingdom",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Repetitive Work, jobs (with Salaries) | Indeed United Kingdom",
+      "snippet": "repetitive jobs \u00b7 Aftersales Service Engineer - Premium Aluminium windows & doors \u00b7 Industrial Sewing Machinist \u00b7 Caretaker \u00b7 Controls System Engineer (Maintenance).",
+      "url": "https://uk.indeed.com/q-repetitive-jobs.html",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Easy Repetitive Tasks Jobs, Work (with Salaries) - Indeed",
+      "snippet": "easy repetitive tasks jobs \u00b7 Warehouse operative \u00b7 Box Making Operative \u00b7 Customer Ambassador CO1/2 \u00b7 Public Area Cleaner - Sat & Sun (10hrs) \u00b7 Chill Room Operator ( ...",
+      "url": "https://uk.indeed.com/q-easy-repetitive-tasks-jobs.html",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Working as a Production Worker | Randstad UK",
+      "snippet": "You either have a regular working area or perform a variety of tasks that are assigned daily. The job involves repeating the same physical tasks, and you should ...",
+      "url": "https://www.randstad.co.uk/career-advice/job-profiles/production-worker/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Future of Temporary Recruitment in UK Manufacturing | Acorn",
+      "snippet": "As a result, temporary workers will need to upskill and adapt to roles that focus on machine operation, quality control, and technical support.",
+      "url": "https://www.acornpeople.com/news/the-future-of-temporary-recruitment-in-uk-manufacturing/",
+      "date": "Feb 5, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Attracting and Retaining Top Talent in the UK Manufacturing Industry",
+      "snippet": "Hiring in the UK manufacturing industry can be challenging, but is achievable with effective branding, advertising, and metrics.",
+      "url": "https://info.recruitics.com/blog/manufacturing-recruitment-uk",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Production Jobs | Adecco UK",
+      "snippet": "Find manufacturing and production jobs with Adecco UK. Explore roles in quality control, production line management, and more.",
+      "url": "https://www.adecco.com/en-gb/jobs/manufacturing-and-production-jobs",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The labour shortage challenge for UK manufacturers | Make UK",
+      "snippet": "The sector suffers from an image problem too, with many roles seen as low skilled, low paid, and using heavy machinery in repetitive tasks. Of course, those ...",
+      "url": "https://www.makeuk.org/insights/blogs/the-labour-shortage-challenge-for-uk-manufacturers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Which occupations are at highest risk of being automated?",
+      "snippet": "Around 1.5 million jobs in England are at high risk of some of their duties and tasks being automated in the future, Office for National ...",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/whichoccupationsareathighestriskofbeingautomated/2019-03-25",
+      "date": "Mar 25, 2019",
+      "source": "UnKnow"
+    },
+    {
+      "title": "How Robotics and Automation Can Improve UK Productivity",
+      "snippet": "Robotics and automation offer a game-changing solution for UK industries, particularly manufacturing. By automating repetitive and time- ...",
+      "url": "https://www.the-mtc.org/insights/challenges-change-how-automation-transforming-uk-manufacturing-mike-wilson-chief",
+      "date": "Jan 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK manufacturing employment nosedives, with automation looming",
+      "snippet": "Among the 5% roles found most suitable for automation, the researchers found manufacturing jobs some of the most physically repetitive, and ...",
+      "url": "https://www.consultancy.uk/news/13628/uk-manufacturing-employment-nosedives-with-automation-looming",
+      "date": "Jun 29, 2017",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 7
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals job titles responsibilities', 'num_results': 20} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals job titles responsibilities', 'num_results': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals job titles responsibilities","num_results":20}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--4df75856-292d-41b3-b607-041af29af122')]
+Observation: {
+  "query": "manufacturing professionals job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Different Types of Manufacturing Jobs and Their Titles",
+      "snippet": "Manufacturing Technician Positions \u00b7 Electromechanical technicians \u00b7 Electronics technicians \u00b7 Equipment technicians \u00b7 Field service technicians \u00b7 Industrial ...",
+      "url": "https://www.joblist.com/guides/different-types-of-manufacturing-jobs-and-their-titles",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Jobs: Definition and Examples",
+      "snippet": "Jobs in the manufacturing industry \u00b7 1. Baker \u00b7 2. Assembler \u00b7 3. Warehouse worker \u00b7 4. Woodworker \u00b7 5. Quality control inspector \u00b7 6. Tailor \u00b7 7.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/manufacturing-jobs",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "21 Types of Manufacturing Job Skills To Develop",
+      "snippet": "Manufacturing job skills are the range of soft and technical or hard skills required for manufacturing professionals to use to be successful.",
+      "url": "https://www.indeed.com/career-advice/career-development/manufacturing-job-skills",
+      "date": "Jun 6, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Climbing the Manufacturing Career Ladder",
+      "snippet": "While each role is tasked with different responsibilities, these workers can be found sorting and packaging products, handling raw materials, ...",
+      "url": "https://www.goodwin.edu/enews/manufacturing-career-ladder/",
+      "date": "Dec 3, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Question about job titles in the manufacturing space",
+      "snippet": "For the highest ranking person a plant, they are typically referred to as a \"Plant Manager\" or the generic term of Site Leader.",
+      "url": "https://www.reddit.com/r/jobs/comments/1fp5fan/question_about_job_titles_in_the_manufacturing/",
+      "date": "1 year ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Job Descriptions and Estimated Salary ...",
+      "snippet": "Primary duties include sawing of raw materials into blanks. Loading blanks into CNC machines and running established CNC programs. Deburring and ...",
+      "url": "https://www.practicalmachinist.com/forum/threads/manufacturing-job-descriptions-and-estimated-salary-ranges.417639/",
+      "date": "Oct 9, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in Manufacturing",
+      "snippet": "Duties may involve pipe fitting; boiler making; insulating; welding; machining; carpentry; repairing electrical or mechanical equipment; ...",
+      "url": "https://gonrl.org/about/why-manufacturing/careers-in-manufacturing/",
+      "date": "Jun 2, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "13+ Top Jobs in Manufacturing: From Entry-Level to ...",
+      "snippet": "Manufacturing offers a wide range of career opportunities, from hands-on technical roles to strategic executive positions.",
+      "url": "https://insightglobal.com/blog/top-manufacturing-jobs/",
+      "date": "Apr 23, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing (Definition, Job Titles, Job Description)",
+      "snippet": "You will get involved in production planning, managing budgets, determining staff requirements, identifying training requirements, developing training programs, ...",
+      "url": "https://www.cameron-brooks.com/jmo/transition-decision/career-fields/career/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job Titles & Definitions for Quality Professionals",
+      "snippet": "Process/ Manufacturing/ Project Engineer\u200b\u200b Description: Performs engineering work to evaluate manufacturing processes or performance improvement projects for ...",
+      "url": "https://asq.org/career/job-definitions?srsltid=AfmBOoqBYnA9kTdR8Tg1SIQ27ml_cnBpLtJn0Ty9NXbmajX2Ht8yPqFa",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 8
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals in UK', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals in UK', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals in UK","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--2df316c8-26e9-49a3-a2ec-f67019d3b5b4')]
+Observation: {
+  "query": "manufacturing professionals in UK",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Manufacturing Work, jobs (with Salaries) | Indeed United Kingdom",
+      "snippet": "Apply to Manufacturing jobs now hiring on Indeed.com, the worlds largest job site.",
+      "url": "https://uk.indeed.com/q-manufacturing-jobs.html",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 10: Manufacturing Companies in the UK & Europe",
+      "snippet": "Here's the top ten companies leading on manufacturing in the UK and Europe, through innovation, strategic regional presence and premium quality products.",
+      "url": "https://manufacturingdigital.com/top10/top-10-manufacturing-leaders-in-uk-europe",
+      "date": "Sep 4, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Make UK: The Manufacturers' Organisation",
+      "snippet": "Formerly known as EEF, Make UK champions engineering & manufacturing in the UK, supporting businesses around the country. Learn more about what we do.",
+      "url": "https://www.makeuk.org/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "British Manufacturing Jobs",
+      "snippet": "No information is available for this page. \u00b7 Learn why",
+      "url": "https://www.britishmanufacturingjobs.co.uk/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing & Production Jobs | Adecco UK",
+      "snippet": "Find manufacturing and production jobs with Adecco UK. Explore roles in quality control, production line management, and more.",
+      "url": "https://www.adecco.com/en-gb/jobs/manufacturing-and-production-jobs",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Recruitment Ltd | Manufacturing Jobs | Engineering ...",
+      "snippet": "We focus on engineering and technical recruitment, working within manufacturing and process industries.",
+      "url": "https://www.manufacturingjobs.co.uk/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Williams Manufacturing: Home",
+      "snippet": "Williams Manufacturing are proud to supply into British Manufacturing and Engineering across the UK. We specialise in permanent and fixed term recruitment.",
+      "url": "https://williamsmanufacturing.co.uk/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Engineering & manufacturing jobs and careers - Reed.com",
+      "snippet": "For over 65 years, Reed's engineering and manufacturing specialists have been recruiting professionals like you for permanent, temporary and contract positions.",
+      "url": "https://www.reed.com/candidates/engineering-manufacturing-jobs",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "41,000+ Manufacturing jobs in United Kingdom - LinkedIn",
+      "snippet": "Today's top 41000+ Manufacturing jobs in United Kingdom. Leverage your professional network, and get hired. New Manufacturing jobs added daily.",
+      "url": "https://uk.linkedin.com/jobs/manufacturing-jobs",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Advanced Manufacturing - Business.gov.uk",
+      "snippet": "The UK's advanced manufacturing sector includes six frontier industries, has over 760,000 jobs, \u00a382 billion GVA, and a 10-year strategy to ...",
+      "url": "https://www.business.gov.uk/campaign/invest-in-great/advanced-manufacturing/",
+      "date": "Jun 27, 2025",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 9
+Action: tool='web_search' tool_input={'query': 'top manufacturing job roles repetitive tasks', 'num_results': 20} log="\nInvoking: `web_search` with `{'query': 'top manufacturing job roles repetitive tasks', 'num_results': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"top manufacturing job roles repetitive tasks","num_results":20}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--88eea0ba-724b-4ba0-a7ae-24b1d29545d3')]
+Observation: {
+  "query": "top manufacturing job roles repetitive tasks",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "22 Repetitive Jobs That Pay Well (Plus Duties and Salaries)",
+      "snippet": "1. Orthodontist \u00b7 2. Optometrist \u00b7 3. Pharmacist \u00b7 4. Actuary \u00b7 5. Economist \u00b7 6. Computer scientist \u00b7 7. Software developer \u00b7 8. Operations engineer.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/repetitive-jobs-that-pay-well",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "repetitive manufacturing jobs",
+      "snippet": "repetitive manufacturing jobs ; SAP Manufacturing (Plan-to-Sustain) Architect- A&D- Remote \u00b7 The Dignify Solutions, LLC \u00b7 SAP Manufacturing (Plan-to-Sustain) ...",
+      "url": "https://www.dice.com/jobs/q-repetitive+manufacturing-jobs",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Which IT role is ideal for people who like to do repetitive ...",
+      "snippet": "Helpdesk. Desktop Support. Production control. Datacenter Tech. The higher you climb the more unique the work is.",
+      "url": "https://www.reddit.com/r/ITCareerQuestions/comments/w202bb/which_it_role_is_ideal_for_people_who_like_to_do/",
+      "date": "3 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Repetitive Tasks: The Biggest Time-Waster in ...",
+      "snippet": "Manual data entry. Manual data entry is known to be error-prone and time-consuming. \u00b7 Inventory management. \u00b7 Quality control inspections.",
+      "url": "https://www.machinedesign.com/automation-iiot/article/55021889/repetitive-tasks-the-biggest-time-waster-in-manufacturing",
+      "date": "May 12, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "14 Highest-paying Manufacturing or Warehouse Jobs to ...",
+      "snippet": "In this article, we'll explore the diverse roles, salaries, skills, and career growth opportunities available in this sector.",
+      "url": "https://www.themuse.com/advice/manufacturing-or-warehouse-jobs",
+      "date": "Nov 22, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What jobs are out there that are fairly repetitive and deal ...",
+      "snippet": "Assembly Line Work. Craft Making. Part Inspection. Packing. Warehouse Loading/Unloading. I do not believe there are any jobs that do not ...",
+      "url": "https://www.quora.com/What-jobs-are-out-there-that-are-fairly-repetitive-and-deal-more-with-physical-objects-rather-than-people",
+      "date": "11 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Job Impact: How Many Roles Are Being ...",
+      "snippet": "4. 42% of total manufacturing labor time is spent on repetitive tasks that are prime for automation. Almost half of all labor hours are used on ...",
+      "url": "https://patentpc.com/blog/manufacturing-job-impact-how-many-roles-are-being-replaced",
+      "date": "Aug 30, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 13 In - Demand Temporary Roles in Manufacturing",
+      "snippet": "13 High-Demand Temporary Manufacturing Jobs \u00b7 1. Pickers & Packers \u00b7 2. Material Handlers \u00b7 3. Production Technicians \u00b7 4. Production Manager \u00b7 5.",
+      "url": "https://www.spectra360.com/article/the-future-is-flexible-top-13-in-demand-temporary-roles-in-manufacturing/",
+      "date": "Aug 7, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "5 Industrial Jobs You Should Be Automating Right Now",
+      "snippet": "Here are five roles where automation can deliver immediate impact, boosting productivity while freeing up your team to do higher-value work.",
+      "url": "https://blog.hesconet.com/5-industrial-jobs-you-should-be-automating-right-now",
+      "date": "Mar 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "How to Eliminate The Biggest Time-Waster in Manufacturing",
+      "snippet": "Manufacturing workers spend a significant amount of time on repetitive manual tasks which is inefficient given the availability of automation.",
+      "url": "https://usccg.com/blog/how-to-eliminate-the-biggest-time-waster-in-manufacturing-repetitive-tasks/",
+      "date": "May 15, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+

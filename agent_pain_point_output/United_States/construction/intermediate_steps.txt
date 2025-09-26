@@ -1,0 +1,469 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'construction professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'construction professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"construction professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--1e83fb4f-7dc2-4396-bdcd-bcb67bb3fecb')]
+Observation: {
+  "query": "construction professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Construction Careers: Guide to 20-Plus Common Job Titles - Indeed",
+      "snippet": "Directing work crews \u00b7 Evaluating and reporting project status \u00b7 Ensuring project specifications are met \u00b7 Verifying all stages of the project meet ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/job-titles-in-construction",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Guide to construction job titles and descriptions - Bridgit",
+      "snippet": "The main roles in construction cover a broad range of roles and responsibilities from architects, project managers, equipment operators, health and safety ...",
+      "url": "https://gobridgit.com/blog/complete-guide-to-construction-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Exploring 15 Crucial Construction Roles & Job Titles - RIB Software",
+      "snippet": "An Overview of the Different Construction Roles & Jobs \u00b7 1. Construction Project Manager \u00b7 2. Construction Manager \u00b7 3. General Contractor \u00b7 4.",
+      "url": "https://www.rib-software.com/en/blogs/construction-roles-jobs-titles",
+      "date": "Oct 4, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Construction and Extraction Occupations - Bureau of Labor Statistics",
+      "snippet": "Construction laborers and helpers perform tasks, such as using, supplying, or holding materials or tools and cleaning work areas and equipment, ...",
+      "url": "https://www.bls.gov/ooh/construction-and-extraction/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "35+ Types of Construction Jobs (with Responsibilities & Salaries)",
+      "snippet": "Entry-level construction jobs include positions that provide essential support on construction sites, helping maintain workflow and aiding ...",
+      "url": "https://connecteam.com/e-types-of-construction-jobs/",
+      "date": "Apr 25, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Construction Industry Related Occupational Positions and ...",
+      "snippet": "These include being able to read and interpret architectural/engineering drawings and specifications; understanding and complying with numerous local and state ...",
+      "url": "https://www.wcu.edu/webfiles/pdfs/cm_construction_positions-descriptions.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Glossary of Construction Job Titles - Optima Site Solutions",
+      "snippet": "We have compiled an extensive list of job titles, complete with detailed descriptions of each role and the tasks they undertake.",
+      "url": "https://www.optimasitesolutions.com/about-us/glossary-of-construction-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Types of Construction Jobs: Responsibilities, Skills, and Growth ...",
+      "snippet": "Manages the Planning, Coordination, and Control of a Construction Project: Construction managers oversee all phases of the construction process, including ...",
+      "url": "https://www.hh2.com/construction-management/types-of-construction-jobs-responsibilities-skills-and-growth-opportunities",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Contractor Job Titles in 2025 - Most Popular Titles by Career Level",
+      "snippet": "General Contractors manage all aspects of a project, including hiring subcontractors, securing permits, and ensuring compliance with building codes.",
+      "url": "https://www.tealhq.com/job-titles/contractor",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Key Construction Job Titles: Overview & Salary - ProjectManager",
+      "snippet": "Those construction job titles tend to fall into three categories: upper management, middle management and construction workers.",
+      "url": "https://www.projectmanager.com/blog/construction-job-titles",
+      "date": "Nov 2, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'construction professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'construction professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"construction professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--b772e062-4956-4a52-b86f-152a7bfc0994')]
+Observation: {
+  "query": "construction professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Construction Careers: Guide to 20-Plus Common Job Titles - Indeed",
+      "snippet": "Directing work crews \u00b7 Evaluating and reporting project status \u00b7 Ensuring project specifications are met \u00b7 Verifying all stages of the project meet ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/job-titles-in-construction",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Guide to construction job titles and descriptions - Bridgit",
+      "snippet": "The main roles in construction cover a broad range of roles and responsibilities from architects, project managers, equipment operators, health and safety ...",
+      "url": "https://gobridgit.com/blog/complete-guide-to-construction-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Exploring 15 Crucial Construction Roles & Job Titles - RIB Software",
+      "snippet": "An Overview of the Different Construction Roles & Jobs \u00b7 1. Construction Project Manager \u00b7 2. Construction Manager \u00b7 3. General Contractor \u00b7 4.",
+      "url": "https://www.rib-software.com/en/blogs/construction-roles-jobs-titles",
+      "date": "Oct 4, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Construction and Extraction Occupations - Bureau of Labor Statistics",
+      "snippet": "Construction laborers and helpers perform tasks, such as using, supplying, or holding materials or tools and cleaning work areas and equipment, ...",
+      "url": "https://www.bls.gov/ooh/construction-and-extraction/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Construction Industry Related Occupational Positions and ...",
+      "snippet": "Accountants/auditors prepare financial reports, while architects handle design, drawings, and project management in construction.",
+      "url": "https://www.wcu.edu/webfiles/pdfs/cm_construction_positions-descriptions.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "35+ Types of Construction Jobs (with Responsibilities & Salaries)",
+      "snippet": "Entry-level construction jobs include positions that provide essential support on construction sites, helping maintain workflow and aiding ...",
+      "url": "https://connecteam.com/e-types-of-construction-jobs/",
+      "date": "Apr 25, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Glossary of Construction Job Titles - Optima Site Solutions",
+      "snippet": "We have compiled an extensive list of job titles, complete with detailed descriptions of each role and the tasks they undertake.",
+      "url": "https://www.optimasitesolutions.com/about-us/glossary-of-construction-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Types of Construction Jobs: Responsibilities, Skills, and Growth ...",
+      "snippet": "Manages the Planning, Coordination, and Control of a Construction Project: Construction managers oversee all phases of the construction process, including ...",
+      "url": "https://www.hh2.com/construction-management/types-of-construction-jobs-responsibilities-skills-and-growth-opportunities",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Contractor Job Titles in 2025 - Most Popular Titles by Career Level",
+      "snippet": "Common contractor titles include General Contractor, Subcontractor, Construction Manager, Project Manager, Site Supervisor, and Trade Contractor.",
+      "url": "https://www.tealhq.com/job-titles/contractor",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Key Construction Job Titles: Overview & Salary - ProjectManager",
+      "snippet": "Those construction job titles tend to fall into three categories: upper management, middle management and construction workers.",
+      "url": "https://www.projectmanager.com/blog/construction-job-titles",
+      "date": "Nov 2, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='reddit_search' tool_input={'query': 'construction professionals repetitive work United States', 'operation_mode': 'search_only', 'subreddit': 'r/construction', 'time_filter': 'month', 'sort': 'new', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'construction professionals repetitive work United States', 'operation_mode': 'search_only', 'subreddit': 'r/construction', 'time_filter': 'month', 'sort': 'new', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"construction professionals repetitive work United States","operation_mode":"search_only","subreddit":"r/construction","time_filter":"month","sort":"new","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--43702c46-cd3d-43a7-a7c3-dc9c5d59a09c')]
+Observation: Reddit operation failed for query 'construction professionals repetitive work United States': received 400 HTTP response
+
+## Step 4
+Action: tool='web_search' tool_input={'query': 'construction professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'construction professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"construction professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--6a7e496a-470a-46c0-a70f-c4e9facb5797')]
+Observation: {
+  "query": "construction professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Construction Careers: Guide to 20-Plus Common Job Titles - Indeed",
+      "snippet": "Directing work crews \u00b7 Evaluating and reporting project status \u00b7 Ensuring project specifications are met \u00b7 Verifying all stages of the project meet ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/job-titles-in-construction",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Guide to construction job titles and descriptions - Bridgit",
+      "snippet": "The main roles in construction cover a broad range of roles and responsibilities from architects, project managers, equipment operators, health and safety ...",
+      "url": "https://gobridgit.com/blog/complete-guide-to-construction-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Exploring 15 Crucial Construction Roles & Job Titles - RIB Software",
+      "snippet": "An Overview of the Different Construction Roles & Jobs \u00b7 1. Construction Project Manager \u00b7 2. Construction Manager \u00b7 3. General Contractor \u00b7 4.",
+      "url": "https://www.rib-software.com/en/blogs/construction-roles-jobs-titles",
+      "date": "Oct 4, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Construction and Extraction Occupations - Bureau of Labor Statistics",
+      "snippet": "Construction laborers and helpers perform tasks, such as using, supplying, or holding materials or tools and cleaning work areas and equipment, ...",
+      "url": "https://www.bls.gov/ooh/construction-and-extraction/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "35+ Types of Construction Jobs (with Responsibilities & Salaries)",
+      "snippet": "Entry-level construction jobs include positions that provide essential support on construction sites, helping maintain workflow and aiding ...",
+      "url": "https://connecteam.com/e-types-of-construction-jobs/",
+      "date": "Apr 25, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Glossary of Construction Job Titles - Optima Site Solutions",
+      "snippet": "We have compiled an extensive list of job titles, complete with detailed descriptions of each role and the tasks they undertake.",
+      "url": "https://www.optimasitesolutions.com/about-us/glossary-of-construction-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Construction Industry Related Occupational Positions and ...",
+      "snippet": "Accountants/auditors prepare financial reports, while architects handle design, drawings, and project management in construction.",
+      "url": "https://www.wcu.edu/webfiles/pdfs/cm_construction_positions-descriptions.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Types of Construction Jobs: Responsibilities, Skills, and Growth ...",
+      "snippet": "Manages the Planning, Coordination, and Control of a Construction Project: Construction managers oversee all phases of the construction process, including ...",
+      "url": "https://www.hh2.com/construction-management/types-of-construction-jobs-responsibilities-skills-and-growth-opportunities",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Contractor Job Titles in 2025 - Most Popular Titles by Career Level",
+      "snippet": "Common contractor titles include General Contractor, Subcontractor, Construction Manager, Project Manager, Site Supervisor, and Trade Contractor.",
+      "url": "https://www.tealhq.com/job-titles/contractor",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Key Construction Job Titles: Overview & Salary - ProjectManager",
+      "snippet": "Those construction job titles tend to fall into three categories: upper management, middle management and construction workers.",
+      "url": "https://www.projectmanager.com/blog/construction-job-titles",
+      "date": "Nov 2, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 5
+Action: tool='web_search' tool_input={'query': 'common construction job titles United States', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'common construction job titles United States', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"common construction job titles United States","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--03cccb31-3eb2-4b98-a958-980dba54b34c')]
+Observation: {
+  "query": "common construction job titles United States",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Construction Careers: Guide to 20-Plus Common Job Titles - Indeed",
+      "snippet": "We discuss the levels of job titles in construction, the outlook for construction jobs and list more than 20 common job titles in construction, along with ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/job-titles-in-construction",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Glossary of Construction Job Titles - Optima Site Solutions",
+      "snippet": "We have compiled an extensive list of job titles, complete with detailed descriptions of each role and the tasks they undertake.",
+      "url": "https://www.optimasitesolutions.com/about-us/glossary-of-construction-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Guide to construction job titles and descriptions - Bridgit",
+      "snippet": "Here are some of the most common construction job titles and descriptions along with information on the types of candidates they attract.",
+      "url": "https://gobridgit.com/blog/complete-guide-to-construction-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Construction and Extraction Occupations - Bureau of Labor Statistics",
+      "snippet": "Construction and Extraction Occupations ; Carpenters. Carpenters construct, repair, and install building frameworks and structures made from wood ...",
+      "url": "https://www.bls.gov/ooh/construction-and-extraction/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "35+ Types of Construction Jobs (with Responsibilities & Salaries)",
+      "snippet": "Explore the many types of construction jobs, from entry-level to skilled trades, and learn how each contributes to successful projects.",
+      "url": "https://connecteam.com/e-types-of-construction-jobs/",
+      "date": "Apr 25, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Most Popular Construction Jobs in the U.S. [2024 Edition]",
+      "snippet": "15. Structural Iron and Steel Workers \u00b7 14. Helpers\u2013Electricians \u00b7 13. Drywall and Ceiling Tile Installers \u00b7 12. Sheet Metal Workers \u00b7 11.",
+      "url": "https://constructioncoverage.com/research/most-popular-construction-jobs",
+      "date": "Feb 5, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Key Construction Job Titles: Overview & Salary - ProjectManager",
+      "snippet": "10 Key Construction Job Titles \u00b7 1. Construction Project Manager \u00b7 2. General Contractor \u00b7 3. Construction Foreman \u00b7 4. Construction Estimator \u00b7 5.",
+      "url": "https://www.projectmanager.com/blog/construction-job-titles",
+      "date": "Nov 2, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Ranks in construction, from day 1 to retirement - Reddit",
+      "snippet": "It goes like: Apprentice - day one with no experience up to the end of the second year. Journeyman - two years of experience out to (as little as) six years.",
+      "url": "https://www.reddit.com/r/Construction/comments/yhk94n/ranks_in_construction_from_day_1_to_retirement/",
+      "date": "Oct 30, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Construction Industry Related Occupational Positions and ...",
+      "snippet": "Accountants/auditors typically work in the home office of a construction firm, and rarely visit the field office(s). The chief accountant position assists the ...",
+      "url": "https://www.wcu.edu/webfiles/pdfs/cm_construction_positions-descriptions.pdf",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 6
+Action: tool='reddit_search' tool_input={'query': 'manual repetitive work construction', 'operation_mode': 'search_only', 'subreddit': 'r/construction', 'time_filter': 'month', 'sort': 'new', 'limit': 5} log="\nInvoking: `reddit_search` with `{'query': 'manual repetitive work construction', 'operation_mode': 'search_only', 'subreddit': 'r/construction', 'time_filter': 'month', 'sort': 'new', 'limit': 5}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manual repetitive work construction","operation_mode":"search_only","subreddit":"r/construction","time_filter":"month","sort":"new","limit":5}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--5256e3bd-94e8-43a9-9743-52540cb96fd6')]
+Observation: Reddit operation failed for query 'manual repetitive work construction': received 400 HTTP response
+
+## Step 7
+Action: tool='web_search' tool_input={'query': 'common construction job titles United States', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'common construction job titles United States', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"common construction job titles United States","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--bcf05d84-d9b4-4ebe-8818-e8025c248f44')]
+Observation: {
+  "query": "common construction job titles United States",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Construction Careers: Guide to 20-Plus Common Job Titles - Indeed",
+      "snippet": "We discuss the levels of job titles in construction, the outlook for construction jobs and list more than 20 common job titles in construction, along with ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/job-titles-in-construction",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Glossary of Construction Job Titles - Optima Site Solutions",
+      "snippet": "We have compiled an extensive list of job titles, complete with detailed descriptions of each role and the tasks they undertake.",
+      "url": "https://www.optimasitesolutions.com/about-us/glossary-of-construction-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Guide to construction job titles and descriptions - Bridgit",
+      "snippet": "Here are some of the most common construction job titles and descriptions along with information on the types of candidates they attract.",
+      "url": "https://gobridgit.com/blog/complete-guide-to-construction-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Opportunities in the Construction Industry in California",
+      "snippet": "Commercial carpenters build and finish walls and ceilings in hospitals, malls, schools, and stadiums using concrete forms and metal stud framing. Industrial ...",
+      "url": "https://buildcalifornia.com/careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Construction and Extraction Occupations - Bureau of Labor Statistics",
+      "snippet": "Construction and Extraction Occupations ; Carpenters. Carpenters construct, repair, and install building frameworks and structures made from wood ...",
+      "url": "https://www.bls.gov/ooh/construction-and-extraction/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Most Popular Construction Jobs in the U.S. [2024 Edition]",
+      "snippet": "15. Structural Iron and Steel Workers \u00b7 14. Helpers\u2013Electricians \u00b7 13. Drywall and Ceiling Tile Installers \u00b7 12. Sheet Metal Workers \u00b7 11.",
+      "url": "https://constructioncoverage.com/research/most-popular-construction-jobs",
+      "date": "Feb 5, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "35+ Types of Construction Jobs (with Responsibilities & Salaries)",
+      "snippet": "Explore the many types of construction jobs, from entry-level to skilled trades, and learn how each contributes to successful projects.",
+      "url": "https://connecteam.com/e-types-of-construction-jobs/",
+      "date": "Apr 25, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Ranks in construction, from day 1 to retirement - Reddit",
+      "snippet": "It goes like: Apprentice - day one with no experience up to the end of the second year. Journeyman - two years of experience out to (as little as) six years.",
+      "url": "https://www.reddit.com/r/Construction/comments/yhk94n/ranks_in_construction_from_day_1_to_retirement/",
+      "date": "Oct 30, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Key Construction Job Titles: Overview & Salary - ProjectManager",
+      "snippet": "10 Key Construction Job Titles \u00b7 1. Construction Project Manager \u00b7 2. General Contractor \u00b7 3. Construction Foreman \u00b7 4. Construction Estimator \u00b7 5.",
+      "url": "https://www.projectmanager.com/blog/construction-job-titles",
+      "date": "Nov 2, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 8
+Action: tool='web_search' tool_input={'query': 'common construction job titles United States', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'common construction job titles United States', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"common construction job titles United States","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--b7f0f45c-cb24-4872-abd7-ebc150549d78')]
+Observation: {
+  "query": "common construction job titles United States",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Construction Careers: Guide to 20-Plus Common Job Titles - Indeed",
+      "snippet": "We discuss the levels of job titles in construction, the outlook for construction jobs and list more than 20 common job titles in construction, along with ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/job-titles-in-construction",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Glossary of Construction Job Titles - Optima Site Solutions",
+      "snippet": "We have compiled an extensive list of job titles, complete with detailed descriptions of each role and the tasks they undertake.",
+      "url": "https://www.optimasitesolutions.com/about-us/glossary-of-construction-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Guide to construction job titles and descriptions - Bridgit",
+      "snippet": "Here are some of the most common construction job titles and descriptions along with information on the types of candidates they attract.",
+      "url": "https://gobridgit.com/blog/complete-guide-to-construction-job-titles-and-descriptions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Opportunities in the Construction Industry in California",
+      "snippet": "Commercial carpenters build and finish walls and ceilings in hospitals, malls, schools, and stadiums using concrete forms and metal stud framing. Industrial ...",
+      "url": "https://buildcalifornia.com/careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Construction and Extraction Occupations - Bureau of Labor Statistics",
+      "snippet": "Construction and Extraction Occupations ; Carpenters. Carpenters construct, repair, and install building frameworks and structures made from wood ...",
+      "url": "https://www.bls.gov/ooh/construction-and-extraction/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Most Popular Construction Jobs in the U.S. [2024 Edition]",
+      "snippet": "15. Structural Iron and Steel Workers \u00b7 14. Helpers\u2013Electricians \u00b7 13. Drywall and Ceiling Tile Installers \u00b7 12. Sheet Metal Workers \u00b7 11.",
+      "url": "https://constructioncoverage.com/research/most-popular-construction-jobs",
+      "date": "Feb 5, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "35+ Types of Construction Jobs (with Responsibilities & Salaries)",
+      "snippet": "Explore the many types of construction jobs, from entry-level to skilled trades, and learn how each contributes to successful projects.",
+      "url": "https://connecteam.com/e-types-of-construction-jobs/",
+      "date": "Apr 25, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Ranks in construction, from day 1 to retirement - Reddit",
+      "snippet": "It goes like: Apprentice - day one with no experience up to the end of the second year. Journeyman - two years of experience out to (as little as) six years.",
+      "url": "https://www.reddit.com/r/Construction/comments/yhk94n/ranks_in_construction_from_day_1_to_retirement/",
+      "date": "Oct 30, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Key Construction Job Titles: Overview & Salary - ProjectManager",
+      "snippet": "10 Key Construction Job Titles \u00b7 1. Construction Project Manager \u00b7 2. General Contractor \u00b7 3. Construction Foreman \u00b7 4. Construction Estimator \u00b7 5.",
+      "url": "https://www.projectmanager.com/blog/construction-job-titles",
+      "date": "Nov 2, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+

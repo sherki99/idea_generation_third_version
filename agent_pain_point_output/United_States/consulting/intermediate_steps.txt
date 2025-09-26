@@ -1,0 +1,319 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'consulting professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'consulting professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"consulting professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--2007ea86-06c8-4825-9cbc-2bfb328a7bfd')]
+Observation: {
+  "query": "consulting professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "18 Consulting Titles With Job Descriptions and Average Salaries",
+      "snippet": "Common duties for these consulting professionals include devising incentive plans, creating performance management programs, coming up with ...",
+      "url": "https://www.indeed.com/career-advice/career-development/consulting-titles",
+      "date": "Mar 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant Job Titles & What They Mean | My Consulting Offer",
+      "snippet": "At the more senior levels, roles are more managerial, so titles such as engagement manager, project leader, principal, partner, and director, are most common.",
+      "url": "https://www.myconsultingoffer.org/cover-letter/consultant-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant Job Titles by Level (MBB) - Management Consulted",
+      "snippet": "A breakdown of consultant job titles by experience level so you can be sure you are applying for the correct role at McKinsey, Bain, or BCG!",
+      "url": "https://managementconsulted.com/consultant-job-titles-by-level/",
+      "date": "Jun 16, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Consulting Job Description | Insurance Canopy",
+      "snippet": "The job description of a business consultant is to analyze business processes, develop strategic plans, and work towards enhancing efficiency and profitability.",
+      "url": "https://www.insurancecanopy.com/blog/consulting-job-description",
+      "date": "Jul 23, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Business Consultant Job Titles: Careers & Positions in Business ...",
+      "snippet": "In these positions, you will assist with research, data analysis, project management, and perhaps marketing.",
+      "url": "https://www.nobledesktop.com/careers/business-consultant/job-titles",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What are the career paths and titles at McKinsey, Bain & BCG?",
+      "snippet": "In terms of responsibilities and time in role, the roles at the top three consulting firms (McKinsey, Bain, and BCG) are very similar. The Analyst and Associate ...",
+      "url": "https://strategyu.co/consulting-roles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consulting Career Path \u2013 Roles, Salary, Progression - PrepLounge",
+      "snippet": "This article looks at the organizational structure of consulting firms, the roles, and responsibilities at each layer, the salary expectations, and the exit ...",
+      "url": "https://www.preplounge.com/en/articles/consulting-career-path",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Types of consultants - Consulting.us",
+      "snippet": "Operations Consultant\u200b\u200b Operations consultants are consultants who help clients improve the performance of their operations. Consultancy activities in this ...",
+      "url": "https://www.consulting.us/career/types-of-consultants",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consulting as a Career path: What is it, and how do I do it?",
+      "snippet": "A consultant provides external advice for organizations that require specialist experience or an objective outside perspective on their business.",
+      "url": "https://www.olin.edu/blogs/consulting-career-path-what-it-and-how-do-i-do-it",
+      "date": "Apr 28, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Management Consultant Job Titles in 2025 - Teal",
+      "snippet": "The pinnacle of the consulting career ladder, Managing Directors or Senior Partners are responsible for the overall health and direction of the consulting ...",
+      "url": "https://www.tealhq.com/job-titles/management-consultant",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'consulting professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'consulting professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"consulting professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--25a3fe66-abfe-4b8d-80c6-f386120ee4d6')]
+Observation: {
+  "query": "consulting professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "18 Consulting Titles With Job Descriptions and Average Salaries",
+      "snippet": "Common duties for these consulting professionals include devising incentive plans, creating performance management programs, coming up with ...",
+      "url": "https://www.indeed.com/career-advice/career-development/consulting-titles",
+      "date": "Mar 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant Job Titles & What They Mean | My Consulting Offer",
+      "snippet": "Junior roles include Analyst, Associate, and Consultant. Senior roles include Engagement Manager, Project Leader, Principal, Partner, and Director.",
+      "url": "https://www.myconsultingoffer.org/cover-letter/consultant-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What are the career paths and titles at McKinsey, Bain & BCG?",
+      "snippet": "Career paths include entry-level, project leadership (e.g., engagement manager), and then Principal (e.g., Associate Principal) before Partner. Titles vary ...",
+      "url": "https://strategyu.co/consulting-roles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Consulting Job Description | Insurance Canopy",
+      "snippet": "The job description of a business consultant is to analyze business processes, develop strategic plans, and work towards enhancing efficiency and profitability.",
+      "url": "https://www.insurancecanopy.com/blog/consulting-job-description",
+      "date": "Jul 23, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Business Consultant Job Titles: Careers & Positions in Business ...",
+      "snippet": "Business consultant job titles include Business Administrator, Business Analyst, Project Manager, Marketing Consultant, and Human Resources Manager.",
+      "url": "https://www.nobledesktop.com/careers/business-consultant/job-titles",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consulting Career Path \u2013 Roles, Salary, Progression - PrepLounge",
+      "snippet": "This article looks at the organizational structure of consulting firms, the roles, and responsibilities at each layer, the salary expectations, and the exit ...",
+      "url": "https://www.preplounge.com/en/articles/consulting-career-path",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant Job Titles by Level (MBB) - Management Consulted",
+      "snippet": "Entry-level titles include Business Analyst (McKinsey), Associate Consultant (Bain), and Associate (BCG). Mid-level titles include Engagement ...",
+      "url": "https://managementconsulted.com/consultant-job-titles-by-level/",
+      "date": "Jun 16, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consulting as a Career path: What is it, and how do I do it?",
+      "snippet": "A consultant provides external advice for organizations that require specialist experience or an objective outside perspective on their business.",
+      "url": "https://www.olin.edu/blogs/consulting-career-path-what-it-and-how-do-i-do-it",
+      "date": "Apr 28, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consulting Career Path: Salary, Roles & Exit Opportunities",
+      "snippet": "At the junior level, most consultants are in research and support roles, gathering information, analyzing data, and helping develop client ...",
+      "url": "https://www.casebasix.com/pages/consulting-career-path",
+      "date": "Jun 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Management Consultant Job Titles in 2025 - Teal",
+      "snippet": "Management consultant roles range from entry-level (Analyst) to executive (Managing Director/Senior Partner), including core (Consultant) and high-level ( ...",
+      "url": "https://www.tealhq.com/job-titles/management-consultant",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='reddit_search' tool_input={'query': 'consulting professionals United States', 'operation_mode': 'search_only', 'subreddit': 'r/consulting', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'consulting professionals United States', 'operation_mode': 'search_only', 'subreddit': 'r/consulting', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"consulting professionals United States","operation_mode":"search_only","subreddit":"r/consulting","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--f28ddc5d-de47-4af2-a807-5441ae3b9e55')]
+Observation: Reddit operation failed for query 'consulting professionals United States': received 400 HTTP response
+
+## Step 4
+Action: tool='web_search' tool_input={'query': 'consulting roles responsibilities job descriptions', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'consulting roles responsibilities job descriptions', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"consulting roles responsibilities job descriptions","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--d22e5066-4dc7-4763-87de-fc35db59bcf8')]
+Observation: {
+  "query": "consulting roles responsibilities job descriptions",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Consulting job description - TargetJobs",
+      "snippet": "Consultants aim to improve an organisation's position or profile by helping to solve problems, manage change and improve efficiency.",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/consultant-job-description",
+      "date": "Aug 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant job description - Recruiting Resources - Workable",
+      "snippet": "A consultant is a professional who undertakes projects to address various needs and provides expert advice in their field.",
+      "url": "https://resources.workable.com/consultant-job-description",
+      "date": "May 29, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Consultant Job Description - Georgetown Law",
+      "snippet": "New consultants immediately join client case teams and become intimately involved in the formulation and implementation of strategic recommendations to improve ...",
+      "url": "https://www.law.georgetown.edu/wp-content/uploads/2020/08/Bain-Consultant.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant - Bain & Company",
+      "snippet": "As a Bain consultant, your analytical, interpersonal, creative thinking, business management and leadership skills will be called upon from day one.",
+      "url": "https://www.bain.com/careers/find-a-role/position/?jobid=10408",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant Job Description | Hiring on LinkedIn",
+      "snippet": "Responsibilities \u00b7 Conduct a comprehensive analysis of our current brand identity and positioning as well as target audiences and competitor landscape \u00b7 Develop ...",
+      "url": "https://business.linkedin.com/talent-solutions/resources/how-to-hire-guides/consultant/job-description",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Consultant Job Description (Updated 2023 With Examples)",
+      "snippet": "As a career consultant, you will be tasked with assessing individuals' characteristics and objectives and helping them map out a path for career success. On ...",
+      "url": "https://jobs.togethersc.org/career/career-consultant/job-descriptions",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant Job Description Template",
+      "snippet": "Works with clients to identify business challenges and solutions. \u00b7 Conducts market research and competitive analysis to identify growth opportunities. \u00b7 Develops ...",
+      "url": "https://hiring.monster.com/resources/job-descriptions/business-operations/consultant/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Is Consulting? How to Become a Consultant - FlexJobs",
+      "snippet": "As a consultant, your primary role will be to analyze client challenges, develop strategic solutions, and provide expert guidance to help ...",
+      "url": "https://www.flexjobs.com/blog/post/what-is-a-consultant-job-v2",
+      "date": "Jun 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Consulting Job Description | Insurance Canopy",
+      "snippet": "The job description of a business consultant is to analyze business processes, develop strategic plans, and work towards enhancing efficiency and profitability.",
+      "url": "https://www.insurancecanopy.com/blog/consulting-job-description",
+      "date": "Jul 23, 2024",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 5
+Action: tool='web_search' tool_input={'query': 'consulting professionals job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'consulting professionals job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"consulting professionals job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--218bd2e1-4590-4e54-ab4a-13e71c124674')]
+Observation: {
+  "query": "consulting professionals job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Consultant Job Titles & What They Mean | My Consulting Offer",
+      "snippet": "Junior roles include Analyst, Associate, and Consultant. Senior roles include Engagement Manager, Project Leader, Principal, Partner, and Director.",
+      "url": "https://www.myconsultingoffer.org/cover-letter/consultant-job-titles/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "18 Consulting Titles With Job Descriptions and Average Salaries",
+      "snippet": "Common duties include writing up work plans and reports, investigating work sites and ensuring they are environmentally safe and collecting and ...",
+      "url": "https://www.indeed.com/career-advice/career-development/consulting-titles",
+      "date": "Mar 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consultant Job Titles by Level (MBB) - Management Consulted",
+      "snippet": "Each firm has a structured path that starts with entry-level roles, such as Business Analyst at McKinsey, Associate Consultant at Bain, and Associate at BCG.",
+      "url": "https://managementconsulted.com/consultant-job-titles-by-level/",
+      "date": "Jun 16, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consulting job description - TargetJobs",
+      "snippet": "Consultants aim to improve an organisation's position or profile by helping to solve problems, manage change and improve efficiency.",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/consultant-job-description",
+      "date": "Aug 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Business Consultant Job Titles: Careers & Positions in Business ...",
+      "snippet": "Business consultant job titles include Business Administrator, Business Analyst, Project Manager, Marketing Consultant, and Human Resources Manager.",
+      "url": "https://www.nobledesktop.com/careers/business-consultant/job-titles",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Roles in consulting: explaining different job titles and career stages",
+      "snippet": "Roles in consulting: explaining different job titles and career stages \u00b7 Analyst \u00b7 Associate consultant \u00b7 Senior associate or senior consultant \u00b7 Principal ...",
+      "url": "https://www.brightnetwork.co.uk/career-path-guides/consulting/consulting-career-ladder/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What do the different consulting titles do? : r/actuary - Reddit",
+      "snippet": "They are responsible for maintaining all of the relationships to ensure that new business continues to flow in and everyone under them continues ...",
+      "url": "https://www.reddit.com/r/actuary/comments/ob7wpy/what_do_the_different_consulting_titles_do/",
+      "date": "Jun 30, 2021",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Consulting Job Description | Insurance Canopy",
+      "snippet": "The job description of a business consultant is to analyze business processes, develop strategic plans, and work towards enhancing efficiency and profitability.",
+      "url": "https://www.insurancecanopy.com/blog/consulting-job-description",
+      "date": "Jul 23, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "General Consulting Titles | Bain & Company",
+      "snippet": "Specialist, Analyst/ Sr. Specialist, Sr. Analyst. Manager/Lead. Senior Manager. Director. Senior Director. Vice President. This role is a fit for those with ...",
+      "url": "https://www.bain.com/careers/life-at-bain/supporting-your-growth/general-consulting-track/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Consulting - Office of Career and Professional Development",
+      "snippet": "These services include developing and implementing target operating / service delivery models, executing cost reduction programs and optimizing business ...",
+      "url": "https://giesgroups.illinois.edu/bcs/consulting-careers-/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+

@@ -1,0 +1,603 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'real_estate professionals United States job titles responsibilities'} log="\nInvoking: `web_search` with `{'query': 'real_estate professionals United States job titles responsibilities'}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"real_estate professionals United States job titles responsibilities"}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--f9e5fb35-e260-43e7-955c-805589e78792')]
+Observation: {
+  "query": "real_estate professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "20 Types of Real Estate Jobs (With Salaries and Job Duties) - Indeed",
+      "snippet": "1. Leasing agent \u00b7 2. Foreclosure specialist \u00b7 3. Leasing consultant \u00b7 4. Property manager \u00b7 5. Title examiner \u00b7 6. Lease administrator \u00b7 7. Real ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/types-of-real-estate-jobs",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in Real Estate - National Association of REALTORS\u00ae",
+      "snippet": "Brokers, property managers, appraisers, financing experts and counselors all depend on data provided by research. Research can be divided into two main ...",
+      "url": "https://www.nar.realtor/membership/careers-in-real-estate",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Brokers and Sales Agents - Bureau of Labor Statistics",
+      "snippet": "Duties \u00b7 Solicit potential clients to buy, sell, and rent properties \u00b7 Advise clients on prices, mortgages, market conditions, and related information \u00b7 Compare ...",
+      "url": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Professional Titles Explained | by Property Simple",
+      "snippet": "Real Estate Professional Titles Explained Realtors, real estate agents, real estate salespeople, brokers, associates, broker's associates, ...",
+      "url": "https://medium.com/propertysimple/real-estate-professional-titles-explained-1dc3c9373b83",
+      "date": "Feb 21, 2018",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Agent Job Titles in 2025 - Teal",
+      "snippet": "A foundational role in the industry, Real Estate Agents assist clients in buying, selling, and renting properties. They conduct property listings, host open ...",
+      "url": "https://www.tealhq.com/job-titles/real-estate-agent",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Types of Real Estate Managers and Their Responsibilities - IREM",
+      "snippet": "There are many professions within the field of real estate manage- ment. This chapter explores the many positions available to new.",
+      "url": "https://www.irem.org/iremstore/excerpts/SampleChapter2PREM17Ed.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "12 Careers in Real Estate (With Duties, Salaries) Beyond a Broker",
+      "snippet": "Real estate staffing opportunities include both residential and commercial as well as roles in leasing, repairing, constructing, managing, lending, and more.",
+      "url": "https://insightglobal.com/blog/real-estate-careers/",
+      "date": "Sep 7, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Job Titles And What They Mean",
+      "snippet": "Below is a cheat sheet for real estate career titles, along with a quick explanation of what you are responsible for within each position.",
+      "url": "https://www.colibrirealestate.com/career-hub/blog/whats-in-a-name-real-estate-career-titles/",
+      "date": "Sep 13, 2017",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Deep Dive: Careers in Commercial Real Estate (Updated May 2024)",
+      "snippet": "In this post, we discuss careers in commercial real estate. We look at role types, property types, and firm types, compensation, and more.",
+      "url": "https://www.adventuresincre.com/careers-in-real-estate/",
+      "date": "May 8, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Real Estate Job Descriptions - Realwords",
+      "snippet": "As Assistant Property Manager, you will assist the Senior Property Manager with the running of a portfolio of around >>Quantity<< properties in the. >>location< ...",
+      "url": "https://realwords.co/wp-content/uploads/2018/02/Realwords-JobDescriptions-A4_rev1.pdf",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'real_estate professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'real_estate professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"real_estate professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--9e44f78f-04de-45fd-baee-7ce3513090ea')]
+Observation: {
+  "query": "real_estate professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "20 Types of Real Estate Jobs (With Salaries and Job Duties) - Indeed",
+      "snippet": "1. Leasing agent \u00b7 2. Foreclosure specialist \u00b7 3. Leasing consultant \u00b7 4. Property manager \u00b7 5. Title examiner \u00b7 6. Lease administrator \u00b7 7. Real ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/types-of-real-estate-jobs",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in Real Estate - National Association of REALTORS\u00ae",
+      "snippet": "Brokers, property managers, appraisers, financing experts and counselors all depend on data provided by research. Research can be divided into two main ...",
+      "url": "https://www.nar.realtor/careers-in-real-estate",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Brokers and Sales Agents - Bureau of Labor Statistics",
+      "snippet": "Duties \u00b7 Solicit potential clients to buy, sell, and rent properties \u00b7 Advise clients on prices, mortgages, market conditions, and related information \u00b7 Compare ...",
+      "url": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Job Titles And What They Mean",
+      "snippet": "Below is a cheat sheet for real estate career titles, along with a quick explanation of what you are responsible for within each position.",
+      "url": "https://www.colibrirealestate.com/career-hub/blog/whats-in-a-name-real-estate-career-titles/",
+      "date": "Sep 13, 2017",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Deep Dive: Careers in Commercial Real Estate (Updated May 2024)",
+      "snippet": "In this post, we discuss careers in commercial real estate. We look at role types, property types, and firm types, compensation, and more.",
+      "url": "https://www.adventuresincre.com/careers-in-real-estate/",
+      "date": "May 8, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Agent Job Titles in 2025 - Teal",
+      "snippet": "A foundational role in the industry, Real Estate Agents assist clients in buying, selling, and renting properties. They conduct property listings, host open ...",
+      "url": "https://www.tealhq.com/job-titles/real-estate-agent",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "19 Different Real Estate Careers: Which One Is Right for You?",
+      "snippet": "Real estate agents help people sell or buy properties. This means that you can be either a buyer's agent, a seller's agent or even a dual agent ...",
+      "url": "https://www.mashvisor.com/blog/real-estate-careers/",
+      "date": "Nov 26, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Real Estate Agent Roles and Duties - Indeed",
+      "snippet": "Real estate agent roles and duties include interfacing with clients, acting as a go-between for buyers and sellers and performing administrative, research and ...",
+      "url": "https://www.indeed.com/hire/c/info/real-estate-agent-roles-and-duties",
+      "date": "Mar 25, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "12 Careers in Real Estate (With Duties, Salaries) Beyond a Broker",
+      "snippet": "Real estate staffing opportunities include both residential and commercial as well as roles in leasing, repairing, constructing, managing, lending, and more.",
+      "url": "https://insightglobal.com/blog/real-estate-careers/",
+      "date": "Sep 7, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] position classification standard for realty series, gs 1170 - OPM",
+      "snippet": "This series covers positions in field and headquarters level offices that are responsible for either acquiring, managing, and/or disposing of real property for ...",
+      "url": "https://www.opm.gov/policy-data-oversight/classification-qualifications/classifying-general-schedule-positions/standards/1100/gs1170.pdf",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='reddit_search' tool_input={'query': 'real estate United States', 'operation_mode': 'search_only', 'subreddit': 'real_estate', 'time_filter': 'month', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'real estate United States', 'operation_mode': 'search_only', 'subreddit': 'real_estate', 'time_filter': 'month', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"real estate United States","operation_mode":"search_only","subreddit":"real_estate","time_filter":"month","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--52de94d3-fc73-4f6f-8b97-ef50abc60492')]
+Observation: Searching r/real_estate did not find any posts:
+
+## Step 4
+Action: tool='reddit_search' tool_input={'query': 'real estate United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'real estate United States', 'operation_mode': 'search_only', 'subreddit': 'entrepreneur', 'time_filter': 'month', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"real estate United States","operation_mode":"search_only","subreddit":"entrepreneur","time_filter":"month","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--42f6b87c-2811-4ed6-9922-15ead9b37b93')]
+Observation: Searching r/entrepreneur found 10 posts:
+Post Title: 'Are you an entrepreneur who's looking for an assistant to make things easy for you? Here I am!'
+                    User: Happy-Rabbit-648
+                    Subreddit: r/Entrepreneur:
+                    Text body: Hello! I hope you're doing okay. My name is Abla, I'm from Algeria, I'm 26 years old.
+I studied music, human resources management and marketing, I worked as a virtual assistant for over three years, Used to teach English at home for long time, worked as cashier too! I'm looking for new job opportunities, to learn new skills and to gain new experience as well. The skills I have are: 
+- Microsoft office (Word, excel, Google sheets).
+- Tasks tools like Notion.
+- Editing tools (Canva, Capcut)
+- Communication skills (since I used to teach English at home)
+- Translation (I have it as a hobby) 
+- Writing articles/contents
+- Social Media Management (by posting contents and stay in touch with clients) .
+- Email Management (by staying in touch with clients, sending emails, stay updated).
+- Calendar management (I know how to make appointment using the calendar app or other apps).
+- I have knowledge like real estate, contraction (basic knowledge because I like to learn different things)
+
+I'm a hard worker, I like to learn, I have attention to details! 
+I'm willing to work as a virtual assistant or any respectful job and a stable one of course for less than $13/h
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nqfghe/are_you_an_entrepreneur_whos_looking_for_an/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'How to construct an equity partnership?'
+                    User: PicAppoint
+                    Subreddit: r/Entrepreneur:
+                    Text body: I have a marketplace. We have some supply (real estate photographers) but we need demand (Realtors) now. 
+
+My plan is to find salespeople (I have one already. He is a Realtor, btw) to attract Realtors. We want to pay these salesman $XX for the first photoshoot a new Realtor pays for and also $xx for every additional photoshoot the Realtor pays for (residuals).
+
+100% full commission is a tough sell. Especially if the residuals could be taken away at any time. UNLESS, there is some kind of  contract or equity share, correct?
+
+Any advice would be appreciated.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nqc4x8/how_to_construct_an_equity_partnership/
+                    Post Category: N/A.
+                    Score: 3
+
+Post Title: 'What are the most legit books on becoming a millionaire through entrepreneurship?'
+                    User: tuck72463
+                    Subreddit: r/Entrepreneur:
+                    Text body: Legit meaning:
+
+1. They got rich before writing the book, not from the book. They also don't have any courses or upsells.
+
+2. They didn't get rich from the stock market or index funds.
+
+3. They didn't get rich from real estate. 
+
+4. They got rich from business. Either from starting from nothing and then eventually selling the business or from buying an already established business, improving it, then selling it.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nprkgb/what_are_the_most_legit_books_on_becoming_a/
+                    Post Category: N/A.
+                    Score: 47
+
+Post Title: 'This is so Underrated to get customers'
+                    User: Friendly-Ambitious
+                    Subreddit: r/Entrepreneur:
+                    Text body: 
+Okay corporate espionage used to be a real thing, entrepreneurs used to go the extra mile to grow their business, now seems like everyone has excuses on why they don’t grow.
+
+Forgetting the obvious, Reach out to people who are begging for your product with the perfect timing. 
+
+Remember: that’s why you started the company anyways. To solve someone’s urgent problem. 
+
+Means something has that problem now you just not talking to them! 
+
+It’s easier than you think, everyone can do it, it’s just a creative process. 
+
+- You can set an agents who is monitoring your competitors reviews
+
+Grabbing the complaints 
+Reverse engineer to find the company name
+Match it to your ideal client.
+Get the contact and reach out:
+
+“Hey saw your rant on G2, very true. Here’s how we help”
+
+Examples: 
+
+For a staffing agency we simply
+Monitor the news, yes the news on union movement.
+
+Who is striking , oh big airline has 300 workers 
+Guess what they want to replace them temporarily fast until strike is over.
+
+Manufacturing plant held buy strike similar case
+
+For a Cyber security firm.  
+1/ Scraped local news for “data breach,” “hacked email,” “security incident.”
+2/ Cross-referenced state attorney general press releases.
+3/ Found the CIOs and IT directors in minutes.
+Perfect timing to sell protection.
+
+For A high-end Interior Designer working with big projects with Target: Boutique hotels with crappy interior. 
+1/Let's spy on Google Maps and see which one looks terrible
+2/ Find bad reviews like the beds suck and the decoration is horrible 
+3/ Found crazy cases that made it to the news, like this hotel that had glass windows letting the sun through, and it burned customers. made it to the news and was super recent.
+
+Could be as easy as scraping reviews, monitor competitors website, joining events on LinkedIn where your ICP hangs out (by the way once you join an event or a group on LinkedIn, you can find who else is attending) 
+
+Or could be as elaborate as digging deep into financial data spot who is struggling or expanding or raised money and reach out if your service match.
+
+We need to wake up and build big businesses and stop the excuses. 
+
+Truth is everyone here can do this at scale but will hide behind how hard social is or ads cost too much 
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nossfp/this_is_so_underrated_to_get_customers/
+                    Post Category: N/A.
+                    Score: 8
+
+Post Title: 'Stopped getting distracted by "game-changing" AI tools every week'
+                    User: USTechAutomations
+                    Subreddit: r/Entrepreneur:
+                    Text body: Finally decided to create a simple 3-tool rule instead of constantly chasing new AI releases.
+
+Been seeing tons of businesses (especially real estate) still stuck with spreadsheets and email workflows while drowning in AI tool ads promising the world. The overwhelm is real.
+
+My approach now: Pick one tool for lead capture, one for follow-up automation, and one for data analysis. That's it. No more shiny object syndrome.
+
+The key insight? Most successful businesses aren't using 15 different tools - they're using 3 tools really well and focusing on implementation over accumulation.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nojlbx/stopped_getting_distracted_by_gamechanging_ai/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Why Entrepreneurs Should Pay Attention to the Online Casino Business Model'
+                    User: babyhotsweet
+                    Subreddit: r/Entrepreneur:
+                    Text body: When people talk about building a business, they usually mention SaaS, e-commerce, or real estate. But one of the most profitable and scalable industries right now is the online casino and iGaming business.
+
+
+
+Here’s why:
+
+
+
+High-Margin Model: Compared to traditional e-commerce, the margins in online casino operations are significantly higher. Each player’s lifetime value (LTV) is massive when paired with smart funnels.
+
+
+
+Retention & Loyalty Programs: Casinos perfected gamification. VIP levels, cashback, daily rewards, and loyalty programs are some of the most effective customer retention strategies in the digital world.
+
+
+
+Scalable Acquisition: The casino affiliate marketing model is one of the most powerful ways to generate long-term revenue. Affiliates use SEO, PPC, and content marketing to drive traffic and monetize it at scale.
+
+
+
+Global Demand: From Europe (Germany, Italy, France, Spain) to North America (USA, Canada), the iGaming startup scene is expanding with new licenses, regulations, and market openings.
+
+
+
+Diversification: Beyond slots and table games, casinos integrate sports betting, live dealer experiences, and gamified challenges, creating multiple revenue streams.
+
+
+
+Entrepreneurs often underestimate this sector because of its stigma. But if you study iGaming startups, online casino marketing strategies, and the affiliate ecosystem, you’ll see that the business logic is the same  acquire users, retain them, maximize LTV, scale globally.
+
+
+
+For anyone interested in growth hacking, customer retention, or alternative high-margin business models, analyzing the online casino industry provides a roadmap that’s hard to ignore.
+
+
+
+What other “non-traditional” industries do you think are overlooked by entrepreneurs today?
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nnw7bz/why_entrepreneurs_should_pay_attention_to_the/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'How do you keep money and multiply it?'
+                    User: Reasonable_Loan_9180
+                    Subreddit: r/Entrepreneur:
+                    Text body: Everyone talks about the grind. Making money, building a business, growing etc. 
+
+But very few actually talk about the next/important step: once you start making money, how do you actually keep it? And more importantly, how do you multiply it?
+
+I've been studying some of the world richest and they've mastered the skill of wealth building, diversification and reinvestments.
+
+Just curious to hear how other entrepreneurs here do it. Real estate? Park it in safe assets?
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nm76v6/how_do_you_keep_money_and_multiply_it/
+                    Post Category: N/A.
+                    Score: 28
+
+Post Title: 'Where did you find ambitious friends who are interested in entrepreneurship and investing?'
+                    User: Make_That_Money
+                    Subreddit: r/Entrepreneur:
+                    Text body: I'm 25 and have a remote corporate finance job making \~$85k, run a mobile detailing business that will gross $65k this year (growing quickly), and own a duplex rental property. I bought the first rental property when I was 22, right out of college, and I will be closing on my 2nd property in about a week. Everything for me is about growth. 
+
+  
+As the title suggests, where do I find like-minded, ambitious people my age who are interested in finance, investing, real estate, and entrepreneurship? My current friends think I'm insane for what I do, while I still think I'm not doing enough. They say they're interested in this stuff, but never put their money where their mouth is; it's all talk. All conversations with them eventually lead back to dating, relationships, and girls, which I have basically no interest in and it's frustrating. Where did you find your ambitious friends?
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nl794c/where_did_you_find_ambitious_friends_who_are/
+                    Post Category: N/A.
+                    Score: 152
+
+Post Title: 'Why Corporate Layoff Threats and My Startup Failures Pushed Me to Achieve Financial Freedom'
+                    User: apieceofcrab
+                    Subreddit: r/Entrepreneur:
+                    Text body: I part-time ran a food delivery startup back in 2016. We had paying customers, local press coverage and traction was healthy. It felt like everything was working for product-market fit.
+
+Then UberEats, DoorDash and Postmates entered our market with billions to take the market.
+
+At the same time, Intel (my then employer) went through layoffs. Overnight, my 30-40 hour work weeks became 60-80, with midnight shifts and oncall weekends or facing being canned.
+
+My startup took a sacrifice, not because the idea sucked but because I did not prepare well and have enough financial runway to go full-time when I had to.
+
+What I learned the hard way from that experience were:
+
+1. Passion + grid are far from enough. Build financial runway first.
+
+2. Corporate and entrepreneurial spirits run opposite directions.
+
+3. Sometimes adaptation and pivoting is the best strategy than stubbornly pushing forward.
+
+I later joined Amazon, doubled down on my W-2, poured every dollar into real estate investing, exhausted all loans possible and built that infinite financial runway I needed. By 2023, I left Amazon and corporate America forever. Now, I am building AI tools to automate daily operations of my real estate investing business.
+
+Losing something along the way is not a failure - it's often laying the very foundation needed for achieving your dreams on your own terms.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nkmt9l/why_corporate_layoff_threats_and_my_startup/
+                    Post Category: N/A.
+                    Score: 4
+
+Post Title: 'S/C Corp or LLC?'
+                    User: funkytownmcgoo
+                    Subreddit: r/Entrepreneur:
+                    Text body: Looking to go in on a real estate deal to flip with my friend and he’s saying we have to open an LLC. I told my other friend whos been in the HVAC business and he called us dumb and said we should open an S Corp or C Corp. Hoping someone here can help give some insight. Thanks in advance.
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nkhfeg/sc_corp_or_llc/
+                    Post Category: N/A.
+                    Score: 1
+
+
+## Step 5
+Action: tool='reddit_search' tool_input={'query': 'real estate United States', 'operation_mode': 'search_only', 'subreddit': 'smallbusiness', 'time_filter': 'month', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'real estate United States', 'operation_mode': 'search_only', 'subreddit': 'smallbusiness', 'time_filter': 'month', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"real estate United States","operation_mode":"search_only","subreddit":"smallbusiness","time_filter":"month","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--29a25749-8c71-47f1-aeaf-3bd32d87326c')]
+Observation: Searching r/smallbusiness found 10 posts:
+Post Title: 'Question regarding opening US LLC as a Non Resident'
+                    User: Right_Egg2372
+                    Subreddit: r/smallbusiness:
+                    Text body: 
+
+Hey everyone,
+
+
+
+I’m a non-US resident from Serbia (no tax treaty with the US) and I’m planning to open a single-member LLC in the United States.
+
+
+
+My business will provide marketing services and most of my clients will be US-based companies. I’m trying to figure out:
+
+
+
+How much federal tax would I owe in the US if my LLC earns, say, around $100,000 per year in profit from US clients?
+
+
+
+Is there anything I should worry about if I register in a state like Wyoming?
+
+
+
+Any insight and real-world experiences would be hugely appreciated Thanks!!!
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nqdpa9/question_regarding_opening_us_llc_as_a_non/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Struggling with pulling the trigger'
+                    User: high5dreamer
+                    Subreddit: r/smallbusiness:
+                    Text body: Im at a weird crossroads and time in my life it feels. I have the capital and drive to build something big and create the financial freedom many of us dream about. However, I have many conflicting thoughts that factor into having trouble pulling the trigger on it. 
+
+#1 is that the capital i have now is money i received from my dad passing ($230k). I invested about 1/4 of this into a retirement account. The rest is on standby in an account i can liquidate at any time but is accruing 3.5% annually. This is the biggest issue because the way/reason i got it… it’s obviously a huge blessing because of the doors it opens up but at the same time also puts a massive amount of pressure on me not to F it up..
+
+#2 is contemplating which routes to go with this. The first route is to carefully plan and build a business (right now i am planning a dumpster rental business). Im open to other business ideas but don’t want to throw sh*t at the wall and see what sticks… The second route would be to invest in real estate (this is its own animal but have done my research and have a realtor and financing set up in my desired location). The third would be to just invest everything in the S&P500 and let it ride and grow until retirement. 
+
+#3 is my age and other future life goals and desires. I turn 30 in about a month and just like anybody else that is hungry for personal growth and success, time feels more and more of the essence. Im currently in a committed relationship for over 2 years now and marriage and kids are not that far out (1-3 years). As well as my current career which is construction mon-fri so that obviously is an issue when it comes to time management. 
+
+Hopefully all that doesn’t just sound like excuses, but exactly like the title says it’s a big crossroad I’m facing and think about all day every day. I think what I’m looking for here is anybody that has been pretty close to wearing these same shoes to share their story and give advice and if not i will gladly take advice from anybody willing to give it. I don’t have a close circle with like minded people so direction would be a breath of fresh air and much appreciated. Thank you!
+
+
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nq1q97/struggling_with_pulling_the_trigger/
+                    Post Category: N/A.
+                    Score: 6
+
+Post Title: 'Built a startup with a friend, but I’m questioning the direction, need help'
+                    User: Temporary_Drink_2086
+                    Subreddit: r/smallbusiness:
+                    Text body: I started building an online gambling platform with a friend about a year ago, and I’m trying to understand if the course of events so far are normal or if this is starting to approach sketchy territory and it’s time to let it go.
+
+A friend approached me about a year and a half ago to build a gambling platform and I saw potential in the idea. I reached out to a friend to take this project on together and since we’ve started development in the last year, we’ve build a very well rounded system from a tech perspective. We’re both software engineers and have experience building large systems so we’ve built it to scale. The feature set is not up to par with competitors but we were aiming for an MVP, not a fully-fledged suite which is normal when starting out.
+
+The friend that approached us with the idea is handling the business side of things, but I see a number of concerns as listed below:
+
+* Early on in the project, they approached potential investors even when we made it clear we’re not in a ready state
+* The projected numbers presented to the investors were all based on features we don’t even have and data that makes no sense
+* They are planning on offering an IDO (Initial DEX Offering) for initial funding - I’m not too familiar with this process but when asking about it, we get no context or explanation
+* When we discuss scaling a team to build out features, they don’t intend of using initial funding to pay developers - or at least this is the impression I get based on multiple discussions on the topic
+* When we clearly state the features of the MVP, they always answer back “Well, we need features X, Y and Z, otherwise we don’t have a competitive advantage”
+* They complain that development is taking too long - We are a team of 2 working on this part-time, doing the work of 4-6 people (based on my experience)
+* We have consistently shown progress, while all items from them seems to be dragging on and yet to be delivered 
+* We have no stakeholder agreement - equity is promised and just discussed
+* The plan is to incorporate offshore and rely solely on alternative digital payment systems. I’m concerned about how this will work when it comes to paying employees and handling real-world expenses.
+* As a gambling platform we need to implement KYC/AML procedures, but when we talk about this, it’s never taken seriously.
+
+Am I right to perceive the above as red flags? To me, I feel like walking away is the obvious thing to do, but I’m curious if I’m overlooking anything. We’ve have built an impressive system and received no payment for our efforts, but I’m concerned about moving forward.
+
+Any advice would be appreciated. Thank you.
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nosmzz/built_a_startup_with_a_friend_but_im_questioning/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'SBA 7A loan and collateral issue - attorney recommendation needed'
+                    User: BurritoBandito10
+                    Subreddit: r/smallbusiness:
+                    Text body: Hello SmallBusiness,
+
+I think I need legal help with this loan to correct a lien issue by the Bank and/or get them to release the collateral given they seem to be making arbitrary decisions.  
+  
+I have a 7A loan in good standing, no late or missed payments, 18 months of pay history, two properties on the loan as collateral. My property is in 2nd position. I learned recently they placed the wrong lien amount on my property while trying to get a second mortgage for an ADU project I have had in the works before the loan. 
+
+I spoke with the SBA, SBDC and a Score capital asset advisor and they all indicated I need to take next steps with an attorney.   
+  
+**What led to this**
+
+SBA 7A loan of 1.5M
+
+* 90 minutes before signing, we were told:
+   * Each borrower must obtain $250K life insurance policies instead of the previously requested 150K per partner.
+   * Closing costs increased to \~$42K (up from initial estimate of $12–15K).
+   * My property would be added with a $250K lien to offset potential declines in Home 1’s value. We agreed to the 250K lien.
+   * The loan had to close that day or it was gone. We had worked with them for almost 3.5 months at this point. They had no time to send documents and the notary in transit would stop and print the latest copy. We had to sign by 1:30PM PST as the bank closed at 5PM EST. 
+   * There was no time to thoroughly review as we were scrambling to address the above.
+
+**Current Issue**
+
+* Instead of a $1.5M lien on Home 1 and a $250K lien on home 2(me), Bank filed the full $1.5M lien on *both* properties. We obviously did not catch this in the documents.
+* This has prevented me from obtaining a supplemental second mortgage to finish an ADU project (\~$350K). My property has equity north of 900K and I have a loan approved and ready to go - only found out about this due to title report new lender pulled. 
+
+**Attempts to Resolve**
+
+* **May 2025:** SBA Bank said they would subordinate to 3rd position, but ultimately refused after 60 days of back and forth.
+* **July 2025:** SBA Bank indicated they would consider fully releasing my property given: A) Our loan is in good standing. B) The outstanding balance is now low enough that Home 1 alone could cover the loan.  
+* **Sept 2025:** They reversed course, citing SBA requirements:
+   * They valued Home 1 at $1.47M based on Zillow.
+   * Applied an 85% liquidation factor ($1.25M).
+   * Determined this did not provide sufficient cushion against the $1.38M loan balance.  
+* Notably, SBA Bank required me to pay for a professional appraisal of my home, but for Home 1 relied only on internet estimates (Zillow, which is \~$175–200K lower than Redfin/[Homes.com](https://homes.com/)). If they used the average value across all the major home sites Home1 averages to 1.66M and fulfills the 85% liquidation factor. I don't know of any business using Zillow as a certified appraisal service. 
+* Coincidentally my appraisal came back 225K more than Zillow's value of my property. 
+
+* **Now as of 9.23.2025:** Bank requesting a professional appraisal of Home 1 after 80 days. I feel I am being strung along and the stress of this situation is causing me great harm. Had an EKG last night due to feeling overwhelmed. 
+
+I have called around for an attorney, but this seems to be a very specific business / corporate / real estate issue and I have not had any luck finding someone.
+
+I am in Los Angeles county and any advice or recommendation for an attorney would be most welcomed. 
+
+Thank you.
+
+
+
+
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1noln1n/sba_7a_loan_and_collateral_issue_attorney/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Is it unrealistic to expect to break even on my first month in business?'
+                    User: Rozalynda
+                    Subreddit: r/smallbusiness:
+                    Text body: I quit my job working as a service plumber and decided to go off on my own. I registered my business, set up my business banking, obtained the proper insurance and bought a company vehicle with the goal of giving myself 6 weeks to just break even on my living expenses or go work for someone else. 
+I've spent almost every waking hour advertising, applying for grants, signing up for things like Angie's list trying to set up my website and Google pages and social media, and networking with real estate agents, but I have only had 2 (repeat, not new, very small jobs) customers for a total of only 11% of my goal and I'm almost 2 weeks in. My web site is on the 4th day of "awaiting activation" from being transferred, google flagged my business page as being deceptive for reasons I don't know, but I had to appeal and send additional documentation and wait for that. 
+Is it unrealistic to even try to achieve this in the first month? I have enough to get by for a few more months, but I'm feeling restless and anxious. I worry that working full time with on-call obligations wouldn't leave me with enough time or energy to pick up much additional work though. 
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nojmvs/is_it_unrealistic_to_expect_to_break_even_on_my/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'Non-US citizen — Best service to form an LLC online?'
+                    User: InstructionCandid425
+                    Subreddit: r/smallbusiness:
+                    Text body: I’m not a US citizen or resident, but I’m interested in setting up an LLC in the United States for online business (mainly for invoicing clients and payment processing).
+
+I’ve seen a bunch of services out there like Bizee, Firstbase, ZenBusiness, etc., but it’s kind of overwhelming since each one advertises themselves as “the best.”
+
+What I’m looking for:
+
+* Reliable service that actually works for non-US founders
+* Transparent pricing (no hidden yearly costs)
+* Good support for things like EIN, registered agent, and compliance
+* Banking/financial options (since I won’t have a US SSN)
+
+If you’ve gone through the process as a non-US founder, which platform or service would you recommend? What worked (or didn’t) for you?
+
+Thanks a lot!
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nmit6l/nonus_citizen_best_service_to_form_an_llc_online/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'How do you keep money and multiply it?'
+                    User: Reasonable_Loan_9180
+                    Subreddit: r/smallbusiness:
+                    Text body: Everyone talks about the grind. Making money, building a business, growing etc.
+
+But very few actually talk about the next/important step: once you start making money, how do you actually keep it? And more importantly, how do you multiply it?
+
+I've been studying some of the world richest and they've mastered the skill of wealth building, diversification and reinvestments.
+
+Just curious to hear how other entrepreneurs here do it. Real estate? Park it in safe assets?
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nm7jty/how_do_you_keep_money_and_multiply_it/
+                    Post Category: N/A.
+                    Score: 10
+
+Post Title: 'A Chatbot that can handle FAQ by SMS (or other channels) for nearly any Industry'
+                    User: TheLionsSinOfPride
+                    Subreddit: r/smallbusiness:
+                    Text body: I made a chatbot that can be trained on any matter and can answer questions on it. My original idea was to have a small business (SaaS) where the bot can handle queries thrown by potential customers for small business owners and real estate agents, property managers and/or rental managers. I had spoken to a few people who told me to let them know it was ready (20+ people) but all of them backed out when it was ready. On this subreddit I also saw some people looking for something like that --someone (or something) that can answer texts immediately. Any idea what I did wrong, or what I can try differently?
+
+
+
+A description of the bot-
+
+It can understand almost every language under the sun, gives concise, accurate answers, responds in <5 seconds, will refuse out of context questions (eg. "how to lose weight?" asked of a rental bot), can handle upwards of 2k messages a month. I was asking \~CAD25/month for it. Any advice would be massively helpful.
+
+I'm a recent graduate with background in economics and computer science, and am legally blind (fully) if relevant.
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nm2a6p/a_chatbot_that_can_handle_faq_by_sms_or_other/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'Financing broker for Independent Pharmacy and real estate purchase'
+                    User: Kitchen-Cost7057
+                    Subreddit: r/smallbusiness:
+                    Text body: We are a new LLC looking to purchase an independent pharmacy in NYC, along with the commercial real estate it operates in. We are in talks with a couple of banks but wanted to look into brokers who can help get the best loan deal after checking with multiple lenders. Appreciate any leads. 
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nkumgv/financing_broker_for_independent_pharmacy_and/
+                    Post Category: N/A.
+                    Score: 2
+
+Post Title: 'Would love feedback on my new business idea: helping homeowners act as their own builder'
+                    User: EmpowerBuilds
+                    Subreddit: r/smallbusiness:
+                    Text body: Hey everyone, I’d love some honest feedback. I just started a business  that helps homeowners act as their own builder through virtual consulting and project management. I’m with them from ground breaking to keys in hand, including support with subcontractors and the bidding process. The idea is to give people expert guidance at about a 1/4 of the cost of a general contractor. I’ve got 25+ years in home building, land development, and real estate, and I’ve already launched a site and landed my first client. Do you think this model makes sense, and what advice would you give to help me grow it?
+                    Post URL: https://www.reddit.com/r/smallbusiness/comments/1nkh7fx/would_love_feedback_on_my_new_business_idea/
+                    Post Category: N/A.
+                    Score: 1
+
+

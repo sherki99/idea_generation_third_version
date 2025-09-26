@@ -1,0 +1,162 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'legal_services professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'legal_services professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"legal_services professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--3ff3d064-edb3-4f0c-a548-8ff01ea13ae8')]
+Observation: {
+  "query": "legal_services professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Understanding Legal Job Titles: A Comprehensive Guide to ...",
+      "snippet": "What they do: Paralegals are skilled professionals who, while not attorneys, perform a spectrum of critical tasks in legal work, such as conducting research, ...",
+      "url": "https://www.bcgsearch.com/article/900055128/Understanding-Legal-Job-Titles-A-Comprehensive-Guide-to-Navigating-Legal-Careers-Across-Multiple-Industries/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Different Law Firm Positions and What They Do | Indeed.com",
+      "snippet": "From legal secretaries and paralegals to clerks and managing attorneys, each position plays a key role in the legal process. Many of these jobs ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/law-firm-positions",
+      "date": "3 days ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 20 Legal Job Titles [with Descriptions] - Ongig Blog",
+      "snippet": "Legal job titles include Chief Legal Officer, General Counsel, Legal Director, Legal Assistant, Legal Secretary, and Legal Intern, among others.",
+      "url": "https://blog.ongig.com/job-titles/legal-job-titles/",
+      "date": "Aug 20, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Lawyers : Occupational Outlook Handbook - Bureau of Labor Statistics",
+      "snippet": "Lawyers advise and represent clients in legal matters, conduct research, interpret laws, and prepare legal documents. They act as both advocates and advisors.",
+      "url": "https://www.bls.gov/ooh/legal/lawyers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The In-House Legal Team Roles: Guide to Titles & Responsibilities",
+      "snippet": "They provide guidance on employment laws and regulations, draft workplace policies, manage litigation, and advise on employee relations issues ...",
+      "url": "https://www.streamline.ai/article/the-in-house-legal-team-roles-comprehensive-guide-to-titles-responsibilities",
+      "date": "Aug 1, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Legal Profession Job Titles and Descriptions - LiveAbout",
+      "snippet": "Arbitrator \u00b7 Attorney \u00b7 Case Manager \u00b7 Jury Consultant \u00b7 Law Firm Administrator \u00b7 Legal Analyst \u00b7 Legal Services Director \u00b7 Mediator.",
+      "url": "https://www.liveabout.com/legal-job-titles-2061499",
+      "date": "May 20, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Legal Assistant Job Titles in 2025 - Teal",
+      "snippet": "Legal Assistant titles include Legal Secretary, Legal Assistant, Paralegal, Legal Administrator, Legal Office Manager, and Legal Project Assistant.",
+      "url": "https://www.tealhq.com/job-titles/legal-assistant",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Paralegals and Legal Assistants : Occupational Outlook Handbook",
+      "snippet": "Paralegals and legal assistants support lawyers by maintaining files, conducting legal research, drafting documents, gathering facts, and helping with trials.",
+      "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Information - American Bar Association",
+      "snippet": "Employment Opportunities for Paralegals ... Paralegals improve the efficiency, economy and availability of legal services to the public and legal organizations.",
+      "url": "https://www.americanbar.org/groups/paralegals/profession-information/career_information/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Complete Guide to In-house Legal Job Titles",
+      "snippet": "In-house legal titles vary based on company size, responsibilities, and location. Common titles include General Counsel, Head of Legal, Senior ...",
+      "url": "https://floritlegal.com/in-house-legal-job-titles/",
+      "date": "Dec 16, 2024",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'legal_services professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'legal_services professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"legal_services professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--63e933fe-4aa1-4384-b627-99a65b52d7e4')]
+Observation: {
+  "query": "legal_services professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Lawyers : Occupational Outlook Handbook - Bureau of Labor Statistics",
+      "snippet": "Lawyers advise and represent clients in legal matters, conduct research, interpret laws, and prepare legal documents. They act as both advocates and advisors.",
+      "url": "https://www.bls.gov/ooh/legal/lawyers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Understanding Legal Job Titles: A Comprehensive Guide to ...",
+      "snippet": "What they do: Paralegals are skilled professionals who, while not attorneys, perform a spectrum of critical tasks in legal work, such as conducting research, ...",
+      "url": "https://www.bcgsearch.com/article/900055128/Understanding-Legal-Job-Titles-A-Comprehensive-Guide-to-Navigating-Legal-Careers-Across-Multiple-Industries/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The In-House Legal Team Roles: Guide to Titles & Responsibilities",
+      "snippet": "They provide guidance on employment laws and regulations, draft workplace policies, manage litigation, and advise on employee relations issues ...",
+      "url": "https://www.streamline.ai/article/the-in-house-legal-team-roles-comprehensive-guide-to-titles-responsibilities",
+      "date": "Aug 1, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 20 Legal Job Titles [with Descriptions] - Ongig Blog",
+      "snippet": "Legal job titles include Chief Legal Officer, General Counsel, Legal Director, Legal Assistant, Legal Secretary, and Legal Intern, among others.",
+      "url": "https://blog.ongig.com/job-titles/legal-job-titles/",
+      "date": "Aug 20, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Different Law Firm Positions and What They Do | Indeed.com",
+      "snippet": "From legal secretaries and paralegals to clerks and managing attorneys, each position plays a key role in the legal process. Many of these jobs ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/law-firm-positions",
+      "date": "3 days ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Complete Guide to In-house Legal Job Titles",
+      "snippet": "In-house legal titles vary based on company size, responsibilities, and location. Common titles include General Counsel, Head of Legal, Senior ...",
+      "url": "https://floritlegal.com/in-house-legal-job-titles/",
+      "date": "Dec 16, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Legal Profession Job Titles and Descriptions - LiveAbout",
+      "snippet": "Arbitrator \u00b7 Attorney \u00b7 Case Manager \u00b7 Jury Consultant \u00b7 Law Firm Administrator \u00b7 Legal Analyst \u00b7 Legal Services Director \u00b7 Mediator.",
+      "url": "https://www.liveabout.com/legal-job-titles-2061499",
+      "date": "May 20, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Paralegals and Legal Assistants : Occupational Outlook Handbook",
+      "snippet": "Paralegals and legal assistants support lawyers by maintaining files, conducting legal research, drafting documents, gathering facts, and helping with trials.",
+      "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Law Office Team: Roles, Purposes, and Tasks - Universal Class",
+      "snippet": "Paralegals have many job duties, including drafting motions and subpoenas, document review, and filing papers with courts. Paralegals traditionally have dealt ...",
+      "url": "https://www.universalclass.com/articles/law/the-law-office-team-roles-purpose-and-tasks.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The 11 Highest Paying Legal Services Professional Jobs in 2025",
+      "snippet": "Some top paying Legal Services Professional roles include Managing Attorney, Legal Analyst, and Real Estate Legal Secretary.",
+      "url": "https://www.ziprecruiter.com/g/Highest-Paying-Legal-Services-Professional-Jobs",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+

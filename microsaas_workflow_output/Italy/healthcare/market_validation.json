@@ -1,0 +1,53 @@
+{
+  "domain": "healthcare",
+  "country": "Italy",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Inefficient Healthcare Management Systems",
+      "market_size_estimate": 1500000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "Cedat85",
+          "Dottori.it",
+          "Management Consulting"
+        ],
+        "indirect_competitors": [
+          "MyChart",
+          "HealthTap"
+        ],
+        "pricing_ranges": [
+          "$50-500/month"
+        ],
+        "feature_gaps": [
+          "Complicated interfaces",
+          "Poor customer support",
+          "Integration issues"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Reported spending $100-300/month on EHR",
+          "Budget constraints discussed in forums"
+        ],
+        "estimated_price_range": "$100-300/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "Italian Medical Association",
+          "Health Provider Newsletters"
+        ],
+        "content_opportunities": [
+          "Healthcare management solutions, EHR solutions in Italy"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    }
+  ],
+  "high_potential_count": 1,
+  "total_validated": 1
+}

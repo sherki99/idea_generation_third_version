@@ -1,0 +1,614 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--649ce5d4-743e-4159-a4b9-ebe9017065a1')]
+Observation: {
+  "query": "healthcare professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Medical Job Types and Roles With Descriptions | Indeed.com",
+      "snippet": "1. Home health aide \u00b7 2. Medical assistant \u00b7 3. Nursing assistant \u00b7 4. Physical therapy assistant \u00b7 5. Licensed practical nurse \u00b7 6. Registered nurse.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/medical-job-types-and-roles-with-descriptions",
+      "date": "Apr 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers A-Z - Explore Healthcare Careers - Mayo Clinic College of ...",
+      "snippet": "Careers A-Z ; Nurse, Patient care, 1-8 years ; Nurse anesthetist, Patient care, 6-8 years ; Nurse midwife, Patient care, 6-8 years ; Nurse practitioner, Patient ...",
+      "url": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Ultimate List of Healthcare & Medical Careers | 2025 - Nurse.org",
+      "snippet": "Primary responsibilities include improving the efficiency and quality of healthcare services, creating goals and objectives for the facility, training new staff ...",
+      "url": "https://nurse.org/healthcare/full-list-healthcare-careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Medical and Health Services Managers - Bureau of Labor Statistics",
+      "snippet": "Their duties include hiring, scheduling, and evaluating staff; monitoring compliance with state and federal guidelines; and developing reports and budgets.",
+      "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 25 Healthcare Careers in 2025 [+ Salary & Career Growth]",
+      "snippet": "Job Responsibilities: Registered nurses (RNs) spend most of their time interacting directly with and caring for patients in nearly every healthcare setting.",
+      "url": "https://pce.sandiego.edu/best-healthcare-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Allied Health Professionals Careers | Explore a Range of Healthcare ...",
+      "snippet": "Learn about careers in allied health professions. Explore various roles such as anesthesiologist assistants, genetic counselors, and community health ...",
+      "url": "https://explorehealthcareers.org/careers/allied-health-professions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare Practitioners and Technical Occupations - O*NET",
+      "snippet": "Browse by Job Family. Job Families are groups of occupations based on work performed, skills, education, training, and credentials.",
+      "url": "https://www.onetonline.org/find/family?f=29",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Health Information Management Job Titles - Charter Oak State College",
+      "snippet": "You would be responsible for the health information technicians, coders, transcriptionists, scanning clerks, etc. and ensure policies and procedures are being ...",
+      "url": "https://www.charteroak.edu/health-information-management/job-titles.php",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare Career Path Guide | Ultimate Medical Academy",
+      "snippet": "Healthcare management may include budgeting, creating processes, communicating with leadership teams, managing healthcare staff, and other business-related ...",
+      "url": "https://www.ultimatemedical.edu/healthcare-career-guide/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--129707c3-947e-42a2-9af1-648e57bae58c')]
+Observation: {
+  "query": "healthcare professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Medical Job Types and Roles With Descriptions | Indeed.com",
+      "snippet": "1. Home health aide \u00b7 2. Medical assistant \u00b7 3. Nursing assistant \u00b7 4. Physical therapy assistant \u00b7 5. Licensed practical nurse \u00b7 6. Registered nurse.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/medical-job-types-and-roles-with-descriptions",
+      "date": "Apr 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers A-Z - Explore Healthcare Careers - Mayo Clinic College of ...",
+      "snippet": "There are over 40 healthcare jobs, including patient care roles like athletic trainer, audiologist, and lab roles like cytogenetic technologist.",
+      "url": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Ultimate List of Healthcare & Medical Careers | 2025 - Nurse.org",
+      "snippet": "Primary responsibilities include improving the efficiency and quality of healthcare services, creating goals and objectives for the facility, training new staff ...",
+      "url": "https://nurse.org/healthcare/full-list-healthcare-careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Allied Health Professionals Careers | Explore a Range of Healthcare ...",
+      "snippet": "Allied health includes roles in disease prevention, nutrition, and rehabilitation. Examples include anesthesiologist assistant, dental hygiene, and physical ...",
+      "url": "https://explorehealthcareers.org/careers/allied-health-professions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Medical and Health Services Managers - Bureau of Labor Statistics",
+      "snippet": "Medical and health services managers plan, direct, and coordinate healthcare business activities, manage facilities, and ensure compliance with regulations.",
+      "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 25 Healthcare Careers in 2025 [+ Salary & Career Growth]",
+      "snippet": "Healthcare careers include Registered Nurse, Dentist, Nurse Practitioner, Physical Therapist, and Physician, among others.",
+      "url": "https://pce.sandiego.edu/best-healthcare-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare and Medical Job Titles and Descriptions - LiveAbout",
+      "snippet": "Healthcare jobs include clinical (doctors, nurses), technical (phlebotomists, radiologists), support (home health aides), administrative, and ...",
+      "url": "https://www.liveabout.com/healthcare-medical-job-titles-2061494",
+      "date": "Nov 8, 2021",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job Titles in Public Health You NEED To Know About",
+      "snippet": "Dental Hygienist; Public Health Nurse; Clinical Coordinator; Public Health Nutritionist; Chief Medical Officer; Chief Nursing Office; Clinical ...",
+      "url": "https://thepublichealthinsight.com/job-titles-in-public-health-you-need-to-know-about/",
+      "date": "May 15, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "5 Ways to Write Effective Healthcare Job Descriptions - Ongig Blog",
+      "snippet": "1. Understand the Specific Needs of the Role. In your healthcare job postings, explain the position's unique responsibilities, goals, and scope.",
+      "url": "https://blog.ongig.com/job-descriptions/effective-healthcare-job-descriptions/",
+      "date": "Dec 11, 2024",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='web_search' tool_input={'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--89b49552-a92d-4dc6-a064-d186cabbcf78')]
+Observation: {
+  "query": "healthcare professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Medical Job Types and Roles With Descriptions | Indeed.com",
+      "snippet": "1. Home health aide \u00b7 2. Medical assistant \u00b7 3. Nursing assistant \u00b7 4. Physical therapy assistant \u00b7 5. Licensed practical nurse \u00b7 6. Registered nurse.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/medical-job-types-and-roles-with-descriptions",
+      "date": "Apr 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers A-Z - Explore Healthcare Careers - Mayo Clinic College of ...",
+      "snippet": "Careers A-Z ; Nurse, Patient care, 1-8 years ; Nurse anesthetist, Patient care, 6-8 years ; Nurse midwife, Patient care, 6-8 years ; Nurse practitioner, Patient ...",
+      "url": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Ultimate List of Healthcare & Medical Careers | 2025 - Nurse.org",
+      "snippet": "Primary responsibilities include improving the efficiency and quality of healthcare services, creating goals and objectives for the facility, training new staff ...",
+      "url": "https://nurse.org/healthcare/full-list-healthcare-careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Medical and Health Services Managers - Bureau of Labor Statistics",
+      "snippet": "Their duties include hiring, scheduling, and evaluating staff; monitoring compliance with state and federal guidelines; and developing reports and budgets.",
+      "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Allied Health Professionals Careers | Explore a Range of Healthcare ...",
+      "snippet": "Learn about careers in allied health professions. Explore various roles such as anesthesiologist assistants, genetic counselors, and community health ...",
+      "url": "https://explorehealthcareers.org/careers/allied-health-professions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Health Information Management Job Titles - Charter Oak State College",
+      "snippet": "You would be responsible for the health information technicians, coders, transcriptionists, scanning clerks, etc. and ensure policies and procedures are being ...",
+      "url": "https://www.charteroak.edu/health-information-management/job-titles.php",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare Career Path Guide | Ultimate Medical Academy",
+      "snippet": "Healthcare management may include budgeting, creating processes, communicating with leadership teams, managing healthcare staff, and other business-related ...",
+      "url": "https://www.ultimatemedical.edu/healthcare-career-guide/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 25 Healthcare Careers in 2025 [+ Salary & Career Growth]",
+      "snippet": "Job Responsibilities: Registered nurses (RNs) spend most of their time interacting directly with and caring for patients in nearly every healthcare setting.",
+      "url": "https://pce.sandiego.edu/best-healthcare-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Business Side of Healthcare: Non-Clinical Healthcare Jobs",
+      "snippet": "Common job titles for healthcare professionals in health insurance business roles include: Healthcare Policy Analyst; Contract Manager ...",
+      "url": "https://online.northeastern.edu/resources/non-clinical-healthcare-careers/",
+      "date": "Dec 19, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 4
+Action: tool='reddit_search' tool_input={'query': 'healthcare workflows frustrations United States', 'operation_mode': 'load_posts', 'subreddit': 'healthcare', 'time_filter': 'month', 'sort': 'new', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'healthcare workflows frustrations United States', 'operation_mode': 'load_posts', 'subreddit': 'healthcare', 'time_filter': 'month', 'sort': 'new', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare workflows frustrations United States","operation_mode":"load_posts","subreddit":"healthcare","time_filter":"month","sort":"new","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--8f01c3fa-f181-4c16-9076-328754b49adc')]
+Observation: Reddit operation failed for query 'healthcare workflows frustrations United States': 1 validation error for RedditSearchSchema
+limit
+  Input should be a valid string [type=string_type, input_value=10, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+
+## Step 5
+Action: tool='web_search' tool_input={'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'healthcare professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--9750cb8c-bd7d-4f93-8bad-d7c745e95cde')]
+Observation: {
+  "query": "healthcare professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Medical Job Types and Roles With Descriptions | Indeed.com",
+      "snippet": "1. Home health aide \u00b7 2. Medical assistant \u00b7 3. Nursing assistant \u00b7 4. Physical therapy assistant \u00b7 5. Licensed practical nurse \u00b7 6. Registered nurse.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/medical-job-types-and-roles-with-descriptions",
+      "date": "Apr 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers A-Z - Explore Healthcare Careers - Mayo Clinic College of ...",
+      "snippet": "Careers A-Z ; Nurse, Patient care, 1-8 years ; Nurse anesthetist, Patient care, 6-8 years ; Nurse midwife, Patient care, 6-8 years ; Nurse practitioner, Patient ...",
+      "url": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Ultimate List of Healthcare & Medical Careers | 2025 - Nurse.org",
+      "snippet": "Primary responsibilities include improving the efficiency and quality of healthcare services, creating goals and objectives for the facility, training new staff ...",
+      "url": "https://nurse.org/healthcare/full-list-healthcare-careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Medical and Health Services Managers - Bureau of Labor Statistics",
+      "snippet": "Their duties include hiring, scheduling, and evaluating staff; monitoring compliance with state and federal guidelines; and developing reports and budgets.",
+      "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Allied Health Professionals Careers | Explore a Range of Healthcare ...",
+      "snippet": "Learn about careers in allied health professions. Explore various roles such as anesthesiologist assistants, genetic counselors, and community health ...",
+      "url": "https://explorehealthcareers.org/careers/allied-health-professions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Health Information Management Job Titles - Charter Oak State College",
+      "snippet": "You would be responsible for the health information technicians, coders, transcriptionists, scanning clerks, etc. and ensure policies and procedures are being ...",
+      "url": "https://www.charteroak.edu/health-information-management/job-titles.php",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare Career Path Guide | Ultimate Medical Academy",
+      "snippet": "Healthcare management may include budgeting, creating processes, communicating with leadership teams, managing healthcare staff, and other business-related ...",
+      "url": "https://www.ultimatemedical.edu/healthcare-career-guide/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 25 Healthcare Careers in 2025 [+ Salary & Career Growth]",
+      "snippet": "Job Responsibilities: Registered nurses (RNs) spend most of their time interacting directly with and caring for patients in nearly every healthcare setting.",
+      "url": "https://pce.sandiego.edu/best-healthcare-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare Practitioners and Technical Occupations - O*NET",
+      "snippet": "Browse by Job Family. Job Families are groups of occupations based on work performed, skills, education, training, and credentials.",
+      "url": "https://www.onetonline.org/find/family?f=29",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 6
+Action: tool='web_search' tool_input={'query': 'healthcare professional roles United States specific job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'healthcare professional roles United States specific job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare professional roles United States specific job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--47fa121e-ff48-4889-97fc-1373854e7f38')]
+Observation: {
+  "query": "healthcare professional roles United States specific job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Healthcare Occupations - Bureau of Labor Statistics",
+      "snippet": "Medical assistants complete administrative and clinical tasks, such as scheduling appointments and taking patients' vital signs.",
+      "url": "https://www.bls.gov/ooh/healthcare/",
+      "date": "Aug 28, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers A-Z - Explore Healthcare Careers - Mayo Clinic College of ...",
+      "snippet": "Careers A-Z ; Nurse midwife, Patient care, 6-8 years ; Nurse practitioner, Patient care, 6-8 years ; Occupational therapist, Patient care, 6-8 years ; Orthoptist ...",
+      "url": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Medical Job Types and Roles With Descriptions | Indeed.com",
+      "snippet": "1. Home health aide \u00b7 2. Medical assistant \u00b7 3. Nursing assistant \u00b7 4. Physical therapy assistant \u00b7 5. Licensed practical nurse \u00b7 6. Registered nurse.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/medical-job-types-and-roles-with-descriptions",
+      "date": "Apr 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Ultimate List of Healthcare & Medical Careers | 2025 - Nurse.org",
+      "snippet": "Specific job responsibilities include: taking patient vital signs, helping medical physicians with procedures and examinations, scheduling patient appointments, ...",
+      "url": "https://nurse.org/healthcare/full-list-healthcare-careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 25 Healthcare Careers in 2025 [+ Salary & Career Growth]",
+      "snippet": "Job Responsibilities: Medical assistants complete administrative and clinical tasks in hospitals, physicians' offices, and other healthcare facilities. Their ...",
+      "url": "https://pce.sandiego.edu/best-healthcare-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Allied Health Professionals Careers | Explore a Range of Healthcare ...",
+      "snippet": "The allied health professions fall into two broad categories: technicians (assistants) and therapists/technologists.",
+      "url": "https://explorehealthcareers.org/careers/allied-health-professions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Health Information Management Job Titles - Charter Oak State College",
+      "snippet": "HIM professionals hold positions in more than 40 job categories and more than 200 job titles. Here are 10 of the most common.",
+      "url": "https://www.charteroak.edu/health-information-management/job-titles.php",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Medical and Health Services Managers - Bureau of Labor Statistics",
+      "snippet": "Their duties include hiring, scheduling, and evaluating staff; monitoring compliance with state and federal guidelines; and developing reports and budgets.",
+      "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare Career Path Guide | Ultimate Medical Academy",
+      "snippet": "Job titles in this field include medical office assistant, insurance benefits specialist, and medical biller and coder.",
+      "url": "https://www.ultimatemedical.edu/healthcare-career-guide/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 20 Jobs for Health Care Managers",
+      "snippet": "Health care managers can be found working in hospitals, physician offices, outpatient care facilities, rehabilitation facilities, government agencies, research ...",
+      "url": "https://www.healthcare-management-degree.net/top-places-of-employment-health-care-management/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 7
+Action: tool='web_search' tool_input={'query': 'site:reddit.com healthcare professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'site:reddit.com healthcare professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"site:reddit.com healthcare professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--2673c228-d70f-4d4e-944f-761016319f97')]
+Observation: {
+  "query": "site:reddit.com healthcare professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Medical job titles and role comparisons : r/AskAJapanese",
+      "snippet": "Although an NP in the U.S. can diagnose, prescribe medications, and manage treatment, sometimes independently, depending on the state, nurses ...",
+      "url": "https://www.reddit.com/r/AskAJapanese/comments/1n2tyvq/medical_job_titles_and_role_comparisons/",
+      "date": "3 weeks ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What job titles should I apply for? : r/healthcare",
+      "snippet": "Administrative assistant in healthcare, medical office coordinator, healthcare analyst, patient services coordinator, medical receptionist, or ...",
+      "url": "https://www.reddit.com/r/healthcare/comments/1b0re0b/what_job_titles_should_i_apply_for/",
+      "date": "1 year ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job titles/keywords for new MPH grad : r/publichealth",
+      "snippet": "Community Based Research Manager, Data Scientist, Program Manager, Policy Analyst, Program Evaluation Consultant, Epidemiologist, UX Researcher, Management ...",
+      "url": "https://www.reddit.com/r/publichealth/comments/x21kgq/job_titleskeywords_for_new_mph_grad/",
+      "date": "3 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What are some of the careers in healthcare that most ...",
+      "snippet": "Medical coding, pharmacy tech, Pharmacy administrator, billing for insurance side. Patient advocate, unit secretary, scheduler, Patient escort, ...",
+      "url": "https://www.reddit.com/r/careerguidance/comments/1hyfuyr/what_are_some_of_the_careers_in_healthcare_that/",
+      "date": "8 months ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "what do careers in public health government look like?",
+      "snippet": "Lot of project management, epi work, data science, contracts, database management/creation. The further up the role is, the less time you'll spend with the ...",
+      "url": "https://www.reddit.com/r/publichealth/comments/15nsbd0/question_what_do_careers_in_public_health/",
+      "date": "2 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Lists/Description of jobs for a Bachelor's in Health ...",
+      "snippet": "What non-public health job titles should I search for? 30 upvotes ... Left my state job as an epidemiologist. Couldn't take this chaos ...",
+      "url": "https://www.reddit.com/r/publichealth/comments/3m16wp/career_listsdescription_of_jobs_for_a_bachelors/",
+      "date": "10 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Any behind the scenes jobs in healthcare?",
+      "snippet": "Consider roles like medical coding and billing, medical laboratory technician, health information management, or medical research coordinator.",
+      "url": "https://www.reddit.com/r/healthcare/comments/1div4kj/any_behind_the_scenes_jobs_in_healthcare/",
+      "date": "1 year ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What healthcare careers are actually enjoyable?",
+      "snippet": "Needs analytical and collaborative skills. You work on the incident reporting system, review of bad things that happen in the hospital and work ...",
+      "url": "https://www.reddit.com/r/careerguidance/comments/1eln4w3/what_healthcare_careers_are_actually_enjoyable/",
+      "date": "1 year ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Corporate Public Health Related Careers? : r/publichealth",
+      "snippet": "Many larger production facilities have their own occ health nurse on staff. Where they mostly give basic first aid stuff and annual physicals.",
+      "url": "https://www.reddit.com/r/publichealth/comments/wkx0sk/corporate_public_health_related_careers/",
+      "date": "3 years ago",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What are non-doctor, non-nursing medical careers that pay ...",
+      "snippet": "Curious about medical careers that are not MDs or Nurses that make 6 figures. Also curious about the schooling required and what the job is like!",
+      "url": "https://www.reddit.com/r/careerguidance/comments/17qoorq/what_are_nondoctor_nonnursing_medical_careers/",
+      "date": "1 year ago",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 8
+Action: tool='reddit_search' tool_input={'query': 'healthcare workflows frustrations', 'operation_mode': 'load_posts', 'subreddit': 'healthcare', 'time_filter': 'month', 'sort': 'new', 'limit': 20} log="\nInvoking: `reddit_search` with `{'query': 'healthcare workflows frustrations', 'operation_mode': 'load_posts', 'subreddit': 'healthcare', 'time_filter': 'month', 'sort': 'new', 'limit': 20}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare workflows frustrations","operation_mode":"load_posts","subreddit":"healthcare","time_filter":"month","sort":"new","limit":20}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--59dcaea9-ce24-47c9-ab07-3fcf65ebe25d')]
+Observation: Reddit operation failed for query 'healthcare workflows frustrations': 1 validation error for RedditSearchSchema
+limit
+  Input should be a valid string [type=string_type, input_value=20, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.11/v/string_type
+
+## Step 9
+Action: tool='web_search' tool_input={'query': 'healthcare professionals United States specific job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'healthcare professionals United States specific job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare professionals United States specific job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--b60d2ac3-92d0-41ce-97fd-fb565ef245c1')]
+Observation: {
+  "query": "healthcare professionals United States specific job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Medical Job Types and Roles With Descriptions | Indeed.com",
+      "snippet": "1. Home health aide \u00b7 2. Medical assistant \u00b7 3. Nursing assistant \u00b7 4. Physical therapy assistant \u00b7 5. Licensed practical nurse \u00b7 6. Registered nurse.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/medical-job-types-and-roles-with-descriptions",
+      "date": "Apr 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers A-Z - Explore Healthcare Careers - Mayo Clinic College of ...",
+      "snippet": "Careers A-Z ; Nurse, Patient care, 1-8 years ; Nurse anesthetist, Patient care, 6-8 years ; Nurse midwife, Patient care, 6-8 years ; Nurse practitioner, Patient ...",
+      "url": "https://college.mayo.edu/academics/explore-health-care-careers/careers-a-z/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Ultimate List of Healthcare & Medical Careers | 2025 - Nurse.org",
+      "snippet": "Specific job responsibilities include: taking patient vital signs, helping medical physicians with procedures and examinations, scheduling patient appointments, ...",
+      "url": "https://nurse.org/healthcare/full-list-healthcare-careers/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Medical and Health Services Managers - Bureau of Labor Statistics",
+      "snippet": "Medical and health services managers plan, direct, and coordinate the business activities of healthcare providers.",
+      "url": "https://www.bls.gov/ooh/management/medical-and-health-services-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Health Information Management Job Titles - Charter Oak State College",
+      "snippet": "You would be responsible for the health information technicians, coders, transcriptionists, scanning clerks, etc. and ensure policies and procedures are being ...",
+      "url": "https://www.charteroak.edu/health-information-management/job-titles.php",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Allied Health Professionals Careers | Explore a Range of Healthcare ...",
+      "snippet": "Learn about careers in allied health professions. Explore various roles such as anesthesiologist assistants, genetic counselors, and community health ...",
+      "url": "https://explorehealthcareers.org/careers/allied-health-professions/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Business Side of Healthcare: Non-Clinical Healthcare Jobs",
+      "snippet": "Common job titles for healthcare professionals in health insurance business roles include: Healthcare Policy Analyst; Contract Manager ...",
+      "url": "https://online.northeastern.edu/resources/non-clinical-healthcare-careers/",
+      "date": "Dec 19, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Healthcare Career Path Guide | Ultimate Medical Academy",
+      "snippet": "Careers in healthcare management include office managers, front desk supervisors, medical records clerks, and accounts receivable specialists. There are a ...",
+      "url": "https://www.ultimatemedical.edu/healthcare-career-guide/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Definition and list of health professionals - NCBI",
+      "snippet": "Health professionals study, diagnose, treat and prevent human illness, injury and other physical and mental impairments in accordance with the needs of the ...",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK298950/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 10
+Action: tool='web_search' tool_input={'query': 'healthcare professionals repetitive work United States', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'healthcare professionals repetitive work United States', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"healthcare professionals repetitive work United States","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--a93c5f65-1e70-4843-a93e-9e6104b9f784')]
+Observation: {
+  "query": "healthcare professionals repetitive work United States",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Burnout in Healthcare Workers: Prevalence, Impact and ...",
+      "snippet": "Approximately, one in three physicians is experiencing burnout at any given time. This may not only interfere with own wellbeing but also ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7604257/",
+      "date": "Oct 28, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "the complex role of artificial intelligence in addressing burnout and ...",
+      "snippet": "By automating repetitive tasks, healthcare professionals can focus more on patient care, reducing response times and improving the overall ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11344516/",
+      "date": "Aug 24, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Burnout, Professionalism, and the Quality of US Health Care",
+      "snippet": "Physician burnout is a major threat to health care quality, patient outcomes, and the vitality of the medical workforce.",
+      "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2802872",
+      "date": "Mar 24, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "How to Automate Repetitive Tasks in Healthcare - Dock Health",
+      "snippet": "Some examples of repetitive tasks include scheduling appointments, sending appointment reminders, collecting or verifying patient information, ...",
+      "url": "https://dock.health/blog/automate-repetitive-tasks-healthcare",
+      "date": "Oct 10, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Addressing Healthcare Staff Burnout: The Benefits of AI in Reducing ...",
+      "snippet": "Healthcare organizations across the United States face a continuing problem with staff burnout, especially among clinical and administrative workers.",
+      "url": "https://www.simbo.ai/blog/addressing-healthcare-staff-burnout-the-benefits-of-ai-in-reducing-repetitive-tasks-for-healthcare-professionals-890135/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Understanding Repetitive Stress Injuries in the Healthcare Industry",
+      "snippet": "A recent OSHA study found that healthcare workers are seven times more likely to suffer musculoskeletal and repetitive-stress injuries than ...",
+      "url": "https://sterncohenlaw.com/blog/repetitive-stress-injuries-healthcare-workers/",
+      "date": "Jun 3, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Vital Signs: Health Worker\u2013Perceived Working Conditions ... - CDC",
+      "snippet": "U.S. health workers experienced a 249% increase in rates of work-related injury and illness between 2019 and 2020.\u00a7 The pandemic intensified ...",
+      "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7244e1.htm",
+      "date": "Nov 3, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Changing healthcare professionals' non-reflective processes to ...",
+      "snippet": "We suggest a selection of theory-based strategies to advance understanding of healthcare professionals' habits and routines and how to change them.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0277953622001460",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Impact of System Failures on Healthcare Workers | PSNet",
+      "snippet": "Identifying and mitigating hazards helps healthcare systems identify ways to avoid repeating errors, prevent further harm, and implement ...",
+      "url": "https://psnet.ahrq.gov/perspective/impact-system-failures-healthcare-workers",
+      "date": "Mar 29, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+

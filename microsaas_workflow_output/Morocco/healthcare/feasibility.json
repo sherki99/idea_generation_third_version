@@ -1,0 +1,78 @@
+{
+  "domain": "healthcare",
+  "country": "Morocco",
+  "ai_feasible_solutions": [
+    {
+      "problem_id": 1,
+      "problem_title": "Automated Patient Consultations via Chatbot",
+      "ai_feasibility_score": 9,
+      "ai_implementation_plan": {
+        "primary_ai_tech": "OpenAI GPT-3.5 for conversational AI",
+        "secondary_tools": [
+          "LangChain for workflows",
+          "Supabase for database management"
+        ],
+        "architecture": "Next.js + Supabase + OpenAI API",
+        "development_weeks": 4,
+        "technical_complexity": "Medium"
+      },
+      "cost_breakdown": {
+        "monthly_ai_costs": "€50",
+        "hosting_costs": "€20/month",
+        "total_monthly_opex": "€70",
+        "initial_development_cost": "€200"
+      },
+      "ai_advantage": "Provides 24/7 access to medical advice, faster response times than traditional methods.",
+      "deployment_confidence": "High",
+      "scalability_potential": "Up to 1000+ users with low incremental costs."
+    },
+    {
+      "problem_id": 2,
+      "problem_title": "Medication Reminder System",
+      "ai_feasibility_score": 8,
+      "ai_implementation_plan": {
+        "primary_ai_tech": "OpenAI GPT-3.5 for notifications and reminders",
+        "secondary_tools": [
+          "Zapier for integrations"
+        ],
+        "architecture": "React Native + Supabase + OpenAI API",
+        "development_weeks": 5,
+        "technical_complexity": "Medium"
+      },
+      "cost_breakdown": {
+        "monthly_ai_costs": "€30",
+        "hosting_costs": "€20/month",
+        "total_monthly_opex": "€50",
+        "initial_development_cost": "€250"
+      },
+      "ai_advantage": "Improves patient adherence to medication schedules, leading to better health outcomes.",
+      "deployment_confidence": "Medium",
+      "scalability_potential": "Easy to scale as a mobile app with global reach."
+    },
+    {
+      "problem_id": 3,
+      "problem_title": "Symptom Checker Tool",
+      "ai_feasibility_score": 9,
+      "ai_implementation_plan": {
+        "primary_ai_tech": "OpenAI GPT-3.5 for medical symptom analysis",
+        "secondary_tools": [
+          "HuggingFace models for symptom classification"
+        ],
+        "architecture": "Next.js + Supabase + OpenAI API",
+        "development_weeks": 6,
+        "technical_complexity": "Medium"
+      },
+      "cost_breakdown": {
+        "monthly_ai_costs": "€40",
+        "hosting_costs": "€30/month",
+        "total_monthly_opex": "€70",
+        "initial_development_cost": "€300"
+      },
+      "ai_advantage": "Assists in guiding patients before seeing a doctor, reducing overwhelming clinic visits.",
+      "deployment_confidence": "High",
+      "scalability_potential": "Capable of handling multiple concurrent users."
+    }
+  ],
+  "€500_viable_solutions": 3,
+  "immediate_buildable": 3
+}

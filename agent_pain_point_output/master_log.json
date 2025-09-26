@@ -1,0 +1,141 @@
+{
+  "start_time": "2025-09-25T23:35:19.284489",
+  "mode": "pain_points_only",
+  "total_combinations": 75,
+  "completed": [
+    {
+      "country": "United States",
+      "industry": "transportation",
+      "timestamp": "2025-09-25T23:35:49.489571",
+      "output_directory": "agent_pain_point_output/United_States/transportation"
+    },
+    {
+      "country": "United States",
+      "industry": "healthcare",
+      "timestamp": "2025-09-25T23:36:12.676508",
+      "output_directory": "agent_pain_point_output/United_States/healthcare"
+    },
+    {
+      "country": "United States",
+      "industry": "education",
+      "timestamp": "2025-09-25T23:36:51.599903",
+      "output_directory": "agent_pain_point_output/United_States/education"
+    },
+    {
+      "country": "United States",
+      "industry": "real_estate",
+      "timestamp": "2025-09-25T23:37:22.790002",
+      "output_directory": "agent_pain_point_output/United_States/real_estate"
+    },
+    {
+      "country": "United States",
+      "industry": "manufacturing",
+      "timestamp": "2025-09-25T23:38:02.884208",
+      "output_directory": "agent_pain_point_output/United_States/manufacturing"
+    },
+    {
+      "country": "United States",
+      "industry": "retail",
+      "timestamp": "2025-09-25T23:38:56.089707",
+      "output_directory": "agent_pain_point_output/United_States/retail"
+    },
+    {
+      "country": "United States",
+      "industry": "finance",
+      "timestamp": "2025-09-25T23:39:38.191348",
+      "output_directory": "agent_pain_point_output/United_States/finance"
+    },
+    {
+      "country": "United States",
+      "industry": "marketing",
+      "timestamp": "2025-09-25T23:40:09.485940",
+      "output_directory": "agent_pain_point_output/United_States/marketing"
+    },
+    {
+      "country": "United States",
+      "industry": "construction",
+      "timestamp": "2025-09-25T23:40:49.657839",
+      "output_directory": "agent_pain_point_output/United_States/construction"
+    },
+    {
+      "country": "United States",
+      "industry": "agriculture",
+      "timestamp": "2025-09-25T23:41:22.281600",
+      "output_directory": "agent_pain_point_output/United_States/agriculture"
+    },
+    {
+      "country": "United States",
+      "industry": "hospitality",
+      "timestamp": "2025-09-25T23:41:57.661340",
+      "output_directory": "agent_pain_point_output/United_States/hospitality"
+    },
+    {
+      "country": "United States",
+      "industry": "logistics",
+      "timestamp": "2025-09-25T23:42:31.025479",
+      "output_directory": "agent_pain_point_output/United_States/logistics"
+    },
+    {
+      "country": "United States",
+      "industry": "consulting",
+      "timestamp": "2025-09-25T23:43:09.223418",
+      "output_directory": "agent_pain_point_output/United_States/consulting"
+    },
+    {
+      "country": "United States",
+      "industry": "legal_services",
+      "timestamp": "2025-09-25T23:43:38.272060",
+      "output_directory": "agent_pain_point_output/United_States/legal_services"
+    },
+    {
+      "country": "United States",
+      "industry": "software_development",
+      "timestamp": "2025-09-25T23:44:20.456846",
+      "output_directory": "agent_pain_point_output/United_States/software_development"
+    },
+    {
+      "country": "United Kingdom",
+      "industry": "transportation",
+      "timestamp": "2025-09-25T23:44:50.524785",
+      "output_directory": "agent_pain_point_output/United_Kingdom/transportation"
+    },
+    {
+      "country": "United Kingdom",
+      "industry": "healthcare",
+      "timestamp": "2025-09-25T23:45:43.603624",
+      "output_directory": "agent_pain_point_output/United_Kingdom/healthcare"
+    },
+    {
+      "country": "United Kingdom",
+      "industry": "education",
+      "timestamp": "2025-09-25T23:46:23.625232",
+      "output_directory": "agent_pain_point_output/United_Kingdom/education"
+    },
+    {
+      "country": "United Kingdom",
+      "industry": "real_estate",
+      "timestamp": "2025-09-25T23:47:23.358665",
+      "output_directory": "agent_pain_point_output/United_Kingdom/real_estate"
+    },
+    {
+      "country": "United Kingdom",
+      "industry": "manufacturing",
+      "timestamp": "2025-09-25T23:48:11.734625",
+      "output_directory": "agent_pain_point_output/United_Kingdom/manufacturing"
+    },
+    {
+      "country": "United Kingdom",
+      "industry": "retail",
+      "timestamp": "2025-09-25T23:49:07.004123",
+      "output_directory": "agent_pain_point_output/United_Kingdom/retail"
+    },
+    {
+      "country": "United Kingdom",
+      "industry": "finance",
+      "timestamp": "2025-09-25T23:49:42.973259",
+      "output_directory": "agent_pain_point_output/United_Kingdom/finance"
+    }
+  ],
+  "failed": [],
+  "progress": 29.333333333333332
+}

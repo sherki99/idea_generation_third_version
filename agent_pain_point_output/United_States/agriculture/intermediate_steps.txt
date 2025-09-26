@@ -1,0 +1,148 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'agriculture professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'agriculture professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"agriculture professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--bed84ecd-63b9-4fcd-a1f3-2307d193ebab')]
+Observation: {
+  "query": "agriculture professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "12 Careers in Agriculture To Explore (With Salaries) | Indeed.com",
+      "snippet": "Labor jobs: These positions require workers to perform manual tasks such as planting, harvesting, caring for animals and maintaining equipment.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/careers-in-agriculture",
+      "date": "Jun 6, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Farmers, Ranchers, and Other Agricultural Managers",
+      "snippet": "Agricultural managers take care of the day-to-day operations of one or more farms, ranches, nurseries, timber tracts, greenhouses, and other agricultural ...",
+      "url": "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Agricultural and Food Scientists : Occupational Outlook Handbook",
+      "snippet": "Agricultural and food science technicians help scientists with testing and research related to plants, animals, fibers, and food and beverage products.",
+      "url": "https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Agriculture Specialist - CBP Careers - Customs and Border Protection",
+      "snippet": "CBP Agriculture Specialists. safeguard American agriculture by preventing the introduction of harmful exotic plant pests and foreign animal diseases, ...",
+      "url": "https://careers.cbp.gov/s/career-paths/ofo/agspecialist",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Agriculture & Forestry Careers | Jobs, Salary, Degrees",
+      "snippet": "Many careers in Agriculture and Forestry will place workers in food production environments, including farms, hatcheries, and nurseries.",
+      "url": "https://www.environmentalscience.org/careers/agriculture-and-forestry",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers | Farm Production and Conservation Business Center - USDA",
+      "snippet": "Come Join Us! \u00b7 Career Paths \u00b7 Accountant \u00b7 Administrative Assistants \u00b7 Compliance Investigator \u00b7 County Executive Director (CED) \u00b7 County Executive Director in ...",
+      "url": "https://www.fpacbc.usda.gov/careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in Agriculture - National Ag Day",
+      "snippet": "Sample job titles: Commodity Trader, Agricultural Production Specialist, Purchasing Manager, Financial Manager, Farm Owner and Manager, and Wholesale/Retail ...",
+      "url": "https://www.agday.org/careers-in-agriculture",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Descriptions - Florida Department of Agriculture",
+      "snippet": "You will find agronomists teaching, conducting business, and doing research in all parts of the food industry all around the world. Agronomists work for USDA, ...",
+      "url": "https://www.fdacs.gov/Education/Preparing-for-Careers-in-Agriculture/Career-Descriptions",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "20 Agriculture Jobs That Might Surprise You - Farm Flavor",
+      "snippet": "If you love problem-solving, there are many agriculture jobs under the large engineering umbrella, such as Bioprocessing Engineer, Electrical ...",
+      "url": "https://farmflavor.com/lifestyle/20-agriculture-jobs-that-might-surprise-you/",
+      "date": "Feb 16, 2024",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'agriculture professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'agriculture professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"agriculture professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--407abcac-fcba-465c-9027-bc28b5a7a9d9')]
+Observation: {
+  "query": "agriculture professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 9,
+  "results": [
+    {
+      "title": "Agricultural and Food Scientists : Occupational Outlook Handbook",
+      "snippet": "Agricultural and food science technicians help scientists with testing and research related to plants, animals, fibers, and food and beverage products.",
+      "url": "https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "12 Careers in Agriculture To Explore (With Salaries) | Indeed.com",
+      "snippet": "Labor jobs: These positions require workers to perform manual tasks such as planting, harvesting, caring for animals and maintaining equipment.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/careers-in-agriculture",
+      "date": "Jun 6, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Farmers, Ranchers, and Other Agricultural Managers",
+      "snippet": "Agricultural managers take care of the day-to-day operations of one or more farms, ranches, nurseries, timber tracts, greenhouses, and other agricultural ...",
+      "url": "https://www.bls.gov/ooh/management/farmers-ranchers-and-other-agricultural-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Agriculture Specialist - CBP Careers - Customs and Border Protection",
+      "snippet": "CBP Agriculture Specialists. safeguard American agriculture by preventing the introduction of harmful exotic plant pests and foreign animal diseases, ...",
+      "url": "https://careers.cbp.gov/s/career-paths/ofo/agspecialist",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Agriculture & Forestry Careers | Jobs, Salary, Degrees",
+      "snippet": "Many careers in Agriculture and Forestry will place workers in food production environments, including farms, hatcheries, and nurseries.",
+      "url": "https://www.environmentalscience.org/careers/agriculture-and-forestry",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in Agriculture - National Ag Day",
+      "snippet": "Sample job titles: Commodity Trader, Agricultural Production Specialist, Purchasing Manager, Financial Manager, Farm Owner and Manager, and Wholesale/Retail ...",
+      "url": "https://www.agday.org/careers-in-agriculture",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers | Farm Production and Conservation Business Center - USDA",
+      "snippet": "Career paths include Accountant, Compliance Investigator, County Executive Director, Economist, Engineer, Loan Analyst, and more, within FSA, NRCS, RMA, and ...",
+      "url": "https://www.fpacbc.usda.gov/careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Agriculture Career Cluster - O*NET",
+      "snippet": "The Agriculture cluster focuses on agriscience, cultivation, processing, and distribution of agricultural products, using advanced technologies ...",
+      "url": "https://www.onetonline.org/find/career?c=050100",
+      "date": "Aug 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Career Descriptions - Florida Department of Agriculture",
+      "snippet": "Explore careers in agriculture, including Agricultural Economist, Agricultural Engineer, Agronomist, and Animal Nutritionist.",
+      "url": "https://www.fdacs.gov/Education/Preparing-for-Careers-in-Agriculture/Career-Descriptions",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+

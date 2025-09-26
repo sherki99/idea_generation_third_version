@@ -1,0 +1,242 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'transportation professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'transportation professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"transportation professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--3de9b631-3e58-4c81-a5b3-fcb42e96b174')]
+Observation: {
+  "query": "transportation professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "What Do Transportation Professionals Do: Daily Work & Skills",
+      "snippet": "Sample of Reported Job Titles \u00b7 Transportation Specialists \u00b7 Transportation Planners \u00b7 Transportation Analysts \u00b7 Fleet Coordinators \u00b7 Transportation Planning ...",
+      "url": "https://www.franklin.edu/career-guide/social-scientists/what-do-transportation-professionals-do",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "16 Transportation Jobs to Consider | Indeed.com",
+      "snippet": "What is a transportation job? \u00b7 1. Traffic controller \u00b7 2. Expeditor \u00b7 3. Shipping and receiving clerk \u00b7 4. Forklift operator \u00b7 5. Bus driver \u00b7 6.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/transportation-job-titles",
+      "date": "Jul 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "DOT Careers in Demand | US Department of Transportation",
+      "snippet": "A Transportation Specialist performs duties to include advising, supervising, or performing work that involves specialized transportation ...",
+      "url": "https://www.transportation.gov/careers/dot-careers-demand",
+      "date": "Jul 19, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What are examples of transportation and logistics careers?",
+      "snippet": "Potential job titles could range anywhere from recruiter to truck driver or warehouse associate. We've gathered a list of transportation and logistics jobs to ...",
+      "url": "https://schneiderjobs.com/blog/example-transportation-logistics-careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation Careers: Options, Job Titles, and Descriptions",
+      "snippet": "Bus Driver \u00b7 Public Transportation Inspector \u00b7 Route Driver \u00b7 Route Supervisor \u00b7 Scheduler \u00b7 Streetcar Operator \u00b7 Subway Operator \u00b7 Van Driver ...",
+      "url": "https://www.liveabout.com/transportation-job-titles-2061509",
+      "date": "Mar 15, 2021",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation Specialist | U.S. Department of the Interior",
+      "snippet": "Transportation Specialists help coordinate and manage the safe, cost-effective transportation operations necessary to inventory and monitor wildlife.",
+      "url": "https://careers.doi.gov/occupational-series/transportation-specialist",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Is a Transportation Officer? With Job Duties and Skills - Indeed",
+      "snippet": "A transportation officer manages the transport of people, tools, or supplies, working in government or private industry, and may be called a ...",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/what-is-transportation-officer",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 10 transportation industry jobs and who's hiring - Handshake",
+      "snippet": "Top entry-level jobs include logistics coordinator, transportation planner, freight broker, supply chain analyst, and transportation engineer.",
+      "url": "https://joinhandshake.com/blog/students/transportation-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation, Storage, and Distribution Managers",
+      "snippet": "Transportation, storage, and distribution managers plan, direct, or coordinate the movement of people and goods, and may monitor inventory levels.",
+      "url": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Are Transportation Management Jobs? A Comprehensive ...",
+      "snippet": "Transportation Managers play a pivotal role by overseeing supply chain operations, ensuring that delivery schedules are met while optimizing costs.",
+      "url": "https://www.techneeds.com/2024/12/24/what-are-transportation-management-jobs-a-comprehensive-overview/",
+      "date": "Dec 24, 2024",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'transportation professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'transportation professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"transportation professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--9e63dac9-c6b7-42de-89fd-2b6f93b2f611')]
+Observation: {
+  "query": "transportation professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "What Do Transportation Professionals Do: Daily Work & Skills",
+      "snippet": "Sample of Reported Job Titles \u00b7 Transportation Specialists \u00b7 Transportation Planners \u00b7 Transportation Analysts \u00b7 Fleet Coordinators \u00b7 Transportation Planning ...",
+      "url": "https://www.franklin.edu/career-guide/social-scientists/what-do-transportation-professionals-do",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "16 Transportation Jobs to Consider | Indeed.com",
+      "snippet": "What is a transportation job? \u00b7 1. Traffic controller \u00b7 2. Expeditor \u00b7 3. Shipping and receiving clerk \u00b7 4. Forklift operator \u00b7 5. Bus driver \u00b7 6.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/transportation-job-titles",
+      "date": "Jul 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "DOT Careers in Demand | US Department of Transportation",
+      "snippet": "A Transportation Specialist performs duties to include advising, supervising, or performing work that involves specialized transportation ...",
+      "url": "https://www.transportation.gov/careers/dot-careers-demand",
+      "date": "Jul 19, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "10 Careers in Transportation You Should Consider - Techneeds",
+      "snippet": "The article outlines ten promising careers in transportation, underscoring their critical role in the efficient movement of people and goods ...",
+      "url": "https://www.techneeds.com/2025/04/01/10-careers-in-transportation-you-should-consider/",
+      "date": "Apr 1, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What are examples of transportation and logistics careers?",
+      "snippet": "Potential job titles could range anywhere from recruiter to truck driver or warehouse associate. We've gathered a list of transportation and logistics jobs to ...",
+      "url": "https://schneiderjobs.com/blog/example-transportation-logistics-careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation Specialist | U.S. Department of the Interior",
+      "snippet": "Transportation Specialists help coordinate and manage the safe, cost-effective transportation operations necessary to inventory and monitor wildlife.",
+      "url": "https://careers.doi.gov/occupational-series/transportation-specialist",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation Careers: Options, Job Titles, and Descriptions",
+      "snippet": "Bus Driver \u00b7 Public Transportation Inspector \u00b7 Route Driver \u00b7 Route Supervisor \u00b7 Scheduler \u00b7 Streetcar Operator \u00b7 Subway Operator \u00b7 Van Driver ...",
+      "url": "https://www.liveabout.com/transportation-job-titles-2061509",
+      "date": "Mar 15, 2021",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Do Transport Specialists Do: Daily Work & Skills",
+      "snippet": "Transportation Specialists \u00b7 Transportation Planners \u00b7 Transportation Analysts \u00b7 Fleet Coordinators \u00b7 Transportation Planning Managers \u00b7 Transportation Operations ...",
+      "url": "https://www.franklin.edu/career-guide/social-scientists/what-do-transport-specialists-do",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation, Storage, and Distribution Managers",
+      "snippet": "Transportation, storage, and distribution managers plan, direct, or coordinate the movement of people and goods, and may monitor inventory levels.",
+      "url": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "8 Entry-Level Transportation Industry Jobs (That Aren't Truck Driving ...",
+      "snippet": "The duties of a driver manager may include any of the following: \u00b7 Develop effective working relationships with drivers \u00b7 Train, develop and manage a fleet of ...",
+      "url": "https://www.atsinc.com/blog/careers/common-entry-level-transportation-industry-jobs",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='web_search' tool_input={'query': 'transportation professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'transportation professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"transportation professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--9b5e254a-194d-4995-b863-c1f6c378b484')]
+Observation: {
+  "query": "transportation professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "What Do Transportation Professionals Do: Daily Work & Skills",
+      "snippet": "Sample of Reported Job Titles \u00b7 Transportation Specialists \u00b7 Transportation Planners \u00b7 Transportation Analysts \u00b7 Fleet Coordinators \u00b7 Transportation Planning ...",
+      "url": "https://www.franklin.edu/career-guide/social-scientists/what-do-transportation-professionals-do",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "16 Transportation Jobs to Consider | Indeed.com",
+      "snippet": "What is a transportation job? \u00b7 1. Traffic controller \u00b7 2. Expeditor \u00b7 3. Shipping and receiving clerk \u00b7 4. Forklift operator \u00b7 5. Bus driver \u00b7 6.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/transportation-job-titles",
+      "date": "Jul 26, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "DOT Careers in Demand | US Department of Transportation",
+      "snippet": "A Transportation Specialist performs duties to include advising, supervising, or performing work that involves specialized transportation ...",
+      "url": "https://www.transportation.gov/careers/dot-careers-demand",
+      "date": "Jul 19, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "What are examples of transportation and logistics careers?",
+      "snippet": "Potential job titles could range anywhere from recruiter to truck driver or warehouse associate. We've gathered a list of transportation and logistics jobs to ...",
+      "url": "https://schneiderjobs.com/blog/example-transportation-logistics-careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation Careers: Options, Job Titles, and Descriptions",
+      "snippet": "Bus Driver \u00b7 Public Transportation Inspector \u00b7 Route Driver \u00b7 Route Supervisor \u00b7 Scheduler \u00b7 Streetcar Operator \u00b7 Subway Operator \u00b7 Van Driver ...",
+      "url": "https://www.liveabout.com/transportation-job-titles-2061509",
+      "date": "Mar 15, 2021",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation, Storage, and Distribution Managers",
+      "snippet": "Transportation, storage, and distribution managers plan, direct, or coordinate transportation, storage, or distribution activities.",
+      "url": "https://www.bls.gov/ooh/management/transportation-storage-and-distribution-managers.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What does a Transportation Officer do? Career Overview, Roles, Jobs",
+      "snippet": "These professionals are responsible for planning, coordinating, and overseeing transportation operations, ensuring that logistics run smoothly and efficiently.",
+      "url": "https://careers.ncja.org/career/transportation-officer",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What Are Transportation Management Jobs? A Comprehensive ...",
+      "snippet": "Transportation Managers play a pivotal role by overseeing supply chain operations, ensuring that delivery schedules are met while optimizing costs.",
+      "url": "https://www.techneeds.com/2024/12/24/what-are-transportation-management-jobs-a-comprehensive-overview/",
+      "date": "Dec 24, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Transportation Specialist | U.S. Department of the Interior",
+      "snippet": "Transportation Specialists help coordinate and manage the safe, cost-effective transportation operations necessary to inventory and monitor wildlife.",
+      "url": "https://careers.doi.gov/occupational-series/transportation-specialist",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 10 transportation industry jobs and who's hiring - Handshake",
+      "snippet": "Top 10 entry-level jobs in the transportation industry \u00b7 1. Logistics coordinator \u00b7 2. Transportation planner \u00b7 3. Freight broker \u00b7 4. Supply chain analyst \u00b7 5.",
+      "url": "https://joinhandshake.com/blog/students/transportation-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+

@@ -1,0 +1,87 @@
+{
+  "domain": "legal_services",
+  "country": "Morocco",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Inefficient Contract Management for Small Law Firms",
+      "market_size_estimate": 12000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "DocuSign",
+          "ContractWorks"
+        ],
+        "indirect_competitors": [
+          "Google Drive",
+          "Dropbox"
+        ],
+        "pricing_ranges": [
+          "$20-100/month discovered"
+        ],
+        "feature_gaps": [
+          "Localized templates, integration with Moroccan legal codes"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Small law firms report high administrative burden"
+        ],
+        "estimated_price_range": "$50-150/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "Legal associations, social media marketing, webinars"
+        ],
+        "content_opportunities": [
+          "SEO on legal tech blogs, LinkedIn articles on contract management"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    },
+    {
+      "pain_id": 2,
+      "problem_title": "Time-consuming Legal Research",
+      "market_size_estimate": 16000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "LexisNexis",
+          "Westlaw"
+        ],
+        "indirect_competitors": [
+          "Google Scholar"
+        ],
+        "pricing_ranges": [
+          "$100-200/month discovered"
+        ],
+        "feature_gaps": [
+          "Localized content for Moroccan laws"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Lawyers indicate they spend 30-50% of time on research"
+        ],
+        "estimated_price_range": "$100-300/month",
+        "budget_score": 9
+      },
+      "market_access": {
+        "primary_channels": [
+          "Bar association newsletters, law schools"
+        ],
+        "content_opportunities": [
+          "Guidebooks on efficient legal research in Morocco"
+        ],
+        "accessibility_score": 7
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    }
+  ],
+  "high_potential_count": 2,
+  "total_validated": 2
+}

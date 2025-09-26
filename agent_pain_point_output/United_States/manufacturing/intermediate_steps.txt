@@ -1,0 +1,322 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals United States job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals United States job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals United States job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--22485f2e-0121-42bf-95de-e24b7df859e5')]
+Observation: {
+  "query": "manufacturing professionals United States job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Manufacturing Jobs: Definition and Examples | Indeed.com",
+      "snippet": "Jobs in the manufacturing industry \u00b7 1. Baker \u00b7 2. Assembler \u00b7 3. Warehouse worker \u00b7 4. Woodworker \u00b7 5. Quality control inspector \u00b7 6. Tailor \u00b7 7.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/manufacturing-jobs",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Essential Manufacturing Job Titles & Job Descriptions",
+      "snippet": "Production Worker \u00b7 Welder \u00b7 Assembler \u00b7 Quality Control Inspector \u00b7 Automotive Service Technicians and Mechanics \u00b7 Material Moving Machine Operators.",
+      "url": "https://trupathsearch.com/manufacturing-job-titles/",
+      "date": "Dec 9, 2020",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production Occupations - Bureau of Labor Statistics",
+      "snippet": "Welders, cutters, solderers, and brazers use hand-held or remotely controlled equipment to join, repair, or cut metal parts and products. Woodworkers ...",
+      "url": "https://www.bls.gov/ooh/production/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 10 manufacturing jobs and who's hiring - Handshake",
+      "snippet": "We'll tell you about the best manufacturing career opportunities in areas like quality control, supply chain logistics, and production management.",
+      "url": "https://joinhandshake.com/blog/students/manufacturing-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Climbing the Manufacturing Career Ladder | Goodwin University",
+      "snippet": "While each role is tasked with different responsibilities, these workers can be found sorting and packaging products, handling raw materials, ...",
+      "url": "https://www.goodwin.edu/enews/manufacturing-career-ladder/",
+      "date": "Dec 3, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Job Titles & Definitions for Quality Professionals - ASQ",
+      "snippet": "Process/ Manufacturing/ Project Engineer. Description: Performs engineering work to evaluate manufacturing processes or performance improvement projects for ...",
+      "url": "https://asq.org/career/job-definitions?srsltid=AfmBOopCBxdcNBNVCwk5Qqp2zw30_4g8gMZwHrFB0tR50gMe4rTlN-Td",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "13+ Top Jobs in Manufacturing: From Entry-Level to Executive",
+      "snippet": "Manufacturing offers a wide range of career opportunities, from hands-on technical roles to strategic executive positions.",
+      "url": "https://insightglobal.com/blog/top-manufacturing-jobs/",
+      "date": "Apr 23, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "21 Types of Manufacturing Job Skills To Develop | Indeed.com",
+      "snippet": "Manufacturing skills in the workplace \u00b7 Working on an assembly line \u00b7 Troubleshooting equipment \u00b7 Analyzing data \u00b7 Developing strategies to optimize ...",
+      "url": "https://www.indeed.com/career-advice/career-development/manufacturing-job-skills",
+      "date": "Jun 6, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing (Definition, Job Titles, Job Description) - Cameron ...",
+      "snippet": "You will get involved in production planning, managing budgets, determining staff requirements, identifying training requirements, developing training programs, ...",
+      "url": "https://www.cameron-brooks.com/jmo/transition-decision/career-fields/career/manufacturing/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Careers: Options, Job Titles, and Descriptions",
+      "snippet": "Common Manufacturing Job Titles \u00b7 Assembler \u00b7 Brazer/Welder \u00b7 Machinist/Operator \u00b7 Production Manager \u00b7 Quality Control Inspector.",
+      "url": "https://www.liveabout.com/manufacturing-job-titles-2061501",
+      "date": "Mar 2, 2022",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals United States', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals United States', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals United States","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--f9dcdcab-120c-4129-8b7d-164da6a97084')]
+Observation: {
+  "query": "manufacturing professionals United States",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Facts About Manufacturing - NAM",
+      "snippet": "In 2023, manufacturing workers in the United States earned $102,629 on average, including pay and benefits. Workers in all private nonfarm industries earned ...",
+      "url": "https://nam.org/mfgdata/facts-about-manufacturing-expanded/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "18 Top Manufacturing Companies in the United States | Indeed.com",
+      "snippet": "In this article, we discuss 18 manufacturing companies in the United States and provide examples of their employment benefits.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/manufacturing-companies-in-usa",
+      "date": "Jul 30, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "All Employees, Manufacturing (MANEMP) | FRED | St. Louis Fed",
+      "snippet": "Graph and download economic data for All Employees, Manufacturing (MANEMP) from Jan 1939 to Aug 2025 about headline figure, establishment survey, ...",
+      "url": "https://fred.stlouisfed.org/series/MANEMP",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing: NAICS 31-33 : U.S. Bureau of Labor Statistics",
+      "snippet": "The Manufacturing sector comprises establishments engaged in the mechanical, physical, or chemical transformation of materials, substances, or components ...",
+      "url": "https://www.bls.gov/iag/tgs/iag31-33.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Workforce Development",
+      "snippet": "Advanced manufacturing increases productivity, enhances economic strength and national security, drives innovation, and provides rewarding career opportunities.",
+      "url": "https://www.manufacturingusa.com/key-initiatives/manufacturing-workforce-development",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Supporting US manufacturing growth | Deloitte Insights",
+      "snippet": "The US manufacturing industry is experiencing strong growth. Manufacturing employment has surpassed pre-pandemic levels and stands close to 13 million as of ...",
+      "url": "https://www.deloitte.com/us/en/insights/industry/manufacturing-industrial-products/supporting-us-manufacturing-growth-amid-workforce-challenges.html",
+      "date": "Apr 3, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The U.S. is losing thousands of manufacturing jobs, analysis finds",
+      "snippet": "As of August this year, 12.7 million Americans were employed in manufacturing, while the industry lost 87,000 jobs in 2024, data shows.",
+      "url": "https://www.cbsnews.com/news/jobs-manufacturing-trump-tariffs-economy/",
+      "date": "Sep 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 20 Manufacturing Companies in the United States (2025 Edition)",
+      "snippet": "This article explores the 20 largest manufacturing sites in the United States measured by number of employees, based on data collected ...",
+      "url": "https://www.industryselect.com/blog/top-20-manufacturing-companies-in-the-us",
+      "date": "May 20, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "National Association of Manufacturers - NAM",
+      "snippet": "The National Association of Manufacturers (NAM) represents 14,000 member companies from across the country, in every industrial sector. We are the nation's most ...",
+      "url": "https://nam.org/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Find Top Manufacturing Professionals | Amtec.us.com",
+      "snippet": "Our expert recruiters are ready to help you find just the right Manufacturing professionals for your open jobs.",
+      "url": "https://www.amtec.us.com/employers/industries/manufacturing",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='web_search' tool_input={'query': 'manufacturing professionals United States', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'manufacturing professionals United States', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing professionals United States","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--732f9fbc-8a06-4ca0-b4f7-b77f805a6c13')]
+Observation: {
+  "query": "manufacturing professionals United States",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Facts About Manufacturing - NAM",
+      "snippet": "In 2023, manufacturing workers in the United States earned $102,629 on average, including pay and benefits. Workers in all private nonfarm industries earned ...",
+      "url": "https://nam.org/mfgdata/facts-about-manufacturing-expanded/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "All Employees, Manufacturing (MANEMP) | FRED | St. Louis Fed",
+      "snippet": "Graph and download economic data for All Employees, Manufacturing (MANEMP) from Jan 1939 to Aug 2025 about headline figure, establishment survey, ...",
+      "url": "https://fred.stlouisfed.org/series/MANEMP",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing: NAICS 31-33 : U.S. Bureau of Labor Statistics",
+      "snippet": "The Manufacturing sector comprises establishments engaged in the mechanical, physical, or chemical transformation of materials, substances, or components ...",
+      "url": "https://www.bls.gov/iag/tgs/iag31-33.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The U.S. is losing thousands of manufacturing jobs, analysis finds",
+      "snippet": "As of August this year, 12.7 million Americans were employed in manufacturing, while the industry lost 87,000 jobs in 2024, data shows.",
+      "url": "https://www.cbsnews.com/news/jobs-manufacturing-trump-tariffs-economy/",
+      "date": "Sep 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Supporting US manufacturing growth | Deloitte Insights",
+      "snippet": "The US manufacturing industry is experiencing strong growth. Manufacturing employment has surpassed pre-pandemic levels and stands close to 13 million as of ...",
+      "url": "https://www.deloitte.com/us/en/insights/industry/manufacturing-industrial-products/supporting-us-manufacturing-growth-amid-workforce-challenges.html",
+      "date": "Apr 3, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "18 Top Manufacturing Companies in the United States | Indeed.com",
+      "snippet": "In this article, we discuss 18 manufacturing companies in the United States and provide examples of their employment benefits.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/manufacturing-companies-in-usa",
+      "date": "Jul 30, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing in the United States - NAM",
+      "snippet": "The National Association of Manufacturers (NAM) represents 14,000 member companies from across the country, in every industrial sector. We are the nation's most ...",
+      "url": "https://nam.org/mfgdata/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Workforce Development",
+      "snippet": "Advanced manufacturing increases productivity, enhances economic strength and national security, drives innovation, and provides rewarding career opportunities.",
+      "url": "https://www.manufacturingusa.com/key-initiatives/manufacturing-workforce-development",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing in the United States - Wikipedia",
+      "snippet": "As of December 2024, the U.S. manufacturing industry employed 12.76 million people. Though still a large part of the US economy, in Q1 2025 manufacturing ...",
+      "url": "https://en.wikipedia.org/wiki/Manufacturing_in_the_United_States",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Sluggish Renaissance of U.S. Manufacturing",
+      "snippet": "At the end of 2024, about 12.6 million people were employed in the manufacturing sector. This represents about 9.3% of total private sector ...",
+      "url": "https://www.stlouisfed.org/on-the-economy/2025/aug/sluggish-renaissance-us-manufacturing",
+      "date": "Aug 12, 2025",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 4
+Action: tool='web_search' tool_input={'query': 'manufacturing job titles responsibilities United States', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'manufacturing job titles responsibilities United States', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manufacturing job titles responsibilities United States","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--06592a40-9664-423a-b321-3e6b54460de6')]
+Observation: {
+  "query": "manufacturing job titles responsibilities United States",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Different Types of Manufacturing Jobs and Their Titles | Joblist",
+      "snippet": "Manufacturing Technician Positions \u00b7 Electromechanical technicians \u00b7 Electronics technicians \u00b7 Equipment technicians \u00b7 Field service technicians \u00b7 Industrial ...",
+      "url": "https://www.joblist.com/guides/different-types-of-manufacturing-jobs-and-their-titles",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Jobs: Definition and Examples | Indeed.com",
+      "snippet": "Jobs in the manufacturing industry \u00b7 1. Baker \u00b7 2. Assembler \u00b7 3. Warehouse worker \u00b7 4. Woodworker \u00b7 5. Quality control inspector \u00b7 6. Tailor \u00b7 7.",
+      "url": "https://www.indeed.com/career-advice/finding-a-job/manufacturing-jobs",
+      "date": "Jun 9, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Top 10 manufacturing jobs and who's hiring - Handshake",
+      "snippet": "We'll tell you about the best manufacturing career opportunities in areas like quality control, supply chain logistics, and production management.",
+      "url": "https://joinhandshake.com/blog/students/manufacturing-jobs/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Climbing the Manufacturing Career Ladder | Goodwin University",
+      "snippet": "Manufacturing jobs range from the front-lines of production to behind-the-scenes administration, cutting-edge machine operation to newfound idea generation.",
+      "url": "https://www.goodwin.edu/enews/manufacturing-career-ladder/",
+      "date": "Dec 3, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "13+ Top Jobs in Manufacturing: From Entry-Level to Executive",
+      "snippet": "Manufacturing offers a wide range of career opportunities, from hands-on technical roles to strategic executive positions.",
+      "url": "https://insightglobal.com/blog/top-manufacturing-jobs/",
+      "date": "Apr 23, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Best Entry-Level Manufacturing Jobs - Aerotek",
+      "snippet": "What Are Some of the Best Entry-Level Jobs in Manufacturing? \u00b7 1. Assembler \u00b7 2. Machine Operator \u00b7 3. Welder \u00b7 4. Trades Apprentice.",
+      "url": "https://www.aerotek.com/en/insights/entry-level-manufacturing-jobs",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Production Occupations - Bureau of Labor Statistics",
+      "snippet": "Production Occupations ; Assemblers and Fabricators. Assemblers and fabricators build finished products and the parts that go into them. ; Bakers. Bakers mix ...",
+      "url": "https://www.bls.gov/ooh/production/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Careers in Manufacturing - National Robotics League",
+      "snippet": "Duties may involve pipe fitting; boiler making; insulating; welding; machining; carpentry; repairing electrical or mechanical equipment; ...",
+      "url": "https://gonrl.org/about/why-manufacturing/careers-in-manufacturing/",
+      "date": "Jun 2, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "All Manufacturing, Warehouse & Production Industry Job Titles - Joblist",
+      "snippet": "Operator Jobs \u00b7 Forklift Jobs \u00b7 Material Handler Jobs \u00b7 Manufacturing Jobs \u00b7 Unloader Jobs \u00b7 Assembler Jobs \u00b7 Machinist Jobs \u00b7 Shift Leader Jobs ...",
+      "url": "https://www.joblist.com/b/Manufacturing~Warehouse-and-Production-jobs-hiring",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Manufacturing Careers - CT Jobs - CT.gov",
+      "snippet": "Manufacturing Technician\u200b\u200b The job: Set up, run, and maintain manufacturing equipment and assembly processes to make products. Monitor and check ...",
+      "url": "https://jobs.ct.gov/knowledge-base/articles/careers-and-training-by-industry/manufacturing-careers",
+      "date": "Dec 12, 2023",
+      "source": "UnKnow"
+    }
+  ]
+}
+

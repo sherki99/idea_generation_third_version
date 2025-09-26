@@ -1,0 +1,50 @@
+{
+  "domain": "consulting",
+  "country": "Italy",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Efficiency in Consulting Operations",
+      "market_size_estimate": 174290,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "McKinsey & Company",
+          "Boston Consulting Group",
+          "Deloitte"
+        ],
+        "indirect_competitors": [
+          "Trello",
+          "Asana",
+          "Basecamp"
+        ],
+        "pricing_ranges": [
+          "€50-200/month discovered"
+        ],
+        "feature_gaps": [
+          "Lack of integration, need for AI-driven analytics"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "Budget mentions in forums, ROI data from consulting efficiency tools"
+        ],
+        "estimated_price_range": "€50-150/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "LinkedIn, networking events, business schools"
+        ],
+        "content_opportunities": [
+          "SEO for consulting efficiency, educational workshops"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    }
+  ],
+  "high_potential_count": 1,
+  "total_validated": 1
+}

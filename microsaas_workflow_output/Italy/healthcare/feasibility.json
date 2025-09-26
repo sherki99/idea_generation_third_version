@@ -1,0 +1,56 @@
+{
+  "domain": "healthcare",
+  "country": "Italy",
+  "ai_feasible_solutions": [
+    {
+      "problem_id": 1,
+      "problem_title": "Fall Risk Detection for Older Adults",
+      "ai_feasibility_score": 9,
+      "ai_implementation_plan": {
+        "primary_ai_tech": "OpenAI GPT-4 for data analysis and reporting",
+        "secondary_tools": [
+          "Google Cloud Vision for image analysis",
+          "LangChain for workflow"
+        ],
+        "architecture": "Flask + Supabase + OpenAI API",
+        "development_weeks": 4,
+        "technical_complexity": "Medium"
+      },
+      "cost_breakdown": {
+        "monthly_ai_costs": "€50",
+        "hosting_costs": "€25/month",
+        "total_monthly_opex": "€75",
+        "initial_development_cost": "€200"
+      },
+      "ai_advantage": "Provides 10x faster risk assessment with improved accuracy over traditional questionnaires, enhancing patient safety.",
+      "deployment_confidence": "High",
+      "scalability_potential": "Capable of serving multiple healthcare providers simultaneously."
+    },
+    {
+      "problem_id": 2,
+      "problem_title": "Mental Health Support and Resources Finder",
+      "ai_feasibility_score": 8,
+      "ai_implementation_plan": {
+        "primary_ai_tech": "OpenAI GPT-3.5 for automated conversation and resources suggestion",
+        "secondary_tools": [
+          "HuggingFace for sentiment analysis",
+          "Firebase for user management"
+        ],
+        "architecture": "Next.js + Firebase + OpenAI API",
+        "development_weeks": 5,
+        "technical_complexity": "Medium"
+      },
+      "cost_breakdown": {
+        "monthly_ai_costs": "€40",
+        "hosting_costs": "€30/month",
+        "total_monthly_opex": "€70",
+        "initial_development_cost": "€250"
+      },
+      "ai_advantage": "Delivers personalized support in real-time, significantly quicker than traditional methods which rely on manual referrals and triage.",
+      "deployment_confidence": "Medium",
+      "scalability_potential": "Can be expanded to include multiple languages and regions."
+    }
+  ],
+  "€500_viable_solutions": 2,
+  "immediate_buildable": 2
+}

@@ -1,0 +1,546 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'education professionals United Kingdom job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'education professionals United Kingdom job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"education professionals United Kingdom job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--faf960d5-c2e3-4cac-a076-4a15ad143c1f')]
+Observation: {
+  "query": "education professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "14 types of jobs in education (duties and responsibilities) - Indeed",
+      "snippet": "5. Education administrator \u00b7 headteacher \u00b7 vice-chancellor \u00b7 chancellor \u00b7 advanced curriculum planning \u00b7 professional development.",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/types-of-jobs-in-education",
+      "date": "Jun 5, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Jobs in education | Prospects.ac.uk",
+      "snippet": "View all education jobs. There's more to working in the education sector than just becoming a teacher, take a look at some of the roles on offer.",
+      "url": "https://www.prospects.ac.uk/jobs-and-work-experience/job-sectors/teacher-training-and-education/jobs-in-education",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Academic ranks in the United Kingdom - Wikipedia",
+      "snippet": "Professorial teaching fellow / professor \u00b7 Principal teaching fellow / principal lecturer \u00b7 Senior teaching fellow / senior university teacher / senior lecturer ...",
+      "url": "https://en.wikipedia.org/wiki/Academic_ranks_in_the_United_Kingdom",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK Academic Job Titles Explained",
+      "snippet": "A lecturer is analogous to an assistant professor in the US. They are responsible both for teaching undergraduates and conducting research. They ...",
+      "url": "https://academicpositions.com/career-advice/uk-academic-job-titles-explained",
+      "date": "Jan 24, 2018",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education Job Descriptions - Hiring People",
+      "snippet": "Education roles include teachers, teaching assistants, nursery nurses, and early years practitioners. Duties include maintaining safety, grading, and teaching.",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/education/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK Universities - Academic Titles and Hierarchy Explained",
+      "snippet": "The academic titles in UK universities are: PhD student, postdoc research fellow, assistant lecturer, lecturer, senior lecturer, reader, professor, named ...",
+      "url": "https://www.discoverphds.com/advice/doing/uk-academic-titles",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Ten titles and roles - The Open University",
+      "snippet": "Common titles include 'classroom assistant', 'learning support assistant', and 'teaching assistant'. Learning support staff have many titles and ...",
+      "url": "https://www.open.edu/openlearn/mod/resource/view.php?id=98093",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The A-Z of Jobs in Education",
+      "snippet": "Here, we list some popular jobs in Education, along with our insider summary of responsibilities and attributes.",
+      "url": "https://www.educationweekjobs.co.uk/the-a-z-of-jobs-in-education/",
+      "date": "Feb 23, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Teaching and other educational professionals n.e.c. - Unionlearn",
+      "snippet": "These professionals perform various education roles, including assessing students, teaching, and providing instruction. Common titles include teacher, tutor, ...",
+      "url": "https://www.unionlearn.org.uk/careers/teaching-and-other-educational-professionals-nec",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Higher education lecturer | Explore Careers - National Careers Service",
+      "snippet": "Higher education (HE) lecturers research and teach academic and vocational subjects at universities and higher education colleges.",
+      "url": "https://nationalcareers.service.gov.uk/job-profiles/higher-education-lecturer",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'education professionals United Kingdom job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'education professionals United Kingdom job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"education professionals United Kingdom job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--1f37b32a-c8f0-486a-8899-08cab2708eb1')]
+Observation: {
+  "query": "education professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "14 types of jobs in education (duties and responsibilities) - Indeed",
+      "snippet": "5. Education administrator \u00b7 headteacher \u00b7 vice-chancellor \u00b7 chancellor \u00b7 advanced curriculum planning \u00b7 professional development.",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/types-of-jobs-in-education",
+      "date": "Jun 5, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Jobs in education | Prospects.ac.uk",
+      "snippet": "View all education jobs. There's more to working in the education sector than just becoming a teacher, take a look at some of the roles on offer.",
+      "url": "https://www.prospects.ac.uk/jobs-and-work-experience/job-sectors/teacher-training-and-education/jobs-in-education",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Academic ranks in the United Kingdom - Wikipedia",
+      "snippet": "Professorial teaching fellow / professor \u00b7 Principal teaching fellow / principal lecturer \u00b7 Senior teaching fellow / senior university teacher / senior lecturer ...",
+      "url": "https://en.wikipedia.org/wiki/Academic_ranks_in_the_United_Kingdom",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] UK Education Job Roles",
+      "snippet": "Continuous Professional. Development (CPD) Coordinator. Head of Careers / Careers Officer. Safeguarding / Child Protection Officer. School Visits Coordinator ...",
+      "url": "https://www.buzz-education.com/resources/uk-education-job-roles.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK Academic Job Titles Explained",
+      "snippet": "A lecturer is analogous to an assistant professor in the US. They are responsible both for teaching undergraduates and conducting research. They ...",
+      "url": "https://academicpositions.com/career-advice/uk-academic-job-titles-explained",
+      "date": "Jan 24, 2018",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Education Job Descriptions - Hiring People",
+      "snippet": "Teacher; Teaching and Learning Assistant; Nursery Nurse; Early Years Practitioner; Higher Level Teaching Assistant. Education Responsibilities And Duties.",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/education/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK Universities - Academic Titles and Hierarchy Explained",
+      "snippet": "The academic titles and the order of their academic rank are: PhD student, postdoc research fellow, assistant lecturer, lecturer, senior lecturer, reader, ...",
+      "url": "https://www.discoverphds.com/advice/doing/uk-academic-titles",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Ten titles and roles - The Open University",
+      "snippet": "Learning support staff in the United Kingdom have many titles and many types of responsibilities. Preferences for job titles are to be found at both.",
+      "url": "https://www.open.edu/openlearn/mod/resource/view.php?id=98093",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Teaching and other educational professionals n.e.c. - Unionlearn",
+      "snippet": "Common job titles. Organiser, education, adult. Consultant, education. Teacher. Adviser, years, early. Manager (children's nursery). Officer, examinations ...",
+      "url": "https://www.unionlearn.org.uk/careers/teaching-and-other-educational-professionals-nec",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Roles in schools",
+      "snippet": "Find out more about the wide range of jobs available in schools. \u00b7 Administrator \u00b7 Caretaker / site manager / janitor \u00b7 Catering assistant \u00b7 Cleaner \u00b7 Cover ...",
+      "url": "https://www.skillsforschools.org.uk/roles-in-schools/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='reddit_search' tool_input={'query': 'manual', 'operation_mode': 'search_only', 'subreddit': 'education', 'time_filter': 'month', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'manual', 'operation_mode': 'search_only', 'subreddit': 'education', 'time_filter': 'month', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"manual","operation_mode":"search_only","subreddit":"education","time_filter":"month","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--c141e610-71b0-4b34-b53f-c5739974052f')]
+Observation: Searching r/education did not find any posts:
+
+## Step 4
+Action: tool='web_search' tool_input={'query': 'UK education professionals roles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'UK education professionals roles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"UK education professionals roles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--3147308a-aacd-43c5-b476-24b75c1b6a9a')]
+Observation: {
+  "query": "UK education professionals roles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Roles in schools",
+      "snippet": "Schools have support roles like administrative, facilities, pupil support, specialist, and teaching support, in addition to main teachers. These roles vary by ...",
+      "url": "https://www.skillsforschools.org.uk/roles-in-schools/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "The Role, Responsibilities and Boundaries of a Teacher",
+      "snippet": "A teacher's role includes delivering lessons and supporting learners. Responsibilities include planning lessons and marking assessments. ...",
+      "url": "https://www.educatinguk.com/the-role-responsibilities-and-boundaries-of-a-teacher/",
+      "date": "Oct 28, 2016",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Early career teacher entitlement: roles and responsibilities - GOV.UK",
+      "snippet": "These guides explain roles and responsibilities for the following people involved in the early career teacher entitlement.",
+      "url": "https://www.gov.uk/government/publications/early-career-teacher-entitlement-roles-and-responsibilities",
+      "date": "Apr 22, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Roles in Education | The HCPC",
+      "snippet": "Education is responsible for monitoring and approving education programmes within the UK for the 15 professions that HCPC regulate.",
+      "url": "https://www.hcpc-uk.org/about-us/work-for-us/become-a-partner/partner-roles/education-roles/",
+      "date": "Dec 19, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Roles and Responsibilities of Educators | Brooks and Kirk",
+      "snippet": "Educators guide lifelong learning, provide support, develop curriculum, ensure fair assessment, and create a safe, inclusive environment.",
+      "url": "https://brooksandkirk.co.uk/roles-and-responsibilities-of-educators/",
+      "date": "May 31, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Full list of teacher responsibilities (other than teaching) - Indeed",
+      "snippet": "12. Organising school trips \u00b7 11. Implementing new teaching methods \u00b7 10. Collaborating with other teachers or school professionals \u00b7 9. Performing ...",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/teacher-responsibilities-other-than-teaching",
+      "date": "Jun 5, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Roles and responsibilities | Ealing Grid for Learning",
+      "snippet": "Teachers are responsible and accountable for the progress and development of the pupils in their class, including where pupils access support from teaching ...",
+      "url": "https://www.egfl.org.uk/services-children/send-and-inclusion/elp-sen-support-expectations/roles-and-responsibilities",
+      "date": "Jul 24, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "[PDF] Teachers' standards: overview - GOV.UK",
+      "snippet": "Teachers must set high expectations, create a safe environment, promote good progress, and be accountable for pupils' attainment and outcomes.",
+      "url": "https://assets.publishing.service.gov.uk/media/5a750668ed915d3c7d529cad/Teachers_standard_information.pdf",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "About us - Department for Education - GOV.UK",
+      "snippet": "Responsibilities. We are responsible for: teaching and learning for children in the early years and in primary schools. teaching and learning for young people ...",
+      "url": "https://www.gov.uk/government/organisations/department-for-education/about",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Roles and Responsibilities of a Teacher in Further Education",
+      "snippet": "A detailed outline of the roles, responsibilities and boundaries for teachers and trainers operating in the FE Sector.",
+      "url": "https://teacherassist.co.uk/teach-in-further-education/roles-responsibilities-boundaries/",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 5
+Action: tool='reddit_search' tool_input={'query': 'education frustration UK', 'operation_mode': 'search_only', 'time_filter': 'month', 'limit': 10} log="\nInvoking: `reddit_search` with `{'query': 'education frustration UK', 'operation_mode': 'search_only', 'time_filter': 'month', 'limit': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"education frustration UK","operation_mode":"search_only","time_filter":"month","limit":10}', 'name': 'reddit_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--4485d7bc-a7d1-4daf-9634-94b551a4b3fc')]
+Observation: Searching r/all found 10 posts:
+Post Title: 'West Spurns Putin Nuclear Offer; Russia Begins Main Pokrovsk Assault; China Crimea Trade Defies West - Alexander Mercouris'
+                    User: RandomCollection
+                    Subreddit: r/WayOfTheBern:
+                    Text body: From DeepSeek:
+
+  
+\---
+
+  
+Of course. Here is a detailed summary of Alexander Mercouris's video analysis based on the provided transcript.
+
+### Overall Summary
+
+Alexander Mercouris expresses deep concern over what he sees as the West's reckless and short-sighted foreign policy, which is leading toward a major crisis. The central theme is the West's "staggering complacency" and obsession with defeating Russia in Ukraine, causing it to ignore critical issues like nuclear arms control, while simultaneously alienating the United States and pushing China closer to Russia.
+
+---
+
+### Key Points Discussed
+
+#### 1. Western Indifference to Putin's Nuclear Treaty Proposal
+*   **The Proposal:** Mercouris begins by highlighting President Putin's proposal for a one-year extension of the New START treaty (set to expire in February 2026) to allow time for negotiations and avoid a nuclear arms race.
+*   **The Response:** He is "bewildered" and alarmed by the "almost total silence" from Western governments and media. He contrasts this with the Cold War era, when arms control was a top priority.
+*   **The Danger:** He fears the treaty will simply expire, the West will blame Russia, and the world will slide closer to a nuclear crisis, with the "staggering complacency" of the political class leading to disaster.
+
+#### 2. Growing Tensions within the Western Alliance
+*   **US Frustration with Baltic States:** Mercouris cites a *Financial Times* article indicating growing anger within the Trump administration and the Pentagon toward the "extreme belligerence" of the Baltic states (Estonia, Lithuania) and their "extraordinary influence" over European policy.
+*   **"The Estonianization of European Foreign Policy":** Both the US and Russia, he claims, see a problem with major European powers (Germany, France, Britain) adopting the Baltic states' hardline view of Russia. He notes that some Russian commentators now sarcastically refer to Germany as "Greater Estonia."
+*   **A Flawed Strategy:** Mercouris argues the Baltic states are making a strategic error by relying entirely on a distant US instead of sorting out relations with their neighbor, Russia, the only country that can truly guarantee their security.
+
+#### 3. Critiques of European & British Grandiosity
+*   **UK's "Fantasy" Foreign Policy:** He summarizes an article by Anatol Lieven criticizing Britain's new National Security Review for its "mix of grandeur and fantasy." The review insists Britain remains a global power but admits it can only do so by relying on the US, leading it to adopt America's enemies (China, Iran) as its own, despite having no real power to affect outcomes in regions like Asia-Pacific.
+*   **Europe's Self-Inflicted Trap with China:** Discussing a *Guardian* columnist's visit to China, Mercouris notes that China sees Europe through the lens of its competition with the US. Beijing believes Europe will always side with Washington, so China views its alliance with Russia as a strategic necessity. Mercouris concludes that Europe's only logical way out is to talk to Russia and establish peace, but it refuses to do so.
+
+#### 4. Escalating Crisis in Moldova
+*   **Upcoming Elections:** Mercouris warns of a potential crisis in Moldova during its upcoming parliamentary elections. He alleges Western interference to support the pro-EU president, Maia Sandu, by limiting polling stations in Russia (where many Moldovans live) while opening them in pro-EU countries.
+*   **Risk of Military Intervention:** He highlights two major risks:
+    1.  **Ukrainian Intervention:** President Zelenskyy recently signed a decree empowering himself to deploy troops abroad, which Mercouris believes is a legal preparation for intervening in Moldova to support the pro-Western government, especially in Transnistria.
+    2.  **Romanian Annexation:** The new president of Romania is a fervent supporter of union with Moldova and might use a crisis to pursue annexation.
+*   **Russian Warnings:** The Russian intelligence agency (SVR) has warned of a potential Western military occupation of Moldova.
+
+#### 5. Military Situation in Ukraine: The "Main Pokrovsk Assault"
+*   **Pokrovsk:** The Russian assault on Pokrovsk is intensifying. Russian sources claim more troops have been committed, supply lines are being cut, and the Ukrainians are isolated in certain districts. A striking video shows extensive Russian FPV drone cables crisscrossing the battlefield, indicating total dominance and making Ukrainian movement a "nightmare."
+*   **Broader Front:** The situation is similarly dire elsewhere:
+    *   **Zaporizhzhia:** The city is being "softened up" with heavy bombs, potentially preluding an assault.
+    *   **Constantinovka:** Russian advances are threatening this key city, which would become indefensible if Pokrovsk falls.
+*   **Russian Strategy:** Mercouris suggests the Russian strategy is "deep battle": using infantry, artillery, and drones to break Ukrainian fortified lines, then exploiting the breach with large, uncommitted armored reserves (he speculates Russian troop numbers in Ukraine may be as high as 1 million).
+*   **Ukrainian Morale:** He cites reports of low morale, with new recruits deserting, viewing deployment as a "death sentence."
+
+#### 6. China Defies the West: Deepening Ties with Russia
+*   **A Strategic Shift:** Mercouris argues China has decided to stop worrying about Western sanctions, emboldened by the US climbing down in a trade dispute earlier in the year due to reliance on Chinese components and rare earths.
+*   **Evidence of Deepening Cooperation:**
+    *   **Power of Siberia 2:** The gas pipeline project with Mongolia is moving forward.
+    *   **Aerospace & Electronics:** Joint aircraft programs are revived, and cooperation on microelectronics with Russia and Belarus is expanding.
+    *   **Finance:** Russian companies can now float bonds in China, and visa restrictions have been lifted.
+    *   **Sanctions-Busting:** Most significantly, a Chinese container ship has been repeatedly calling at the port of **Sevastopol in Crimea**, directly defying Western sanctions.
+*   **Conclusion on Sanctions:** This cooperation means Western sanctions have "utterly failed" and will lead to massive Chinese investment, fueling further Russian economic growth.
+
+### Mercouris's Final Conclusion
+
+He ends on a pessimistic note, reiterating that Western "denialism" about the military, economic, and diplomatic realities is leading Europe toward disaster. He sees his role as "plowing a lonely furrow" by pointing out these "hard truths" that the mainstream Western narrative ignores. The only solution, which he sees no will for, is diplomatic engagement with Russia.
+                    Post URL: https://www.youtube.com/watch?v=F244qeivxcI
+                    Post Category: N/A.
+                    Score: 2
+
+Post Title: 'Parents behavior'
+                    User: Tough_Mountain3560
+                    Subreddit: r/raisedbynarcissists:
+                    Text body: Long post, but it’s so you get the whole picture. It is also something I have shared in other groups some time ago, situation is still the same…
+
+I've (26f) been struggling with my mother's (56f) behavior for the past couple of years, and it's only gotten worse. Lately, my mom has been very emotionally aggressive. She has her own version of reality, which is completely distorted, and she never takes responsibility for her words—it's never her fault.
+
+For some background: We have a small family business run by my father and now my brother. My mother helped build the company, but she never really worked full-time there. Instead, she would often go out shopping or meet friends during work hours. My dad never had an issue with this, especially now that my brother has taken over. She also never learned how to use a computer, so she has no clue what to do when a client makes a purchase. The only thing she’s really good at is consulting clients, and that’s about it.
+
+Now, onto the negatives. She hasn’t really had a goal in life lately. When we were kids, she was busy with us and our education. But after we moved out, she has had nothing meaningful to do during the day. She fixates on small problems and blows them out of proportion, turning them into a huge ordeal. She’s extremely direct - so much so that she can’t maintain friendships because she lacks diplomacy. She confuses being blunt with being honest. She has always been negative, but now it’s out of control. She’s constantly annoyed with my father and makes sure everyone knows it. In her eyes, all of her life problems are his fault. Despite having a very privileged life - constant trips, sometimes expensive and far away - she remains ungrateful. Honestly, I think my dad takes her on these trips just to keep her from bothering him. Her daily routine is exhausting to witness. She wakes up at 4 AM, spends hours on social media, then goes to the office just to drink coffee. By mid-morning, she naps for a few hours, claiming exhaustion from "working so hard" or citing nonexistent health issues. She wakes up moody, complains, bosses people around, and lashes out at my father and brother over trivial things. By evening, she’s back home, does no housework, spends more time on social media, and goes to bed early—only to repeat the cycle the next day.
+
+My dad is frustrated by my mother’s lack of discipline. She doesn’t do much housework. Whenever he suggests hiring external help, like a cleaning service, she refuses, claiming she doesn’t trust them. Most of my parents' arguments stem from housework. Eventually, my dad loses patience and starts yelling because he can’t take it anymore. But then she turns it around, telling everyone he’s extremely aggressive and controlling. As a child, she would speak badly about my father, which made me feel a mix of fear and reluctant respect for him. Later, I realized he wasn’t as bad as she made him out to be - he’s just a workaholic, while she simply doesn’t want to work. Now, she claims that we’ve all teamed up with my dad against her, just because „he has the money“.
+
+She also insists that other men take care of their wives financially and that my dad is the only one who doesn’t. In reality, she receives around €1,000 a month, which she spends on shopping - yet somehow, it’s still not enough for her. I’m honestly shocked at how someone can be so ungrateful for the life she has. Whenever we try to confront her about her behavior, we remain calm and attempt to give her advice. But the moment we do, she starts yelling and screaming, saying that we’re all against her, that we don’t love her, and that we hate her. She bursts into tears, and at that point, it’s impossible to continue the conversation.
+
+We’ve been trying to convince her to see a therapist because her behavior is making everyday life extremely difficult. She creates drama over the smallest things and treats everyone with cynicism. I don’t want to be around her, but at the same time, I can’t just cut her off - she’s my mother. The problem is, we can’t even have a normal conversation with her. If we try, she just insists that she’s “different” - but in her mind, that means she’s quirky. I have never heard her take responsibility for her words, even when she was extremely rude to me, my brother, or even clients. She always has some kind of excuse or justification. When confronted with advice or rational solutions, she either ignores the words completely or responds with something dismissive like “shut your mouth” or even insults.
+
+As a side note, my father isn’t perfect, he has his flaws - but compared to her, they’re minor. Honestly, I’m worried that she’s going to wear him down completely. With the constant stress she puts him under, I fear he might end up having a stroke.
+                    Post URL: https://www.reddit.com/r/raisedbynarcissists/comments/1nqjaxk/parents_behavior/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'What would you do in my situation?'
+                    User: diesalforlife
+                    Subreddit: r/AskUK:
+                    Text body: I’m going to be homeless in 2 days time. For my mental health, I’m trying to look at this as an opportunity for new beginnings. I’ve been thinking about how I want to go about this and wanted to know what other people thought.
+
+I’m 20, I don’t have a job, I’m not in education, I don’t have any meaningful relationships, I’m estranged from my family. Basically, there is nothing keeping me in this specific place. I’ve never ventured out of my home city longer than a day before, I’m bored of this place, I don’t like it, I want to see something new.
+
+However, this is where the questioning starts. UK homelessness rules are restrictive in the sense that a homeless person can only receive housing and support from the council they have links to. Do I continue to stay here in the hopes that I have better chances for the council to help me? Or do I go to a new place, try to find a job in this new place, and with a bit of luck, perseverance and time I can sort my self out? What would you do?
+                    Post URL: https://www.reddit.com/r/AskUK/comments/1nqj8uk/what_would_you_do_in_my_situation/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'What should I build next????'
+                    User: thrallboy
+                    Subreddit: r/Entrepreneur:
+                    Text body: I have built a few tech companies. 
+1 for education - for students to take sat in math online 10 year’s ago- sold
+2. Education big data. Sold to municipalities and government big data about tests performance in school 
+3. UI competition to Figma. Closed due to market and tech changes. 
+4. Building a call center ai agent supervisor working great
+5. Ai for doctors to help with making decisions and to scan multiple documents 
+
+Now I try to think about what is next big thing to build. I wanted to look at the political state of many countries 
+
+So now I 
+
+🇺🇸 USA: Trust in Supreme Court crashed 27 points. Congress approval has 55-point partisan gap. 65% of Americans are “exhausted” by politics. 1,500+ charged for Jan 6th.
+
+🇮🇱 Israel: 100K-200K protesters weekly. 10,000 military reservists refused duty. Tech funding fell 70%.
+
+🇳🇱 Netherlands: Geert Wilders won 37 seats (doubled support). 1/3 of voters changed parties mid-campaign. Farmer protests got 60% public support.
+
+🇬🇧 UK: 4 Prime Ministers in 2 years. Conservatives lost 252 seats - worst result since 1832. Only 9% trust politicians.
+
+🇫🇷 France: Le Pen hit 41% in runoff, 37% in EU elections. 1.4M pension protesters. Banlieue riots needed 45K police.
+
+🇩🇪 Germany: Far-right AfD hit 21% (doubled), won entire eastern state. Traffic light coalition collapsed after 35 months.
+
+🇮🇹 Italy: Meloni’s party surged 500% to 26%. Combined populists got 58% of vote.
+
+So what can I build to server the world and to make some cash.  
+                    Post URL: https://www.reddit.com/r/Entrepreneur/comments/1nqj1t6/what_should_i_build_next/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Westview 🚨 Late Evening Shadows: Tyranny's Grip Tightens!'
+                    User: rtown-app
+                    Subreddit: r/TOWN:
+                    Text body: This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/TOWN/comments/1nqisp5)
+                    Post URL: https://www.reddit.com/r/TOWN/comments/1nqisp5/westview_late_evening_shadows_tyrannys_grip/
+                    Post Category: N/A.
+                    Score: 0
+
+Post Title: 'On-going issue with my MIL'
+                    User: demonizedangel6666
+                    Subreddit: r/motherinlawsfromhell:
+                    Text body: Hi yall, I need to vent.
+
+My bf (m)(23) and I (f)(24) live with his mom and her bf. We do not live in *their* home, we all split rent and bills 4 ways.
+
+Regardless of this, my MIL will treat us like absolute shit if either my bf or I take time off of work. She is the type to work through injuries, illnesses, diseases if she had to and we are more health-conscious. She does not have paid sick days, but we do (my bf and I work the same job), and it's never a matter of "I'm so glad you guys have sick days for when you're sick", its "not missing time and pushing through everything even if you feel you can't is good work ethic".
+
+My boyfriend had to switch work locations in order to progress with the job, but had to lower his hours and pay to do this. *It sounds counterintuitive, I know but him doing this brought him from a casual employee to a permanent employee and the whole job is based on seniority and even if hes at bottom of the seniority list, the casual one is a separate list and he would have been stuck there.* Regardless of this, my mother and 2/3 of my siblings work the same job and cheered him on when he made this decision, as did I because we all know how beneficial this will be for him. His *mother* responded in a judgemental way like, "why would you reduce your hours and pay?" Consistently asking this question over and over and over because it doesn't make sense in her brain and she thinks he's making a dumb decision, as does her bf. They made my bf question his ability to make proper decisions and that is not OK.
+
+She is very very manipulative, so while all this was going on and she was trying to distract us over the fact that all she cares about is how much money he makes and how many hours he worked, she would gaslight him by saying things like "all I'm worried about is how far you have to travel to get there. Hope you get a location closer" and while this may not seem facetious, it is. I've studied her being around her and I'm so aware of what she means when she says things based on how it comes up in the future. I am on to her. So now, fast forward maybe three weeks later (today), in a two week span, my bf has gone to work 3 days *because* the first week he was really really sick and the following week (this week), he fell down the stairs on Monday and injured his arm and leg and had to get x-rays and the whole bit. She has not been happy with him and she becomes a literal demon to live with. He went off on her yesterday for a whole separate issue and she gaslighted him the *ENTIRE* conversation, some of which he picked up on and some that he didn't. Mind you this conversation still revolved around why tf the two of them are still up our butt about things that don't involve them, like going to work. Worth mentioning that we are always on time with our bills if not early and we have never once been short or not able to pay when it's due.
+
+She loses her MIND when good things happen to her son. She is a helicopter mom and he is a mama's boy *(being deconstructed though lol)*. This is important when I tell you the next part... he gets a call today saying he can take a work location now close to home... his mom's only issue, *right?* Wrong. He goes to tell her his work location changed thinking she'd be happy and her response is "ok cool"... a woman who would have THROWN A LITERAL PARTY FOR HIM had he have been going to work consistently for the past two weeks. She literally decorated the house for a *Taste of Jamaica* day because her bf got Jamaican food from his friend at work who caters, so I am not joking when I said would have thrown a party, but because he was home to tell her this information (we work opposite shifts with his mom), she was a total beech about the whole thing and after he responds "ok then I thought you'd be happy for me" she responds "how many hours a day is it?" I wish people could understand the frustration I feel with this woman.
+
+There is so much more I could go on about but I just needed to get this out because I complain to my boyfriend about her but he brushes her off so he doesn't always want to hear me vent about it. He notices that she is toxic and problematic but handles it better than I do.
+
+Thanks if you read this, please tell me your stories and if you think I'm crazy or want more context on things, I'd be happy to give more so you can give me an educated opinion on whether or not *I'm the crazy one.*
+                    Post URL: https://www.reddit.com/r/motherinlawsfromhell/comments/1nqiijw/ongoing_issue_with_my_mil/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'ACT 2024 Conference Proceedings Highlight Interdisciplinary Research'
+                    User: asqu
+                    Subreddit: r/GetNewsme:
+                    Text body: The Seventh International Conference on Applied Category Theory (ACT 2024) took place at the University of Oxford from 17 to 21 June 2024, showcasing how abstract mathematics can be applied across scientific fields.
+
+- Hosted in Oxford, UK, 17–21 June 2024.
+- Sessions covered classical mechanics, quantum physics, probability theory, linguistics, decision theory, machine learning, epidemiology, thermodynamics, engineering and logic, all through categorical frameworks.
+- Organisers highlighted category theory as a unifying language that models relationships rather than internal details, enabling cross‑disciplinary translation of insights.
+- Full papers will appear in the Electronic Proceedings in Theoretical Computer Science, volume 429, scheduled for 2025; accessible via DOI 10.48550/arXiv.2509.18357 and DOI 10.4204/EPTCS.429.
+- Practical examples included categorical models of neural‑network architectures and disease‑spread networks.
+- Future meetings are expected to expand into categorical data science, compositional quantum protocols and logic‑driven system design.
+
+Why it matters: The event underscores category theory’s growing role in linking abstract math with real‑world problems, influencing both research directions and education.
+
+Read more: https://getnews.me/act-2024-conference-proceedings-highlight-interdisciplinary-research/
+                    Post URL: https://www.reddit.com/r/GetNewsme/comments/1nqibwr/act_2024_conference_proceedings_highlight/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Feeling stuck between office work and school — should I stick it out or pivot?'
+                    User: Heavy-Opposite-9716
+                    Subreddit: r/careerguidance:
+                    Text body: 
+This isn’t normally where I’d turn for advice, but I’m at a bit of a loss. I’ve already talked this through with most people in my life, and I can tell they’re either frustrated with the conversation or just don’t know what to say.
+
+I’m 26F, went back to college a few years ago, and have been working my way through school. Most of my work experience has been in front desk/office manager roles. This is my third office manager job in 3 years (been at this one for 2 months). It’s okay, but I hate being glued to a desk all day and I feel guilty asking for flexibility.
+
+Between work and school, I spend about 70 hours a week sitting in front of a computer. Because of my job, I’ve been missing Zoom classes, office hours, and school meetings—and it’s starting to hurt my grades. I’ve asked for some flexibility, and everyone has been kind about trying to accommodate me, but the role just isn’t designed for flexibility. On top of that, I don’t know the industry at all, so even though I can handle the admin part, I need a lot of help from others to do the rest.
+
+Here’s the bigger picture: I want to open my own salon in the next 10 years. To get there, I need to finish my bachelor’s and then complete my cosmetology license. Education is my priority. But because I’m in my late 20s, I feel this pressure to stick with a structured M–F office job—even though it’s draining me. I miss jobs where I had coworkers in the same role who could cover me if I wanted to travel, and I feel trapped in this cycle.
+
+So my question is: do I push through and keep this job, or do I move on? I’ve been seriously considering switching to serving/food service while I’m in school for the flexibility and (hopefully) lower stress. Am I crazy for thinking about making that switch?
+
+                    Post URL: https://www.reddit.com/r/careerguidance/comments/1nqi5rr/feeling_stuck_between_office_work_and_school/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'How Agentic AI and Cloud Browsers Democratize Personalized Learning'
+                    User: SamesurfAI
+                    Subreddit: u/SamesurfAI:
+                    Text body: https://preview.redd.it/joxp51hdhdrf1.png?width=1156&format=png&auto=webp&s=a451d4e32200b18cf17fd9540eb573f823e68b46
+
+[Samesurf holds foundational patents on Modern Cobrowsing and Agentic AI.](https://samesurf.com/our-technology/patents/)
+
+Ensuring that every student has access to a quality education is essential for building a fair and progressive society. Yet despite major advances in [educational technology](https://samesurf.com/samesurfs-cobrowse-solution-remote-classrooms-to-life/), the challenge of educational inequity remains. Much of this predicament comes from the limits of a one-size-fits-all approach that still shapes both traditional classrooms and early forms of online learning. Agentic AI and cloud browsers offer a way forward by making personalized learning paths accessible to all students, not just those with extra resources. Redefining what “fair access” means and rethinking the technology behind it is key to creating a more equitable future in education.
+
+# Equity, Access, and Personalized Learning
+
+Traditional online learning has struggled to solve many of education’s biggest challenges. Many platforms still rely on one-size-fits-all models that fail to adapt to different learning speeds, styles, and circumstances. Students dealing with [limited devices](https://samesurf.com/samesurf-co-browsing-for-education/), spotty internet, or unique learning needs often find themselves left behind, even when “access” is technically available.
+
+The component that is missing is a system that can adjust in real time, meet learners where they are, and deliver a personalized experience without adding complexity. This gap creates the opportunity for a new approach that redefines fair access and puts adaptability at the center of digital learning.
+
+# The Agentic AI Revolution in Personalized Learning
+
+To address these challenges, a new technological paradigm is required. This model must move beyond the limitations of past e-learning and harness the power of a more sophisticated form of artificial intelligence: Agentic AI. This evolution in AI represents a fundamental shift from a reactive to a proactive system that serves as the central “brain” of a truly personalized and adaptive learning experience.
+
+# Defining Agentic AI
+
+Agentic AI represents a transformative leap beyond previous generations of artificial intelligence. While traditional AI was primarily focused on pattern recognition and data analysis, generative AI excels at creating new content based on user prompts. Agentic AI is designed to autonomously make decisions and take proactive actions to achieve complex goals with limited supervision. Unlike traditional educational technology that follows [predetermined paths](https://samesurf.com/samesurf-agentic-ai-in-education/), these systems can understand a student’s needs, make independent decisions about learning interventions, and take initiative without explicit instructions.   
+
+This capability is rooted in a four-step problem-solving approach: perceive, reason, act, and learn. In a learning context, an AI agent can perceive a student’s struggle, reason through the underlying issue, act by providing tailored support, and learn from the interaction to improve future interventions. This fundamental difference is what allows for truly personalized and dynamic learning. The AI agent’s ability to operate with a degree of autonomy transforms it from a mere content delivery tool into a collaborative partner or a “co-teacher” that can offer real-time assistance and dynamically adjust lessons based on a student’s responses. This proactive nature is a critical departure from the reactive, prompt-based models of generative AI, which positions Agentic AI as a truly [transformative force in education](https://samesurf.com/samesurf-cobrowse-redefines-learning/).   
+
+# Building the Learner Blueprint
+
+The true power of Agentic AI lies in its ability to build a holistic, multi-dimensional understanding of the learner. These systems continuously monitor student interactions, analyzing everything from response times and error patterns to emotional states through linguistic analysis. Beyond simple academic performance, agentic AI systems [build comprehensive learner profiles](https://samesurf.com/samesurf-cobrowse-in-education-real-time-collaboration/) that include cognitive strengths, learning preferences, emotional states, motivational drivers, and even social dynamics.   
+
+This approach moves the pedagogical focus from a simple metric of “what the student knows” to a nuanced understanding of “how the student learns and feels.” A student’s academic performance is only one piece of the puzzle. By observing real-time behavior and emotional states, the AI agent can make far more effective interventions. For example, a student might be struggling not due to a knowledge gap but because they are disengaged or anxious. An agentic AI system can detect these non-academic factors and adjust its approach accordingly, a capability that is impossible with static, traditional learning platforms. By tailoring support based on a student’s actual needs, this technology directly addresses the equity issue, ensuring that each learner receives the specific accommodations they require to succeed, regardless of the underlying challenge.   
+
+# The Dynamic Curriculum
+
+The culmination of the agent’s multi-dimensional understanding of a learner is the creation of a dynamic, evolving learning pathway. Unlike fixed curriculum maps, agentic AI creates a personalized learning journey that continuously adapts in response to a student’s progress, interests, and needs.   
+
+This system can identify specific knowledge gaps and automatically introduce remedial content to reinforce foundational concepts. Conversely, it can recognize when a student is ready for advanced topics and provide appropriate challenges to foster growth. A further sophistication is its ability to connect concepts across different subjects, introducing new topics based on emerging student interests to make the learning experience more engaging and relevant. The AI agent’s capacity to act autonomously on its understanding of the learner leads directly to the creation of a truly personalized curriculum which represents a complete break from the static model that has long perpetuated educational inequity. The causal loop is now complete: the AI agent perceives a knowledge gap from the learner’s profile, reasons that a specific remedial concept is needed, and acts by dynamically curating the content, ultimately providing a powerful evidence-based argument for its effectiveness.   
+
+# Cloud Browsers in AI Learning
+
+While Agentic AI is the “brain” of this new paradigm, its power to operate across diverse platforms and connect with a wide range of learning resources is entirely dependent on a universal, secure, and seamless interface. This is the crucial role of the cloud browser. Without a secure and low-friction way for the AI agent to interface with the vast, unstructured world of the internet, the vision of democratizing personalized learning would remain a theoretical ideal.
+
+# Samesurf’s Foundational Technology
+
+Samesurf has emerged as a pioneer in the foundational elements of Agentic AI by creating the necessary infrastructure for this technological shift. An AI agent is a powerful engine of intelligence, but it requires a “body” to interact with the world. Samesurf’s patented cloud browser technology serves as this essential enabling layer. The technology allows AI-enabled devices to simulate human browsing and take purposeful actions to achieve goals without continuous human oversight.   
+
+By providing an API-driven, cloud-based platform, Samesurf enables seamless integration into any existing web experience and allows AI agents to navigate and interact with educational content across global platforms without requiring installations or coding. The technology’s core components: cloud browsers, synchronization servers, and architectures for processing frame and raw data, provide the critical infrastructure for the AI to “act” on its “reasoning”. Samesurf’s technology is the missing link that transforms Agentic AI from an abstract concept into a practical solution by providing a secure, universal, and high-performance mechanism for interaction.   
+
+# Bridging the Digital Divide
+
+Samesurf’s technology is a powerful tool for bridging the digital divide and promoting educational equity. The platform is engineered to directly address the most significant barriers for remote learners, including a lack of reliable devices, poor internet connectivity, and the absence of technical support at home.   
+
+A primary feature is its no-download, no-install functionality. This eliminates the need for technical expertise or IT involvement, thus allowing students and instructors to join a learning session instantly by clicking a link. This approach directly solves the problem of “technical difficulties” and lack of tech-savvy parents. Furthermore, the platform’s ultra-lightweight architecture makes it ideal for students in rural or underserved areas with limited connectivity, as it requires very little bandwidth. Samesurf is also device and browser agnostic, meaning it works seamlessly on any device, from a Chromebook to an Android phone or iPad. This ensures that a shared device or a mobile phone is all a student needs to access the same high-quality, personalized learning experience. By removing the technical friction points that are the hallmark of the digital divide, this technology makes advanced learning universally accessible.   
+
+# The Hybrid Human-AI Model
+
+The ultimate vision for a new educational paradigm is not one where AI agents replace human educators, but one where they work in concert to achieve superior outcomes. Samesurf’s foundational technology provides the practical framework for this symbiotic relationship by enabling a “human-in-the-loop” model that combines the speed and efficiency of AI with the empathy and guidance of a human educator.   
+
+The company’s patented technology allows for seamless control passing between an autonomous AI agent and a human educator. This allows the AI agent to handle routine, data-intensive tasks such as identifying knowledge gaps and providing remedial content. If the AI agent determines a complex issue that requires human attention, it can seamlessly transfer the learner to a live educator. The human educator can then join the session with full context and instantly see exactly what the student sees, guiding them through the problem in real-time. This collaborative framework directly addresses the problems of student isolation, delayed feedback, and the absence of a truly connected learning environment that often plagues remote education. The hybrid model, enabled by the ability to pass control within a cloud browser, ensures that students receive a scalable yet profoundly human-centered support system. The result is a learning ecosystem where teachers can focus on relationship-building, motivation, and complex, higher-order thinking, while Agentic AI handles content delivery, skills practice, and continuous assessment.   
+
+# The Future of Learning
+
+The convergence of Agentic AI and cloud browsing is not a theoretical concept; it is a practical and viable model for transforming education. By synthesizing these technologies, a new learning experience can be created that is equitable, personalized, and effective. This model is ready to address the most significant shortcomings of traditional and early-stage online learning, ultimately making a high-quality education accessible to every student, regardless of their circumstances.
+
+# A Day in the Life: Redefining the Remote Learning Experience
+
+Consider a remote student who lives in a rural area with limited bandwidth and shares a single tablet with their siblings. The student struggles with a specific mathematical concept but feels isolated and frustrated, with no one to ask for help.   
+
+In a traditional online setting, this student might have to wait days for a response to an email, or get lost in a pre-recorded lesson that does not address their specific misunderstanding. In a learning environment powered by Agentic AI and Samesurf’s patented systems, the experience is profoundly different. The AI agent, leveraging its comprehensive learner profile, perceives the student’s struggle by analyzing their error patterns and response times. Recognizing the knowledge gap, the AI agent autonomously navigates to a supplementary video from a third-party platform via a Samesurf cloud browser. The student watches the video, but still struggles. The AI agent, seeing this continued difficulty, reasons that a human is needed and seamlessly initiates a co-browsing session with a human educator. The educator instantly joins the student’s session, seeing exactly what is on their screen, and uses a virtual pointer to guide them through the problem step by step, all without any downloads or installs. This direct, personal interaction resolves the student’s anxiety and confusion, rebuilding their confidence and allowing them to proceed with the lesson. This narrative shows how the technology directly addresses real challenges such as low-bandwidth. Samesurf implements no-install solutions that help bridge the digital divide by leveraging AI-powered real-time analysis and educator support to provide immediate feedback and seamless human-in-the-loop interaction to reduce student isolation. 
+
+# A New Horizon for Personalized Learning
+
+The promise of personalized learning is no longer a theoretical ideal but a practical reality, enabled by the convergence of two transformative technologies. The first is Agentic AI, capable of perceiving, reasoning, and acting on a deep, multi-dimensional understanding of each learner. The second is Samesurf’s cloud browser and associated systems, which provide a secure, universal, and low-friction platform for the AI agent to engage with the world and collaborate with human educators.
+
+This integrated approach tackles long-standing challenges in education, including inequity, the digital divide, and the limitations of static online learning. Instead of offering the same resources to every student, it delivers what each learner truly needs to reach their potential. By removing technical and logistical barriers and supporting a dynamic, adaptive curriculum, this solution opens a new era for education. Learning becomes more than a one-size-fits-all experience that is transformed into a human-centered journey that meets students where they are and empowers them to achieve their fullest potential.
+
+Visit [samesurf.com](https://www.samesurf.com/) to learn more or go to [https://www.samesurf.com/request-demo](https://www.samesurf.com/request-demo.html) to request a demo today.  
+                    Post URL: https://www.reddit.com/r/u_SamesurfAI/comments/1nqi1yq/how_agentic_ai_and_cloud_browsers_democratize/
+                    Post Category: N/A.
+                    Score: 1
+
+Post Title: 'Afgan asylim seeker goes on holiday to afghanistan, we are taken for fools'
+                    User: Parking_Tiger_9703
+                    Subreddit: u/Parking_Tiger_9703:
+                    Text body: Reports have emerged of an Afghan asylum seeker in the UK who, after being granted refugee status, appeared to take a holiday back to Afghanistan. This has sparked a significant public and political debate.
+
+The individual, who arrived in the UK on a small boat in 2022 and claimed asylum on the grounds that his home country was too dangerous, reportedly posted videos on social media of a trip to Kabul. This has led to an urgent investigation by the Home Office into the matter.
+
+The situation raises questions about the UK's asylum system and the basis on which refugee status is granted. Under the United Nations Refugee Convention, a refugee is defined as someone who has a "well-founded fear of being persecuted" in their home country. If a person is able to return to their country of origin for a holiday, it challenges the very foundation of their claim to asylum.
+
+This case is not the first of its kind. There have been previous claims by a former interpreter that some Afghans resettled in the UK have exaggerated threats from the Taliban and have since returned to Afghanistan for visits. These claims have added to the ongoing scrutiny of the asylum process.
+
+The UK government has been under pressure to address the issue of illegal migration and asylum claims. The Home Office has stated that it is taking a "firm no-nonsense approach" to migration and that it will investigate all cases of potential abuse of the system. The government's new "one in, one out" deal with France, which aims to return migrants who arrive in the UK via small boats in exchange for vetted asylum seekers, is a part of this effort.
+
+The public reaction to the news has been one of outrage and frustration, with many feeling that the system is being exploited and that taxpayers are being "taken for fools." This sentiment reflects a broader debate about the fairness and effectiveness of the UK's immigration and asylum policies.
+                    Post URL: https://www.reddit.com/r/u_Parking_Tiger_9703/comments/1nqho39/afgan_asylim_seeker_goes_on_holiday_to/
+                    Post Category: N/A.
+                    Score: 1
+
+

@@ -1,0 +1,322 @@
+# Intermediate Steps
+
+## Step 1
+Action: tool='web_search' tool_input={'query': 'finance professionals United Kingdom job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'finance professionals United Kingdom job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"finance professionals United Kingdom job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--8f5df704-6c22-472f-897c-d8a7aeb17e6c')]
+Observation: {
+  "query": "finance professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Finance job titles hierarchy (with duties and salaries) | Indeed.com UK",
+      "snippet": "1. Finance clerk \u00b7 2. Finance assistant \u00b7 3. Finance officer \u00b7 4. Junior financial analyst \u00b7 5. Budget analyst \u00b7 6. Financial analyst \u00b7 7. Finance ...",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/finance-job-titles-hierarchy",
+      "date": "Mar 4, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Descriptions - Hiring People",
+      "snippet": "Finance job descriptions detail roles like Financial Executive, Analyst, and CFO, and include duties such as financial planning, data analysis, and financial ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/finance/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "All careers in legal, finance and accounting | National Careers Service",
+      "snippet": "All careers in legal, finance and accounting \u00b7 Accounting technician \u00b7 Actuary \u00b7 Advocacy worker \u00b7 Auditor \u00b7 Bailiff \u00b7 Bank manager \u00b7 Banking customer service adviser.",
+      "url": "https://nationalcareers.service.gov.uk/explore-careers/job-sector/legal-finance-and-accounting/view-all-sector-careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "A Glossary of Key Finance Team Roles & Responsibilities",
+      "snippet": "Below is a glossary of job descriptions for accounting and finance teams. You'll find common and valued positions, with definitions and descriptions of their ...",
+      "url": "https://www.cfoconnect.eu/en/resources/finance-insights/key-finance-team-roles-responsibilities/",
+      "date": "Oct 6, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Description Templates - Robert Walters",
+      "snippet": "Our free templates provide you with best-in-class examples of various finance job descriptions, from finance director to accounts payable manager.",
+      "url": "https://www.robertwalters.co.uk/expertise/accounting-and-finance/job-descriptions.html",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance department roles (with job responsibilities) | Indeed.com UK",
+      "snippet": "1. Finance administrator \u00b7 2. Payroll officer \u00b7 3. Auditor \u00b7 4. Accountant \u00b7 5. Treasury analyst \u00b7 6. Budget analyst \u00b7 7. Financial controller.",
+      "url": "https://uk.indeed.com/career-advice/career-development/finance-department-roles",
+      "date": "Mar 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Titles, A Comprehensive List 2025 - SF Recruitment",
+      "snippet": "Finance job titles include entry-level (Financial Analyst), mid-level (Financial Manager), senior (CFO), and emerging roles like Fintech Product Manager.",
+      "url": "https://www.sfrecruitment.com/news/finance-job-titles-a-comprehensive-list-2025",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "View all careers - National Careers Service",
+      "snippet": "Accounting technician. Accounting technicians handle day-to-day money and finance tasks for all types of business. \u00b7 Actuary \u00b7 Auditor \u00b7 Bank manager \u00b7 Banking ...",
+      "url": "https://nationalcareers.service.gov.uk/explore-careers/all-careers?jobCategories=business-and-finance",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What's in a job title? | AccountingWEB",
+      "snippet": "My current job title is Financial Controller reporting to Head of Finance (who then reports to Director), the new title Finance Manager reporting to the ...",
+      "url": "https://www.accountingweb.co.uk/any-answers/whats-in-a-job-title-0",
+      "date": "Dec 8, 2004",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Financial manager: job description - TARGETjobs",
+      "snippet": "Finance manager job descriptions include advising on business planning, helping leaders of organisations make large-scale decisions, and giving guidance on ...",
+      "url": "https://targetjobs.co.uk/careers-advice/job-descriptions/financial-manager-job-description",
+      "date": "May 7, 2025",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 2
+Action: tool='web_search' tool_input={'query': 'finance professionals United Kingdom job titles responsibilities', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'finance professionals United Kingdom job titles responsibilities', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"finance professionals United Kingdom job titles responsibilities","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--c83ade06-a8be-4804-845d-8674121bf167')]
+Observation: {
+  "query": "finance professionals United Kingdom job titles responsibilities",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Finance job titles hierarchy (with duties and salaries) | Indeed.com UK",
+      "snippet": "1. Finance clerk \u00b7 2. Finance assistant \u00b7 3. Finance officer \u00b7 4. Junior financial analyst \u00b7 5. Budget analyst \u00b7 6. Financial analyst \u00b7 7. Finance ...",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/finance-job-titles-hierarchy",
+      "date": "Mar 4, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Descriptions - Hiring People",
+      "snippet": "Finance Role \u00b7 Financial Executive/Finance Officer \u00b7 Financial Analyst \u00b7 Finance Director \u00b7 Chief Financial Officer (CFO) \u00b7 Accounts Payable \u00b7 Accounts Receivable ...",
+      "url": "https://www.hiringpeople.co.uk/resources/job-descriptions/finance/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "A Glossary of Key Finance Team Roles & Responsibilities",
+      "snippet": "Below is a glossary of job descriptions for accounting and finance teams. You'll find common and valued positions, with definitions and descriptions of their ...",
+      "url": "https://www.cfoconnect.eu/en/resources/finance-insights/key-finance-team-roles-responsibilities/",
+      "date": "Oct 6, 2022",
+      "source": "UnKnow"
+    },
+    {
+      "title": "All careers in legal, finance and accounting | National Careers Service",
+      "snippet": "All careers in legal, finance and accounting \u00b7 Accounting technician \u00b7 Actuary \u00b7 Advocacy worker \u00b7 Auditor \u00b7 Bailiff \u00b7 Bank manager \u00b7 Banking customer service adviser.",
+      "url": "https://nationalcareers.service.gov.uk/explore-careers/job-sector/legal-finance-and-accounting/view-all-sector-careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Titles, A Comprehensive List 2025 - SF Recruitment",
+      "snippet": "Finance job titles typically encompass roles that focus on supporting the financial operations of an organisation.",
+      "url": "https://www.sfrecruitment.com/news/finance-job-titles-a-comprehensive-list-2025",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance department roles (with job responsibilities) | Indeed.com UK",
+      "snippet": "1. Finance administrator \u00b7 2. Payroll officer \u00b7 3. Auditor \u00b7 4. Accountant \u00b7 5. Treasury analyst \u00b7 6. Budget analyst \u00b7 7. Financial controller.",
+      "url": "https://uk.indeed.com/career-advice/career-development/finance-department-roles",
+      "date": "Mar 27, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Description Templates - Robert Walters",
+      "snippet": "Our free templates provide you with best-in-class examples of various finance job descriptions, from finance director to accounts payable manager.",
+      "url": "https://www.robertwalters.co.uk/expertise/accounting-and-finance/job-descriptions.html",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "View all careers - National Careers Service",
+      "snippet": "Accounting technician. Accounting technicians handle day-to-day money and finance tasks for all types of business. \u00b7 Actuary \u00b7 Auditor \u00b7 Bank manager \u00b7 Banking ...",
+      "url": "https://nationalcareers.service.gov.uk/explore-careers/all-careers?jobCategories=business-and-finance",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Manager Salary | Robert Half UK",
+      "snippet": "A finance manager plans, budgets, allocates and advises on company finances. They sit at the head of the finance and accounting team and act as financial ...",
+      "url": "https://www.roberthalf.com/gb/en/job-details/finance-manager",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "What finance roles are out there? - Robertson Bell",
+      "snippet": "Money makes the world go around \u00b7 Director of Finance & Resources \u00b7 Assistant Accountant \u00b7 Financial Controller \u00b7 Accounts Receivable Clerk \u00b7 A ...",
+      "url": "https://www.robertsonbell.co.uk/blog/what-finance-roles-are-out-there-",
+      "date": "Jul 7, 2022",
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 3
+Action: tool='web_search' tool_input={'query': 'finance professionals United Kingdom job roles', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'finance professionals United Kingdom job roles', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"finance professionals United Kingdom job roles","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--d317123e-0eab-4a73-9a49-561ea09fa69a')]
+Observation: {
+  "query": "finance professionals United Kingdom job roles",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Finance Work, jobs (with Salaries) | Indeed United Kingdom",
+      "snippet": "finance jobs \u00b7 Oracle Functional Lead - General Ledger (Vice President) (Dublin) \u00b7 Experienced Mortgage Broker \u00b7 Head of Financial Planning & Analysis \u00b7 Head of ...",
+      "url": "https://uk.indeed.com/q-finance-jobs.html",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Jobs Site | Finance & Tech Job Site | eFinancialCareers UK",
+      "snippet": "Find the best finance and tech jobs at eFinancialCareers: the no. 1 job site for finance and tech professionals. Apply for your next role at ...",
+      "url": "https://www.efinancialcareers.co.uk/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance jobs | Michael Page",
+      "snippet": "Search for Finance jobs at some of the world's top companies using the UK's leading recruitment consultancy.",
+      "url": "https://www.michaelpage.co.uk/jobs/finance",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "All careers in legal, finance and accounting | National Careers Service",
+      "snippet": "All careers in legal, finance and accounting \u00b7 Accounting technician \u00b7 Actuary \u00b7 Advocacy worker \u00b7 Auditor \u00b7 Bailiff \u00b7 Bank manager \u00b7 Banking customer service adviser.",
+      "url": "https://nationalcareers.service.gov.uk/explore-careers/job-sector/legal-finance-and-accounting/view-all-sector-careers",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Accounting & Finance Jobs in the UK | Robert Walters",
+      "snippet": "We recruit accounting and finance jobs for both permanent and contract accounting professionals in the UK.",
+      "url": "https://www.robertwalters.co.uk/expertise/accounting-and-finance/jobs.html",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "13,222 finance Jobs in United Kingdom, September 2025 | Glassdoor",
+      "snippet": "Search Finance jobs in United Kingdom with company ratings & salaries. 13222 open jobs for Finance in United Kingdom.",
+      "url": "https://www.glassdoor.com/Job/united-kingdom-finance-jobs-SRCH_IL.0,14_IN2_KO15,22.htm",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK Financial sector overview: Key industries and career pathways",
+      "snippet": "The finance sector is a major employer in the UK, offering diverse roles in commercial banking and insurance.",
+      "url": "https://uk.indeed.com/career-advice/finding-a-job/uk-finance-sector-overview",
+      "date": "Mar 29, 2025",
+      "source": "UnKnow"
+    },
+    {
+      "title": "62,000+ Finance jobs in United Kingdom (4,466 new) - LinkedIn",
+      "snippet": "62,000+ Finance Jobs in United Kingdom (4,466 new) \u00b7 Financial Assistant \u00b7 Finance Assistant \u00b7 Chief Finance Officer \u00b7 Ecommerce Manager \u00b7 Finance Lead.",
+      "url": "https://uk.linkedin.com/jobs/finance-jobs",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Working in the Government Finance Function | Civil Service Careers",
+      "snippet": "We're based all over the UK, and there are opportunities for everyone looking to enter government finance \u2013 whether you're early in your career or have lots of ...",
+      "url": "https://www.civil-service-careers.gov.uk/professions/working-in-finance/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Accountancy, banking and finance | Prospects.ac.uk",
+      "snippet": "Accountancy, banking and finance. High wages and a demand for skilled workers mean that careers in banking and finance are an attractive prospect for graduates.",
+      "url": "https://www.prospects.ac.uk/jobs-and-work-experience/job-sectors/accountancy-banking-and-finance",
+      "date": null,
+      "source": "UnKnow"
+    }
+  ]
+}
+
+## Step 4
+Action: tool='web_search' tool_input={'query': 'finance professionals United Kingdom repetitive jobs tasks', 'num_results': 10} log="\nInvoking: `web_search` with `{'query': 'finance professionals United Kingdom repetitive jobs tasks', 'num_results': 10}`\n\n\n" message_log=[AIMessageChunk(content='', additional_kwargs={'function_call': {'arguments': '{"query":"finance professionals United Kingdom repetitive jobs tasks","num_results":10}', 'name': 'web_search'}}, response_metadata={'finish_reason': 'function_call', 'model_name': 'gpt-4o-mini-2024-07-18', 'system_fingerprint': 'fp_efad92c60b'}, id='run--6f2ddeb7-598d-445c-a1d5-dfe7a1a1955f')]
+Observation: {
+  "query": "finance professionals United Kingdom repetitive jobs tasks",
+  "search_type": "search",
+  "total_results": 10,
+  "results": [
+    {
+      "title": "Three quarters of finance professionals looking to leave sector",
+      "snippet": "\u201cAlthough the work was important, it involved repetitive and mundane tasks, unfortunately for which the compensation was subpar. \u201cThe ...",
+      "url": "https://www.ftadviser.com/your-industry/2024/07/12/three-quarters-of-finance-professionals-looking-to-leave-sector/",
+      "date": "Jul 12, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "UK financial professionals quit jobs outside of sector - LinkedIn",
+      "snippet": "Although the work was important, it involved repetitive and mundane tasks, unfortunately for which the compensation was subpar. The ...",
+      "url": "https://www.linkedin.com/posts/parkhousebell_3-in-4-finance-professionals-plan-to-leave-activity-7220017202458959872-kf3L",
+      "date": "Jul 19, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "3 in 4 Finance Professionals Plan to Leave the Sector as They ...",
+      "snippet": "Administrative responsibilities and repetitive tasks are two issues which are blighting the profession. 80% of finance pros say they are ...",
+      "url": "https://ffnews.com/newsarticle/fintech/3-in-4-finance-professionals-plan-to-leave-the-sector-as-they-advise-gen-z-to-look-for-job-opportunities-elsewhere/",
+      "date": "Jul 10, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Finance Job Trends in the UK 2024 \u2013 What's Driving Demand?",
+      "snippet": "AI and automation are transforming accounting tasks, with tools like robotic process automation (RPA) taking over repetitive work. This shift is driving demand ...",
+      "url": "https://talentfinance.com/thoughts-opinions/finance-job-trends-in-the-uk-2024-whats-driving-demand/",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "How can execs navigate a tricky financial services job market?",
+      "snippet": "AI and increased competition presents challenges for execs seeking to climb in the financial services job market.",
+      "url": "https://www.retailbankerinternational.com/sponsored/how-finance-execs-can-unlock-new-career-heights-in-a-rocky-job-market/",
+      "date": "Nov 20, 2024",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Overcoming challenges faced by young finance professionals",
+      "snippet": "Evolving technology promises to liberate finance professionals from the confines of data collection and repetitive tasks, allowing them to ...",
+      "url": "https://accounting.nridigital.com/iab_supplement_jan24/overcoming_challenges_faced_by_young_finance_professionals_a_path_to_progress",
+      "date": "Dec 19, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "United Kingdom: Mismatch priority occupations - Cedefop",
+      "snippet": "Finance professionals belong to high shortage occupations for the United Kingdom. Looking at past, current and future trends (3-4 years), a number of ...",
+      "url": "https://www.cedefop.europa.eu/en/data-insights/united-kingdom-mismatch-priority-occupations",
+      "date": null,
+      "source": "UnKnow"
+    },
+    {
+      "title": "Taking Stock: UK accountants suffering from repetitive task injury",
+      "snippet": "Nearly two-thirds of accountants admitted they often leave jobs because they are not happy with the manual, repetitive workload. ... Corporate ...",
+      "url": "https://www.accountancyage.com/2016/01/21/taking-stock-uk-accountants-suffering-from-repetitive-task-injury/",
+      "date": "Jan 21, 2016",
+      "source": "UnKnow"
+    },
+    {
+      "title": "More than half of finance professionals are considering changing ...",
+      "snippet": "The study found that finance professionals are moving roles with increased frequency and feel the need to acquire new skills and adjust to the modern business ...",
+      "url": "https://www.aicpa-cima.com/news/article/more-than-half-of-finance-professionals-are-considering-changing-jobs-to",
+      "date": "Apr 24, 2023",
+      "source": "UnKnow"
+    },
+    {
+      "title": "Are finance jobs slowly dying? : r/UKJobs - Reddit",
+      "snippet": "If you're stuck in a transactional role then yes these are dying out. You'd be best off seeing if an employer will put you through a ...",
+      "url": "https://www.reddit.com/r/UKJobs/comments/1ltqzn8/are_finance_jobs_slowly_dying/",
+      "date": "Jul 7, 2025",
+      "source": "UnKnow"
+    }
+  ]
+}
+

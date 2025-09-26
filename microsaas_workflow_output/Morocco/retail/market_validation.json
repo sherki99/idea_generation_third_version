@@ -1,0 +1,53 @@
+{
+  "domain": "retail",
+  "country": "Morocco",
+  "validated_opportunities": [
+    {
+      "pain_id": 1,
+      "problem_title": "Integrated Retail Management Solution",
+      "market_size_estimate": 1200000,
+      "market_size_score": 9,
+      "competition_analysis": {
+        "direct_competitors": [
+          "YAPILI",
+          "MyPOS",
+          "CashPlus"
+        ],
+        "indirect_competitors": [
+          "Traditional marketplaces",
+          "Local sellers"
+        ],
+        "pricing_ranges": [
+          "$30-100/month"
+        ],
+        "feature_gaps": [
+          "Lack of mobile compatibility",
+          "Insufficient analytics"
+        ]
+      },
+      "willingness_to_pay": {
+        "evidence_found": [
+          "10% of revenue for tech solutions",
+          "Budget mentions $50-150/month"
+        ],
+        "estimated_price_range": "$50-150/month",
+        "budget_score": 8
+      },
+      "market_access": {
+        "primary_channels": [
+          "LinkedIn groups",
+          "Retail associations"
+        ],
+        "content_opportunities": [
+          "SEO for retail tools",
+          "Targeted local ads"
+        ],
+        "accessibility_score": 8
+      },
+      "overall_market_score": 8.5,
+      "recommendation": "High Priority"
+    }
+  ],
+  "high_potential_count": 1,
+  "total_validated": 1
+}
